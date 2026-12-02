@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T20:58:31.999015+00:00",
+  "last_updated": "2026-12-02T21:01:12.686388+00:00",
   "limitations": "Not official NBA ratings. Position observations use source-listed box-score positions and per-player-game averages, not actual defensive assignments; limited to rows with observed positions. Not used to replace app prediction inputs.",
   "method": "Possessions estimated as mean of both teams: FGA - OREB + 0.44*FTA + total turnovers. Ratings are points per 100 estimated possessions across collected games only.",
   "season": 2027,
@@ -106,8 +106,8 @@
     },
     {
       "end_date": "2026-11-30",
-      "estimated_defensive_rating": 103.98264075581844,
-      "estimated_offensive_rating": 112.23980336431372,
+      "estimated_defensive_rating": 103.98264075581842,
+      "estimated_offensive_rating": 112.2398033643137,
       "games": 21,
       "opponent_points_per_game": 103.14285714285714,
       "opponent_position_observations": [
@@ -256,8 +256,8 @@
     },
     {
       "end_date": "2026-12-01",
-      "estimated_defensive_rating": 114.7647577910919,
-      "estimated_offensive_rating": 114.06808787329895,
+      "estimated_defensive_rating": 114.76475779109192,
+      "estimated_offensive_rating": 114.06808787329896,
       "games": 21,
       "opponent_points_per_game": 117.66666666666667,
       "opponent_position_observations": [
@@ -656,8 +656,8 @@
     },
     {
       "end_date": "2026-11-30",
-      "estimated_defensive_rating": 109.38569593308394,
-      "estimated_offensive_rating": 115.01204977447702,
+      "estimated_defensive_rating": 109.38569593308391,
+      "estimated_offensive_rating": 115.012049774477,
       "games": 21,
       "opponent_points_per_game": 111.0952380952381,
       "opponent_position_observations": [
@@ -756,8 +756,8 @@
     },
     {
       "end_date": "2026-12-01",
-      "estimated_defensive_rating": 112.53093881310083,
-      "estimated_offensive_rating": 113.77808476755122,
+      "estimated_defensive_rating": 112.5309388131008,
+      "estimated_offensive_rating": 113.77808476755119,
       "games": 20,
       "opponent_points_per_game": 117.3,
       "opponent_position_observations": [
@@ -1156,8 +1156,8 @@
     },
     {
       "end_date": "2026-12-01",
-      "estimated_defensive_rating": 113.12441209960889,
-      "estimated_offensive_rating": 111.04510124263577,
+      "estimated_defensive_rating": 113.12441209960888,
+      "estimated_offensive_rating": 111.04510124263575,
       "games": 20,
       "opponent_points_per_game": 114.25,
       "opponent_position_observations": [
@@ -1206,8 +1206,8 @@
     },
     {
       "end_date": "2026-12-01",
-      "estimated_defensive_rating": 107.2389804148002,
-      "estimated_offensive_rating": 113.3389832086946,
+      "estimated_defensive_rating": 107.23898041480017,
+      "estimated_offensive_rating": 113.33898320869457,
       "games": 21,
       "opponent_points_per_game": 109.66666666666667,
       "opponent_position_observations": [
