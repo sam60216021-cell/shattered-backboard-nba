@@ -55,3 +55,17 @@ uvicorn app:app --host 0.0.0.0 --port $PORT --workers 1 --no-access-log
 ```
 
 See [AI_DATA_ACCESS.md](AI_DATA_ACCESS.md) for the complete source inventory, targeted AI queries, incremental app snapshot synchronization, measured validation, and unavailable data.
+# Published game reports
+
+`update_server.py` now creates `data/game_reports.json` only after schedule,
+roster, logs, standings, and data-quality validation have succeeded. Reports are
+keyed by canonical NBA game ID and served read-only at `/nba/game_reports`.
+They are durable deployment artifacts, so Render sleep or ephemeral disk cannot
+erase a published report. The iOS app caches the last successful copy locally.
+
+The current report builder is deterministic local-data preparation and publishes
+no invented player props or live injury claims. To add server-side AI enrichment,
+run it in the authorized publisher/CI workflow after validation, write the same
+schema atomically, and deploy the resulting `game_reports.json`; do not generate
+reports from a user expanding the Schedule UI or store provider credentials in the app.
+

@@ -1,11 +1,11 @@
 {
   "counts": {
-    "archived_games": 327,
-    "current_season_logs": 7592,
-    "events": 161873,
+    "archived_games": 336,
+    "current_season_logs": 7795,
+    "events": 166165,
     "games_without_events": 0,
     "games_without_ten_starters": 0,
-    "logs": 26973,
+    "logs": 27176,
     "roster": 531
   },
   "issues": [
@@ -14,7 +14,7 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-05T06:05:48.548308+00:00",
+  "last_updated": "2026-12-07T04:37:13.668132+00:00",
   "limitations": [
     "No direct history may mean no appearances or unresolved provider IDs; do not invent or fuzzy-match records.",
     "Non-null legacy stats do not prove original source completeness; older imports may contain default zeros.",
@@ -61,10 +61,6 @@
       "player_id": "4684269"
     },
     {
-      "name": "Ernest Udeh Jr.",
-      "player_id": "5106261"
-    },
-    {
       "name": "Tarik Biberovic",
       "player_id": "5148538"
     },
@@ -102,7 +98,7 @@
     }
   ],
   "source": "Local published-feed audit",
-  "source_updated_at": "2026-12-05T06:05:30.074269+00:00",
+  "source_updated_at": "2026-12-07T04:36:56.008194+00:00",
   "unavailable_feeds": [
     "team_advanced",
     "team_position_splits"

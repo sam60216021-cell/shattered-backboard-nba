@@ -119,6 +119,17 @@ def schedule(date: Optional[str] = Query(default=None)):
     return {**payload, "date": date or payload.get("date"), "games": games}
 
 
+@app.get("/nba/game_reports")
+def game_reports(game_ids: Optional[str] = Query(default=None)):
+    """Return already-published, durable reports only; this endpoint never runs AI."""
+    payload = load_json("game_reports.json", '{"reports": []}')
+    reports = payload.get("reports") or []
+    wanted = {value.strip() for value in (game_ids or "").split(",") if value.strip()}
+    if wanted:
+        reports = [report for report in reports if str(report.get("game_id") or report.get("gameID") or "") in wanted]
+    return {"reports": reports, "storage": "published_bundle", "generation": "asynchronous"}
+
+
 @app.get("/nba/standings")
 def standings():
     return load_json("standings.json", '{"standings": []}')
