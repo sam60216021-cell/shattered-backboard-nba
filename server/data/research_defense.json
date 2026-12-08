@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T04:36:56.008194+00:00",
+  "last_updated": "2026-12-08T22:12:40.898974+00:00",
   "limitations": "Not official NBA ratings. Position observations use source-listed box-score positions and per-player-game averages, not actual defensive assignments; limited to rows with observed positions. Not used to replace app prediction inputs.",
   "method": "Possessions estimated as mean of both teams: FGA - OREB + 0.44*FTA + total turnovers. Ratings are points per 100 estimated possessions across collected games only.",
   "season": 2027,
@@ -55,48 +55,48 @@
       "team": "ATL"
     },
     {
-      "end_date": "2026-12-02",
-      "estimated_defensive_rating": 116.88054723274355,
-      "estimated_offensive_rating": 109.3429061375243,
-      "games": 21,
-      "opponent_points_per_game": 118.14285714285714,
+      "end_date": "2026-12-07",
+      "estimated_defensive_rating": 115.83915831952154,
+      "estimated_offensive_rating": 109.84903077033945,
+      "games": 22,
+      "opponent_points_per_game": 116.9090909090909,
       "opponent_position_observations": [
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.7142857142857142,
-            "mp_seconds": 1632.857142857143,
-            "pts": 12.357142857142858,
-            "reb": 7.571428571428571,
-            "three_p": 0.5714285714285714
+            "ast": 1.6,
+            "mp_seconds": 1596.0,
+            "pts": 12.266666666666667,
+            "reb": 7.266666666666667,
+            "three_p": 0.5333333333333333
           },
-          "player_games": 14,
+          "player_games": 15,
           "position": "C",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.7741935483870968,
-            "mp_seconds": 1217.4193548387098,
-            "pts": 10.387096774193548,
-            "reb": 3.774193548387097,
-            "three_p": 1.2258064516129032
+            "ast": 1.7105263157894737,
+            "mp_seconds": 1181.0526315789473,
+            "pts": 9.289473684210526,
+            "reb": 3.6052631578947367,
+            "three_p": 1.1578947368421053
           },
-          "player_games": 31,
+          "player_games": 38,
           "position": "F",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 3.510204081632653,
-            "mp_seconds": 1404.4897959183672,
-            "pts": 12.020408163265307,
-            "reb": 3.3877551020408165,
-            "three_p": 1.6326530612244898
+            "ast": 3.462962962962963,
+            "mp_seconds": 1387.7777777777778,
+            "pts": 11.814814814814815,
+            "reb": 3.240740740740741,
+            "three_p": 1.6296296296296295
           },
-          "player_games": 49,
+          "player_games": 54,
           "position": "G",
           "start_date": "2026-11-16"
         }
@@ -106,8 +106,8 @@
     },
     {
       "end_date": "2026-12-05",
-      "estimated_defensive_rating": 104.03669402316223,
-      "estimated_offensive_rating": 112.47210164666187,
+      "estimated_defensive_rating": 104.03669402316221,
+      "estimated_offensive_rating": 112.47210164666184,
       "games": 23,
       "opponent_points_per_game": 102.95652173913044,
       "opponent_position_observations": [
@@ -155,48 +155,48 @@
       "team": "BOS"
     },
     {
-      "end_date": "2026-12-02",
-      "estimated_defensive_rating": 112.79079275522301,
-      "estimated_offensive_rating": 104.5116317102089,
-      "games": 20,
-      "opponent_points_per_game": 110.35,
+      "end_date": "2026-12-07",
+      "estimated_defensive_rating": 113.0064380604127,
+      "estimated_offensive_rating": 104.83729795965999,
+      "games": 21,
+      "opponent_points_per_game": 110.66666666666667,
       "opponent_position_observations": [
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 0.8181818181818182,
-            "mp_seconds": 1101.8181818181818,
-            "pts": 7.090909090909091,
-            "reb": 4.545454545454546,
-            "three_p": 0.2727272727272727
+            "ast": 0.9166666666666666,
+            "mp_seconds": 1180.0,
+            "pts": 8.0,
+            "reb": 5.0,
+            "three_p": 0.25
           },
-          "player_games": 11,
+          "player_games": 12,
           "position": "C",
           "start_date": "2026-11-17"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.9393939393939394,
-            "mp_seconds": 1445.4545454545455,
-            "pts": 10.242424242424242,
-            "reb": 3.9393939393939394,
-            "three_p": 1.1515151515151516
+            "ast": 2.027027027027027,
+            "mp_seconds": 1448.1081081081081,
+            "pts": 11.135135135135135,
+            "reb": 4.054054054054054,
+            "three_p": 1.162162162162162
           },
-          "player_games": 33,
+          "player_games": 37,
           "position": "F",
           "start_date": "2026-11-17"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 3.3448275862068964,
-            "mp_seconds": 1471.0344827586207,
-            "pts": 12.517241379310345,
-            "reb": 3.4482758620689653,
-            "three_p": 2.103448275862069
+            "ast": 3.5454545454545454,
+            "mp_seconds": 1487.2727272727273,
+            "pts": 11.757575757575758,
+            "reb": 3.393939393939394,
+            "three_p": 1.9090909090909092
           },
-          "player_games": 29,
+          "player_games": 33,
           "position": "G",
           "start_date": "2026-11-17"
         }
@@ -205,48 +205,48 @@
       "team": "CHA"
     },
     {
-      "end_date": "2026-12-03",
-      "estimated_defensive_rating": 115.23073302315477,
-      "estimated_offensive_rating": 109.9806289262632,
-      "games": 21,
-      "opponent_points_per_game": 121.23809523809524,
+      "end_date": "2026-12-07",
+      "estimated_defensive_rating": 115.468636221783,
+      "estimated_offensive_rating": 109.27043240056868,
+      "games": 22,
+      "opponent_points_per_game": 121.0909090909091,
       "opponent_position_observations": [
         {
-          "end_date": "2026-12-03",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 2.2777777777777777,
-            "mp_seconds": 1286.6666666666667,
-            "pts": 10.38888888888889,
-            "reb": 7.0,
-            "three_p": 0.5
+            "ast": 2.4210526315789473,
+            "mp_seconds": 1307.3684210526317,
+            "pts": 10.052631578947368,
+            "reb": 7.105263157894737,
+            "three_p": 0.47368421052631576
           },
-          "player_games": 18,
+          "player_games": 19,
           "position": "C",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-01",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.7096774193548387,
-            "mp_seconds": 1260.0,
-            "pts": 9.161290322580646,
-            "reb": 3.7419354838709675,
-            "three_p": 0.9354838709677419
+            "ast": 1.763157894736842,
+            "mp_seconds": 1250.5263157894738,
+            "pts": 9.710526315789474,
+            "reb": 3.9473684210526314,
+            "three_p": 1.131578947368421
           },
-          "player_games": 31,
+          "player_games": 38,
           "position": "F",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-03",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 2.9183673469387754,
-            "mp_seconds": 1410.6122448979593,
-            "pts": 11.510204081632653,
-            "reb": 3.020408163265306,
-            "three_p": 1.3265306122448979
+            "ast": 2.811320754716981,
+            "mp_seconds": 1385.6603773584907,
+            "pts": 11.18867924528302,
+            "reb": 2.8679245283018866,
+            "three_p": 1.2830188679245282
           },
-          "player_games": 49,
+          "player_games": 53,
           "position": "G",
           "start_date": "2026-11-16"
         }
@@ -455,48 +455,48 @@
       "team": "DET"
     },
     {
-      "end_date": "2026-12-01",
-      "estimated_defensive_rating": 110.59195900373034,
-      "estimated_offensive_rating": 109.69704962508006,
-      "games": 21,
-      "opponent_points_per_game": 111.80952380952381,
+      "end_date": "2026-12-07",
+      "estimated_defensive_rating": 110.59903702176113,
+      "estimated_offensive_rating": 109.79207201714351,
+      "games": 22,
+      "opponent_points_per_game": 112.13636363636364,
       "opponent_position_observations": [
         {
-          "end_date": "2026-12-01",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.5333333333333334,
-            "mp_seconds": 1076.0,
-            "pts": 7.6,
-            "reb": 6.333333333333333,
-            "three_p": 0.6
+            "ast": 1.4705882352941178,
+            "mp_seconds": 1048.235294117647,
+            "pts": 7.235294117647059,
+            "reb": 6.117647058823529,
+            "three_p": 0.5294117647058824
           },
-          "player_games": 15,
+          "player_games": 17,
           "position": "C",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-01",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 2.15,
-            "mp_seconds": 1281.0,
-            "pts": 11.45,
-            "reb": 4.1,
-            "three_p": 1.475
+            "ast": 2.1777777777777776,
+            "mp_seconds": 1301.3333333333333,
+            "pts": 11.377777777777778,
+            "reb": 4.133333333333334,
+            "three_p": 1.4444444444444444
           },
-          "player_games": 40,
+          "player_games": 45,
           "position": "F",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-01",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 3.611111111111111,
-            "mp_seconds": 1330.0,
-            "pts": 8.75,
-            "reb": 2.7777777777777777,
-            "three_p": 1.2777777777777777
+            "ast": 3.425,
+            "mp_seconds": 1330.5,
+            "pts": 9.275,
+            "reb": 2.7,
+            "three_p": 1.4
           },
-          "player_games": 36,
+          "player_games": 40,
           "position": "G",
           "start_date": "2026-11-16"
         }
@@ -555,48 +555,48 @@
       "team": "HOU"
     },
     {
-      "end_date": "2026-12-02",
-      "estimated_defensive_rating": 112.03687289487681,
-      "estimated_offensive_rating": 109.3777698989541,
-      "games": 22,
-      "opponent_points_per_game": 114.9090909090909,
+      "end_date": "2026-12-07",
+      "estimated_defensive_rating": 111.92193466270685,
+      "estimated_offensive_rating": 110.56427662282564,
+      "games": 23,
+      "opponent_points_per_game": 114.69565217391305,
       "opponent_position_observations": [
         {
-          "end_date": "2026-12-01",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.7333333333333334,
-            "mp_seconds": 1136.0,
-            "pts": 8.0,
-            "reb": 6.6,
-            "three_p": 0.5333333333333333
+            "ast": 1.588235294117647,
+            "mp_seconds": 1136.4705882352941,
+            "pts": 8.352941176470589,
+            "reb": 6.0,
+            "three_p": 0.5294117647058824
           },
-          "player_games": 15,
+          "player_games": 17,
           "position": "C",
           "start_date": "2026-11-18"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.608695652173913,
-            "mp_seconds": 1181.7391304347825,
-            "pts": 9.73913043478261,
-            "reb": 4.260869565217392,
-            "three_p": 1.2173913043478262
+            "ast": 1.75,
+            "mp_seconds": 1178.5714285714287,
+            "pts": 9.75,
+            "reb": 4.321428571428571,
+            "three_p": 1.25
           },
-          "player_games": 23,
+          "player_games": 28,
           "position": "F",
           "start_date": "2026-11-18"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 3.0851063829787235,
-            "mp_seconds": 1507.659574468085,
-            "pts": 12.361702127659575,
-            "reb": 3.234042553191489,
-            "three_p": 1.7234042553191489
+            "ast": 3.076923076923077,
+            "mp_seconds": 1483.8461538461538,
+            "pts": 11.923076923076923,
+            "reb": 3.1538461538461537,
+            "three_p": 1.6153846153846154
           },
-          "player_games": 47,
+          "player_games": 52,
           "position": "G",
           "start_date": "2026-11-18"
         }
@@ -630,7 +630,7 @@
             "ast": 2.3181818181818183,
             "mp_seconds": 1513.6363636363637,
             "pts": 12.318181818181818,
-            "reb": 5.4772727272727275,
+            "reb": 5.5,
             "three_p": 1.2954545454545454
           },
           "player_games": 44,
@@ -755,48 +755,48 @@
       "team": "MEM"
     },
     {
-      "end_date": "2026-12-03",
-      "estimated_defensive_rating": 112.43790164532155,
-      "estimated_offensive_rating": 113.80520486759947,
-      "games": 21,
-      "opponent_points_per_game": 117.47619047619048,
+      "end_date": "2026-12-07",
+      "estimated_defensive_rating": 113.52246481021486,
+      "estimated_offensive_rating": 113.60962217283306,
+      "games": 22,
+      "opponent_points_per_game": 118.4090909090909,
       "opponent_position_observations": [
         {
-          "end_date": "2026-12-03",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.6153846153846154,
-            "mp_seconds": 1200.0,
-            "pts": 8.538461538461538,
-            "reb": 5.769230769230769,
-            "three_p": 0.3076923076923077
+            "ast": 1.7333333333333334,
+            "mp_seconds": 1148.0,
+            "pts": 8.466666666666667,
+            "reb": 5.933333333333334,
+            "three_p": 0.26666666666666666
           },
-          "player_games": 13,
+          "player_games": 15,
           "position": "C",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-03",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 2.52,
-            "mp_seconds": 1305.6,
-            "pts": 11.36,
-            "reb": 5.44,
-            "three_p": 0.96
+            "ast": 2.3,
+            "mp_seconds": 1248.0,
+            "pts": 11.0,
+            "reb": 5.033333333333333,
+            "three_p": 1.0
           },
-          "player_games": 25,
+          "player_games": 30,
           "position": "F",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-03",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 2.977777777777778,
-            "mp_seconds": 1482.6666666666667,
-            "pts": 11.422222222222222,
-            "reb": 2.9555555555555557,
-            "three_p": 1.6222222222222222
+            "ast": 3.0392156862745097,
+            "mp_seconds": 1462.3529411764705,
+            "pts": 11.568627450980392,
+            "reb": 2.8627450980392157,
+            "three_p": 1.7058823529411764
           },
-          "player_games": 45,
+          "player_games": 51,
           "position": "G",
           "start_date": "2026-11-16"
         }
@@ -893,7 +893,7 @@
             "ast": 2.740740740740741,
             "mp_seconds": 1452.2222222222222,
             "pts": 10.666666666666666,
-            "reb": 2.8703703703703702,
+            "reb": 2.8518518518518516,
             "three_p": 1.5185185185185186
           },
           "player_games": 54,
@@ -905,48 +905,48 @@
       "team": "MIN"
     },
     {
-      "end_date": "2026-12-02",
-      "estimated_defensive_rating": 115.49398832587765,
-      "estimated_offensive_rating": 109.17466283072524,
-      "games": 23,
-      "opponent_points_per_game": 120.78260869565217,
+      "end_date": "2026-12-07",
+      "estimated_defensive_rating": 115.33043083755841,
+      "estimated_offensive_rating": 109.24155715979911,
+      "games": 24,
+      "opponent_points_per_game": 120.75,
       "opponent_position_observations": [
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 0.8571428571428571,
-            "mp_seconds": 1200.0,
-            "pts": 6.857142857142857,
-            "reb": 6.285714285714286,
-            "three_p": 0.42857142857142855
+            "ast": 0.8125,
+            "mp_seconds": 1143.75,
+            "pts": 6.875,
+            "reb": 6.375,
+            "three_p": 0.375
           },
-          "player_games": 14,
+          "player_games": 16,
           "position": "C",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 1.7777777777777777,
-            "mp_seconds": 1271.6666666666667,
-            "pts": 9.583333333333334,
-            "reb": 4.833333333333333,
-            "three_p": 1.0277777777777777
+            "ast": 1.9024390243902438,
+            "mp_seconds": 1264.3902439024391,
+            "pts": 9.097560975609756,
+            "reb": 5.024390243902439,
+            "three_p": 0.9512195121951219
           },
-          "player_games": 36,
+          "player_games": 41,
           "position": "F",
           "start_date": "2026-11-16"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 3.1956521739130435,
-            "mp_seconds": 1493.4782608695652,
-            "pts": 12.782608695652174,
-            "reb": 3.130434782608696,
-            "three_p": 1.8043478260869565
+            "ast": 3.0980392156862746,
+            "mp_seconds": 1481.1764705882354,
+            "pts": 13.058823529411764,
+            "reb": 3.156862745098039,
+            "three_p": 1.8627450980392157
           },
-          "player_games": 46,
+          "player_games": 51,
           "position": "G",
           "start_date": "2026-11-16"
         }
@@ -1355,48 +1355,48 @@
       "team": "SAS"
     },
     {
-      "end_date": "2026-12-02",
-      "estimated_defensive_rating": 111.51743709883243,
-      "estimated_offensive_rating": 112.42214730586822,
-      "games": 21,
-      "opponent_points_per_game": 111.52380952380952,
+      "end_date": "2026-12-07",
+      "estimated_defensive_rating": 111.5040546928979,
+      "estimated_offensive_rating": 112.64045965307827,
+      "games": 22,
+      "opponent_points_per_game": 111.5,
       "opponent_position_observations": [
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 2.4545454545454546,
-            "mp_seconds": 1396.3636363636363,
-            "pts": 11.090909090909092,
-            "reb": 6.454545454545454,
-            "three_p": 1.0
+            "ast": 2.3076923076923075,
+            "mp_seconds": 1416.923076923077,
+            "pts": 11.23076923076923,
+            "reb": 6.6923076923076925,
+            "three_p": 1.0769230769230769
           },
-          "player_games": 11,
+          "player_games": 13,
           "position": "C",
           "start_date": "2026-11-17"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 2.066666666666667,
-            "mp_seconds": 1480.0,
-            "pts": 10.566666666666666,
-            "reb": 4.833333333333333,
-            "three_p": 1.0333333333333334
+            "ast": 1.9705882352941178,
+            "mp_seconds": 1454.1176470588234,
+            "pts": 10.470588235294118,
+            "reb": 4.882352941176471,
+            "three_p": 0.9705882352941176
           },
-          "player_games": 30,
+          "player_games": 34,
           "position": "F",
           "start_date": "2026-11-17"
         },
         {
-          "end_date": "2026-12-02",
+          "end_date": "2026-12-07",
           "per_player_game_means": {
-            "ast": 2.3255813953488373,
-            "mp_seconds": 1289.3023255813953,
-            "pts": 10.162790697674419,
-            "reb": 2.3488372093023258,
-            "three_p": 1.0232558139534884
+            "ast": 2.2291666666666665,
+            "mp_seconds": 1285.0,
+            "pts": 10.104166666666666,
+            "reb": 2.3125,
+            "three_p": 1.0833333333333333
           },
-          "player_games": 43,
+          "player_games": 48,
           "position": "G",
           "start_date": "2026-11-17"
         }

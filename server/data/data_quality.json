@@ -1,11 +1,11 @@
 {
   "counts": {
-    "archived_games": 336,
-    "current_season_logs": 7795,
-    "events": 166165,
+    "archived_games": 340,
+    "current_season_logs": 7888,
+    "events": 168210,
     "games_without_events": 0,
     "games_without_ten_starters": 0,
-    "logs": 27176,
+    "logs": 27269,
     "roster": 531
   },
   "issues": [
@@ -14,7 +14,7 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-07T04:37:13.668132+00:00",
+  "last_updated": "2026-12-08T22:12:58.649150+00:00",
   "limitations": [
     "No direct history may mean no appearances or unresolved provider IDs; do not invent or fuzzy-match records.",
     "Non-null legacy stats do not prove original source completeness; older imports may contain default zeros.",
@@ -51,10 +51,6 @@
     {
       "name": "Henri Veesaar",
       "player_id": "5105571"
-    },
-    {
-      "name": "Tyler Bilodeau",
-      "player_id": "5105626"
     },
     {
       "name": "Kylan Boswell",
@@ -98,7 +94,7 @@
     }
   ],
   "source": "Local published-feed audit",
-  "source_updated_at": "2026-12-07T04:36:56.008194+00:00",
+  "source_updated_at": "2026-12-08T22:12:40.898974+00:00",
   "unavailable_feeds": [
     "team_advanced",
     "team_position_splits"
