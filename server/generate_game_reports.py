@@ -47,9 +47,19 @@ def build_reports(schedule, standings):
     return reports
 
 
+def preserve_ai_reports(reports, previous):
+    """Routine feed updates must not replace a paid report with placeholder text."""
+    saved = {r.get("gameID"): r for r in previous
+             if str(r.get("policyVersion", "")).startswith("nba-midnight-ai-")}
+    return [saved.get(report["gameID"], report) for report in reports]
+
+
 def main():
     reports = build_reports(load("schedule.json", {"games": []}), load("standings.json", {"standings": []}))
-    (DATA / "game_reports.json").write_text(json.dumps({"reports": reports}, indent=2, sort_keys=True), encoding="utf-8")
+    reports = preserve_ai_reports(reports, load("game_reports.json", {}).get("reports", []))
+    temporary = DATA / "game_reports.json.tmp"
+    temporary.write_text(json.dumps({"reports": reports}, indent=2, sort_keys=True), encoding="utf-8")
+    temporary.replace(DATA / "game_reports.json")
 
 
 if __name__ == "__main__":

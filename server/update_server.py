@@ -22,7 +22,7 @@ from urllib.request import Request, urlopen
 from export_app_bundle import export_bundle
 from audit_data import audit
 from research_enrichment import enrich_injuries, parse_history, defensive_research, fill_missing_history
-from generate_game_reports import build_reports
+from generate_game_reports import build_reports, preserve_ai_reports
 
 
 ROOT = Path(__file__).resolve().parent
@@ -637,7 +637,9 @@ def main() -> None:
     write_json(args.output / "standings.json", standings)
     # Reports are published alongside the validated snapshot, making them durable
     # across hosting sleep/restarts. The app only reads this artifact.
-    write_json(args.output / "game_reports.json", {"reports": build_reports(schedule, standings)})
+    report_path = args.output / "game_reports.json"
+    previous_reports = json.loads(report_path.read_text()).get("reports", []) if report_path.exists() else []
+    write_json(report_path, {"reports": preserve_ai_reports(build_reports(schedule, standings), previous_reports)})
     quality = audit(args.output)
     write_json(args.output / "data_quality.json", quality)
     print(f"Data audit: {len(quality['issues'])} integrity issues; {len(quality['roster_without_direct_history'])} roster IDs without direct history", flush=True)
