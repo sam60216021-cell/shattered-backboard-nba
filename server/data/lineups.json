@@ -1,8 +1,100 @@
 {
-  "date": "2026-12-09",
-  "game_count": 0,
-  "games_with_lineups": 0,
-  "last_updated": "2026-12-10T06:14:59.802211+00:00",
-  "rows": [],
+  "date": "2026-12-11",
+  "game_count": 1,
+  "games_with_lineups": 1,
+  "last_updated": "2026-12-12T06:37:07.623271+00:00",
+  "rows": [
+    {
+      "away": "SAS",
+      "away_lineup": [
+        {
+          "name": "De'Aaron Fox",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "OUT",
+          "team": "SAS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        },
+        {
+          "name": "Stephon Castle",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        },
+        {
+          "name": "Dylan Harper",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        },
+        {
+          "name": "Devin Vassell",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        },
+        {
+          "name": "Victor Wembanyama",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        }
+      ],
+      "date": "2026-12-11",
+      "game_id": "401909456",
+      "home": "BOS",
+      "home_lineup": [
+        {
+          "name": "Derrick White",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BOS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        },
+        {
+          "name": "Jordan Walsh",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BOS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        },
+        {
+          "name": "Jayson Tatum",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BOS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        },
+        {
+          "name": "Paul George",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BOS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        },
+        {
+          "name": "Neemias Queta",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BOS",
+          "updated_at": "2026-12-12T06:37:07.623271+00:00"
+        }
+      ],
+      "time": "2026-12-12T01:00Z"
+    }
+  ],
   "source": "RotoWire starting lineups"
 }

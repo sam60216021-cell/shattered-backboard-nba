@@ -1,136 +1,6 @@
 {
   "reports": [
     {
-      "analysis": "Pre-game NBA report for NYK at CHA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: NYK at CHA on 2026-12-10"
-      ],
-      "gameID": "401937107",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034447+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for CHI at ORL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: CHI at ORL on 2026-12-10"
-      ],
-      "gameID": "401937108",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034457+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for IND at WAS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: IND at WAS on 2026-12-10"
-      ],
-      "gameID": "401937109",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034459+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for DET at PHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: DET at PHI on 2026-12-10"
-      ],
-      "gameID": "401938680",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034461+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for NOP at BKN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: NOP at BKN on 2026-12-10"
-      ],
-      "gameID": "401937110",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034464+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for CLE at MIA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: CLE at MIA on 2026-12-10"
-      ],
-      "gameID": "401937111",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034466+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for TOR at MIL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: TOR at MIL on 2026-12-10"
-      ],
-      "gameID": "401937112",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034468+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for POR at DAL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: POR at DAL on 2026-12-10"
-      ],
-      "gameID": "401938765",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034469+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for OKC at PHX. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: OKC at PHX on 2026-12-10"
-      ],
-      "gameID": "401937113",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034471+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for DEN at GSW. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: DEN at GSW on 2026-12-10"
-      ],
-      "gameID": "401937114",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034473+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for UTA at LAL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: UTA at LAL on 2026-12-10"
-      ],
-      "gameID": "401937115",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034475+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for MIN at SAC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: MIN at SAC on 2026-12-10"
-      ],
-      "gameID": "401937116",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034476+00:00"
-    },
-    {
-      "analysis": "Pre-game NBA report for HOU at LAC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: HOU at LAC on 2026-12-10"
-      ],
-      "gameID": "401937117",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034478+00:00"
-    },
-    {
       "analysis": "Pre-game NBA report for SAS at BOS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
       "evidence": [
         "Scheduled NBA game: SAS at BOS on 2026-12-11"
@@ -138,7 +8,7 @@
       "gameID": "401909456",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034480+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525724+00:00"
     },
     {
       "analysis": "Pre-game NBA report for MIL at MEM. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -148,7 +18,7 @@
       "gameID": "401910090",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034482+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525733+00:00"
     },
     {
       "analysis": "Pre-game NBA report for CHA at WAS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -158,7 +28,7 @@
       "gameID": "401910091",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034483+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525735+00:00"
     },
     {
       "analysis": "Pre-game NBA report for ORL at PHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -168,7 +38,7 @@
       "gameID": "401910092",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034485+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525737+00:00"
     },
     {
       "analysis": "Pre-game NBA report for GSW at CLE. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -178,7 +48,7 @@
       "gameID": "401910093",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034487+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525739+00:00"
     },
     {
       "analysis": "Pre-game NBA report for NYK at MIA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -188,7 +58,7 @@
       "gameID": "401910094",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034489+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525740+00:00"
     },
     {
       "analysis": "Pre-game NBA report for MIN at PHX. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -198,7 +68,7 @@
       "gameID": "401910095",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034490+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525742+00:00"
     },
     {
       "analysis": "Pre-game NBA report for DEN at UTA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -208,7 +78,7 @@
       "gameID": "401910096",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034492+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525743+00:00"
     },
     {
       "analysis": "Pre-game NBA report for ATL at POR. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -218,7 +88,7 @@
       "gameID": "401910097",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034494+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525745+00:00"
     },
     {
       "analysis": "Pre-game NBA report for BOS at BKN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -228,7 +98,7 @@
       "gameID": "401910098",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034496+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525747+00:00"
     },
     {
       "analysis": "Pre-game NBA report for TOR at OKC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -238,7 +108,7 @@
       "gameID": "401910099",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034497+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525748+00:00"
     },
     {
       "analysis": "Pre-game NBA report for DET at IND. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -248,7 +118,7 @@
       "gameID": "401910100",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034499+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525750+00:00"
     },
     {
       "analysis": "Pre-game NBA report for HOU at CHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -258,7 +128,7 @@
       "gameID": "401910101",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034501+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525751+00:00"
     },
     {
       "analysis": "Pre-game NBA report for LAC at SAS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -268,7 +138,7 @@
       "gameID": "401910102",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034503+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525753+00:00"
     },
     {
       "analysis": "Pre-game NBA report for NOP at SAC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
@@ -278,7 +148,137 @@
       "gameID": "401910103",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-10T06:15:10.034504+00:00"
+      "publishedAt": "2026-12-12T06:37:19.525754+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for TOR at CHA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: TOR at CHA on 2026-12-14"
+      ],
+      "gameID": "401910104",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525756+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for BKN at DET. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: BKN at DET on 2026-12-14"
+      ],
+      "gameID": "401910105",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525757+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for PHI at ORL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: PHI at ORL on 2026-12-14"
+      ],
+      "gameID": "401910106",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525758+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for WAS at BOS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: WAS at BOS on 2026-12-14"
+      ],
+      "gameID": "401910107",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525761+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for MIA at CHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: MIA at CHI on 2026-12-14"
+      ],
+      "gameID": "401910108",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525762+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for MIL at DAL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: MIL at DAL on 2026-12-14"
+      ],
+      "gameID": "401910109",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525764+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for GSW at MEM. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: GSW at MEM on 2026-12-14"
+      ],
+      "gameID": "401910110",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525765+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for NYK at HOU. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: NYK at HOU on 2026-12-14"
+      ],
+      "gameID": "401910111",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525767+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for ATL at PHX. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: ATL at PHX on 2026-12-14"
+      ],
+      "gameID": "401910112",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525768+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for MIN at UTA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: MIN at UTA on 2026-12-14"
+      ],
+      "gameID": "401910113",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525770+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for NOP at LAL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: NOP at LAL on 2026-12-14"
+      ],
+      "gameID": "401910114",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525771+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for SAS at CLE. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: SAS at CLE on 2026-12-15"
+      ],
+      "gameID": "401910115",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525773+00:00"
+    },
+    {
+      "analysis": "Pre-game NBA report for DEN at POR. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: DEN at POR on 2026-12-15"
+      ],
+      "gameID": "401910116",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2026-12-12T06:37:19.525774+00:00"
     }
   ]
 }

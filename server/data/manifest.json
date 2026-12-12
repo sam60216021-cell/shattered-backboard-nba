@@ -2,54 +2,54 @@
   "feeds": {
     "data_quality": {
       "bytes": 2256,
-      "sha256": "ab2667ebde6e9c0de110baf4e5e9e0a2bdbe0baaa1de17c9543e712566b936f0"
+      "sha256": "2f7fc248b92e2f156ccdd27d4d4469acd5f761bda2813d6b083a7830b033be3e"
     },
     "game_details": {
-      "bytes": 55445038,
-      "sha256": "d3b9ae766457ff5b79c52ec1d3ae6a4c655c78e231572a74a9ebb0a126f1dc16"
+      "bytes": 57703846,
+      "sha256": "d4a1ae1fbf5de1f96c356bd8964baac9c671a85be33a1a7e6f59dd3bf20226de"
     },
     "game_reports": {
       "bytes": 11670,
-      "sha256": "c8996298c6a2de6149076a937cde797b7be45f4b55ef36c5957a9f72e7f16fa1"
+      "sha256": "c0e57fa5b24f733c5741952863f67eb4927ab93ffbe605bd81b76fc08b68d434"
     },
     "history_backfill": {
       "bytes": 4211,
       "sha256": "c142133f9485935f27b89e19f81867b9fdda4c441969ae7bc776e2a8697f25d0"
     },
     "lineups": {
-      "bytes": 182,
-      "sha256": "3a4f786dace633a7e5878d2a95435c715a37b21df1f39fb80a98e03805813d56"
+      "bytes": 2714,
+      "sha256": "8ddc81a34fce2cb691338c3f0f3c9f64bde6acda49f8b7e071079c79bdbe87f1"
     },
     "player_advanced": {
-      "bytes": 123349,
-      "sha256": "6f06991479e58d2d74caac5162900f9104742814443ab5610573f6e89752e028"
+      "bytes": 123355,
+      "sha256": "0d5c2c6fa3e3ff4ad05f3dc331a484a287a2fb09bea37c708a840da89b85b36e"
     },
     "player_logs": {
-      "bytes": 12867853,
-      "sha256": "3296d245795fd7942d14450c5824d839632ac101830d1fb5027d07f8ab2f8419"
+      "bytes": 13028469,
+      "sha256": "6b6c504b4adc2ae7f287174c732bcc1dbb3db25e580bdd40557dee78525a5644"
     },
     "research_defense": {
-      "bytes": 45557,
-      "sha256": "b791f75507a2f5789a49f1eaca19216ed59341c4f5338bab7b40a8c7e57c12d2"
+      "bytes": 45282,
+      "sha256": "747077ec2be1e4830f8de2eb305a05100e95b4278d026bddc21a5c51a6e79632"
     },
     "roster": {
-      "bytes": 209463,
-      "sha256": "af1ab77a44079ef90d7b87cd4473336257fadfacd1c2f72c8887a924e420b6db"
+      "bytes": 204380,
+      "sha256": "8be104621656c5366c8ca9a9d18da40b10ec902286b6e3254d09c0128617b72d"
     },
     "schedule": {
-      "bytes": 7541,
-      "sha256": "e55bed8843c4e29bee9bdd39bf5a12662ac48123b0e5d245574ba67fbaa39a3a"
+      "bytes": 7539,
+      "sha256": "8aa74489688fc7c00100edb25d3cb61c891a38282d317936b3fdb042b7cf596a"
     },
     "standings": {
-      "bytes": 13521,
-      "sha256": "31f62399d3eb1b37e64f54ddc050e9463bed86a3b60e9771089c2669b97b059a"
+      "bytes": 13460,
+      "sha256": "f3cb665165808983f3a09204f9f87312289140924cad19ac09d0e13e9d069439"
     },
     "stats": {
-      "bytes": 185012,
-      "sha256": "6c4e98d69f10448f81e0ead5c0a2d3805cb2b1a940473478a7c4f175cd3d6a4d"
+      "bytes": 185063,
+      "sha256": "e3a881e18e8305acca1931f887756b9f798d96a18d175af6330f2e4f0544b53f"
     }
   },
-  "generated_at": "2026-12-10T06:14:59.802211+00:00",
+  "generated_at": "2026-12-12T06:37:07.623271+00:00",
   "schema_version": 3,
   "season": 2027,
   "source": "desktop-nba-updater"
