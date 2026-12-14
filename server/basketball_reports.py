@@ -8,7 +8,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-POLICY = "nba-researched-five-v3"
+POLICY = "nba-researched-five-v4"
 DATA = Path(__file__).resolve().parent / "data"
 FEEDS = ("schedule", "roster", "player_logs", "lineups", "player_advanced",
          "team_advanced", "team_position_splits", "research_defense", "standings")

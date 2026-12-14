@@ -63,7 +63,9 @@ def generate(packet, progress=lambda value: None, request=post, clock=lambda: da
             raise ValueError("Game started; pregame generation stopped")
         payload = {"model": MODEL, "store": False, "service_tier": "default", "instructions": INSTRUCTIONS,
                    "input": inputs, "max_output_tokens": 12000, **options}
-        count_payload = {k: v for k, v in payload.items() if k not in ("store", "service_tier", "max_output_tokens")}
+        # Match the existing Chat engine: counting accepts input fields, not
+        # generation options such as tool_choice, max_tool_calls or include.
+        count_payload = {k: payload[k] for k in ("model", "instructions", "input", "tools") if k in payload}
         try:
             count = request("responses/input_tokens", count_payload).get("input_tokens")
         except Exception as error:

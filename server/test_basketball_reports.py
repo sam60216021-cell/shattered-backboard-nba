@@ -104,6 +104,7 @@ class BasketballReportTests(unittest.TestCase):
                  "rationale": "Recent minutes plus matchup support.", "source_urls": ["https://nba.com/report"]}]}
         def request(path, body):
             if path.endswith("input_tokens"):
+                self.assertLessEqual(set(body), {"model", "instructions", "input", "tools"})
                 return {"input_tokens": 1000}
             calls.append(body)
             output = [{"type": "message", "content": [{"type": "output_text", "text": json.dumps(final) if len(calls) == 3 else "Evidence reviewed"}]}]
