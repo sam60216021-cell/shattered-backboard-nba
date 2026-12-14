@@ -80,6 +80,11 @@ def save_reports(reports):
 def main():
     now = datetime.now(timezone.utc)
     expected = fingerprint()
+    wait_snapshot(expected)
+    readiness = api("/nba/reports/readiness", authenticated=True)
+    print(json.dumps({"providerReadiness": readiness}), flush=True)
+    if not readiness.get("ready"):
+        raise RuntimeError("Render provider readiness failed before any new report reservation")
     reports = read(DATA, "game_reports", {}).get("reports", [])
     completed = {r["gameID"] for r in reports if r.get("predictions")}
     claims = read(DATA, "report_claims", {}).get("claims", [])

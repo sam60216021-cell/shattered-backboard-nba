@@ -10,7 +10,8 @@ from fastapi import APIRouter, Header, HTTPException
 from pydantic import BaseModel, Field
 
 from basketball_reports import DATA, POLICY, build_packet, fingerprint, read
-from report_generation import generate
+from report_generation import generate, post, MODEL
+from chat_api import ProviderFailure
 from report_identity import verify_scheduler
 
 router = APIRouter()
@@ -46,6 +47,18 @@ def get_job(batch_id: str, authorization: str = Header(default="")):
     if not job:
         raise HTTPException(404, "Job not present on this instance; never automatically repeat paid analysis")
     return {**job, "instance": INSTANCE}
+
+
+@router.get("/nba/reports/readiness")
+def readiness(authorization: str = Header(default="")):
+    """Validate provider access without generating tokens or spending a reservation."""
+    authenticate(authorization)
+    try:
+        result = post("responses/input_tokens", {"model": MODEL, "input": "NBA report readiness check"})
+        return {"ready": isinstance(result.get("input_tokens"), int), "model": MODEL, "paidCallsStarted": 0}
+    except ProviderFailure as error:
+        return {"ready": False, "model": MODEL, "paidCallsStarted": 0, "providerStatus": error.status,
+                "providerCode": error.code, "endpoint": error.path}
 
 
 def work(batch_id, claims):
