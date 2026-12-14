@@ -88,7 +88,7 @@ def main():
     reports = read(DATA, "game_reports", {}).get("reports", [])
     completed = {r["gameID"] for r in reports if r.get("predictions")}
     claims = read(DATA, "report_claims", {}).get("claims", [])
-    attempted = {c["gameID"] for c in claims}
+    attempted = {c["gameID"] for c in claims if c.get("status") not in ("authentication_blocked", "preflight_failed", "not_started")}
     # Durable rolling-day reservations, independent of Render's temporary disk.
     recent = [c for c in claims if c.get("reservedAt", "") > (now-timedelta(days=1)).isoformat()]
     allowance = float(os.environ.get("NBA_REPORT_DAILY_USD", "2"))
@@ -153,8 +153,17 @@ def main():
             raise RuntimeError("Report batch timed out; reservations retained")
     finally:
         saved = {r["gameID"]: r for r in read(DATA, "game_reports", {}).get("reports", []) if r.get("predictions")}
+        failures = {e["gameID"]: e for e in (result or {}).get("errors", [])}
+        skipped = set((result or {}).get("skippedGameIDs", []))
         for c in additions:
             c["status"] = "completed" if c["gameID"] in saved else "unresolved"
+            error = failures.get(c["gameID"], {})
+            if error:
+                c["diagnostics"] = error
+            if error.get("stage") == "input_preflight" and error.get("paidCallsStarted") == 0:
+                c.update(status="preflight_failed", reservedUSD=0)
+            elif c["gameID"] in skipped:
+                c.update(status="not_started", reservedUSD=0)
             if c["gameID"] in saved:
                 c["reservedUSD"] = saved[c["gameID"]].get("estimatedCost", BUDGET)
         write_json(DATA / "report_claims.json", {"claims": claims})

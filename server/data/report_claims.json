@@ -4,81 +4,121 @@
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910104",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849027+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910105",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849087+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910106",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849089+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910107",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849090+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910108",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849091+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910109",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849092+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910110",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849093+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910111",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849094+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910112",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849095+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     },
     {
       "batchID": "ca87bfc14cea49e68638fc67264fb9d2",
       "fingerprint": "4a6500817c5c89c7b3ecadbe314d42763a0a8fc89256f620d6c965e5518007c3",
       "gameID": "401910113",
+      "originalReservedUSD": 0.2,
+      "recoveryEvidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49235221692",
+      "recoveryReason": "Original batch failed at local-analysis entry with no report output. Subsequent no-generation preflight of unchanged Render credentials confirmed HTTP 401. Allow a fresh attempt only after provider readiness succeeds.",
+      "recoveryReviewedAt": "2026-12-14T07:29:45.849096+00:00",
       "reservedAt": "2026-12-14T07:21:49.692546+00:00",
-      "reservedUSD": 0.2,
-      "status": "unresolved"
+      "reservedUSD": 0,
+      "status": "authentication_blocked"
     }
   ]
 }

@@ -4,10 +4,11 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-POLICY = "nba-researched-five-v2"
+POLICY = "nba-researched-five-v3"
 DATA = Path(__file__).resolve().parent / "data"
 FEEDS = ("schedule", "roster", "player_logs", "lineups", "player_advanced",
          "team_advanced", "team_position_splits", "research_defense", "standings")
@@ -166,7 +167,7 @@ def validate(result, packet, sources, generated_at):
         if not player or stat not in player["baseline"] or key in seen or not number(value) or not 0 <= value <= 150:
             continue
         rationale = str(pick.get("rationale", "")).strip()
-        if not rationale or any(word in rationale.upper().split() for word in ("OVER", "UNDER")):
+        if not rationale or re.search(r"\b(?:take|bet|play|recommend)\s+(?:the\s+)?(?:over|under)\b", rationale, re.I):
             continue
         cited = [u for u in pick.get("source_urls", []) if u in sources]
         rank = len(predictions) + 1
@@ -182,9 +183,17 @@ def validate(result, packet, sources, generated_at):
             break
     if not predictions or not str(result.get("analysis", "")).strip():
         raise ValueError("No valid numerical plays returned; no completed report published")
+    # The current app forwards the first eight evidence strings into Chat. Keep
+    # each selected play's own reasoning and measured basis within that window.
+    review_evidence = []
+    for prediction in predictions:
+        player = players[prediction["playerID"]]
+        review_evidence.append(f"{prediction['label']}. Original reasoning: {prediction['rationale']} "
+                               f"Recent-game reference: {prediction['baseline']['value']} from {prediction['baseline']['observations']} observed games. "
+                               f"Recent minutes: {player['recent_minutes']}. Sources: {', '.join(prediction['sourceURLs']) or 'not independently verified'}.")
     return {"gameID": str(packet["game"]["game_id"]), "analysis": result["analysis"],
             "predictions": predictions, "publishedAt": generated_at, "generatedAt": generated_at,
             "lastUpdatedAt": generated_at, "policyVersion": POLICY, "status": "completed",
-            "dataFingerprint": packet["data_fingerprint"], "evidence": list(sources),
+            "dataFingerprint": packet["data_fingerprint"], "evidence": review_evidence + sorted(sources),
             "supportingData": packet, "recommendationFormat": "five_ranked_numerical_plays",
             "researchLimitations": packet["limitations"]}

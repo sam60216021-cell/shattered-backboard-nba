@@ -66,7 +66,7 @@ def work(batch_id, claims):
         with LOCK:
             JOBS[batch_id].update(values)
     errors = []
-    for claim in claims:
+    for index, claim in enumerate(claims):
         gid = claim["gameID"]
         try:
             # The immutable server snapshot and fresh tipoff check are used for every game.
@@ -84,6 +84,7 @@ def work(batch_id, claims):
             # A provider/configuration failure affects the batch, not just one
             # player. Stop here instead of submitting the same failure repeatedly.
             if details.get("stage") in ("input_preflight", "generation"):
+                update(skippedGameIDs=[c["gameID"] for c in claims[index+1:]])
                 break
     update(status="completed" if not errors else "completed_with_errors", progress="Research finished; publishing completed reports")
 
@@ -109,6 +110,6 @@ def start(body: StartBatch, authorization: str = Header(default="")):
             return {"batchID": body.batch_id, "instance": INSTANCE, "status": JOBS[body.batch_id]["status"]}
         if any(j["status"] == "running" for j in JOBS.values()):
             raise HTTPException(409, "Another report batch is running")
-        JOBS[body.batch_id] = {"status": "running", "progress": "Preparing game evidence", "reports": [], "errors": []}
+        JOBS[body.batch_id] = {"status": "running", "progress": "Preparing game evidence", "reports": [], "errors": [], "skippedGameIDs": []}
         threading.Thread(target=work, args=(body.batch_id, claims), daemon=True).start()
     return {"batchID": body.batch_id, "instance": INSTANCE, "status": "running"}

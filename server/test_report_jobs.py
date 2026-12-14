@@ -22,6 +22,20 @@ class ReportJobTests(unittest.TestCase):
             jobs.start(self.body)
         self.assertEqual(error.exception.status_code, 401)
 
+    def test_provider_readiness_failure_never_creates_a_reservation(self):
+        with patch.object(trigger_reports, "fingerprint", return_value="f"*64), patch.object(trigger_reports, "wait_snapshot"), patch.object(trigger_reports, "api", return_value={"ready": False, "providerStatus": 401}), patch.object(trigger_reports, "write_json") as write:
+            with self.assertRaises(RuntimeError):
+                trigger_reports.main()
+            write.assert_not_called()
+
+    def test_readiness_uses_token_count_only_and_exposes_no_secret(self):
+        from chat_api import ProviderFailure
+        with patch.object(jobs, "authenticate"), patch.object(jobs, "post", side_effect=ProviderFailure("OpenAI", "/v1/responses/input_tokens", 401, "invalid_api_key")) as provider:
+            result = jobs.readiness()
+            self.assertEqual(provider.call_args.args[0], "responses/input_tokens")
+            self.assertEqual(result["paidCallsStarted"], 0)
+            self.assertEqual(result["providerStatus"], 401)
+
     def test_no_reservation_or_wrong_snapshot_never_starts_worker(self):
         with patch.object(jobs, "authenticate"), patch.dict(os.environ, {"OPENAI_API_KEY": "fixture"}), patch.object(jobs, "fingerprint", return_value="f"*64), patch.object(jobs, "read", return_value={}), patch.object(jobs.threading, "Thread") as thread:
             with self.assertRaises(HTTPException) as error:
