@@ -5,10 +5,18 @@ from datetime import datetime, timezone
 from urllib.request import Request
 
 from basketball_reports import INSTRUCTIONS, STATS, tipoff, validate
-from chat_api import provider_json, PRICES
+from chat_api import provider_json, PRICES, ProviderFailure
 
 MODEL = "gpt-6-luna"
 BUDGET = .20
+
+
+class ResearchFailure(RuntimeError):
+    def __init__(self, stage, paid_calls, error):
+        self.details = {"stage": stage, "paidCallsStarted": paid_calls, "errorType": type(error).__name__}
+        if isinstance(error, ProviderFailure):
+            self.details.update(providerStatus=error.status, providerCode=error.code, endpoint=error.path)
+        super().__init__("Research failed; inspect controlled diagnostics")
 SCHEMA = {"type": "object", "additionalProperties": False, "required": ["analysis", "predictions"],
           "properties": {"analysis": {"type": "string"}, "predictions": {"type": "array", "maxItems": 5,
           "items": {"type": "object", "additionalProperties": False,
@@ -47,15 +55,19 @@ def post(path, body):
 def generate(packet, progress=lambda value: None, request=post, clock=lambda: datetime.now(timezone.utc)):
     used = 0.
     responses = []
+    paid_calls = 0
 
     def call(inputs, **options):
-        nonlocal used
+        nonlocal used, paid_calls
         if tipoff(packet["game"]) <= clock():
             raise ValueError("Game started; pregame generation stopped")
         payload = {"model": MODEL, "store": False, "service_tier": "default", "instructions": INSTRUCTIONS,
                    "input": inputs, "max_output_tokens": 12000, **options}
         count_payload = {k: v for k, v in payload.items() if k not in ("store", "service_tier", "max_output_tokens")}
-        count = request("responses/input_tokens", count_payload).get("input_tokens")
+        try:
+            count = request("responses/input_tokens", count_payload).get("input_tokens")
+        except Exception as error:
+            raise ResearchFailure("input_preflight", paid_calls, error) from None
         if not isinstance(count, int) or not 0 <= count <= 180000:
             raise ValueError("Input token preflight unavailable or too large; no generation started")
         web = bool(options.get("tools"))
@@ -64,7 +76,11 @@ def generate(packet, progress=lambda value: None, request=post, clock=lambda: da
         if used + reserve > BUDGET:
             raise ValueError("Report research allowance reached; no paid retry")
         used += reserve
-        result = request("responses", payload)
+        paid_calls += 1
+        try:
+            result = request("responses", payload)
+        except Exception as error:
+            raise ResearchFailure("generation", paid_calls, error) from None
         text(result)
         usage = result.get("usage", {})
         if not all(isinstance(usage.get(k), int) for k in ("input_tokens", "output_tokens")):

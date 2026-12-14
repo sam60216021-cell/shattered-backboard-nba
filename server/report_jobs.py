@@ -35,7 +35,7 @@ class StartBatch(BaseModel):
 def status():
     return {"policy": POLICY, "fingerprint": fingerprint(), "instance": INSTANCE,
             "ready": bool(os.environ.get("OPENAI_API_KEY")), "storage": "git_published_bundle",
-            "jobs": [{"batchID": key, "status": job["status"], "progress": job["progress"]} for key, job in JOBS.items()]}
+            "jobs": [{"batchID": key, "status": job["status"], "progress": job["progress"], "errors": job["errors"]} for key, job in JOBS.items()]}
 
 
 @router.get("/nba/reports/jobs/{batch_id}")
@@ -65,8 +65,13 @@ def work(batch_id, claims):
         except Exception as error:
             logging.getLogger("nba.reports").warning("game=%s stage=research error_type=%s", gid, type(error).__name__)
             # Provider errors may contain prompt fragments or secrets; expose controlled text only.
-            errors.append({"gameID": gid, "message": "Research interrupted or validation failed. Reserved attempt retained; no automatic paid retry."})
+            details = getattr(error, "details", {"errorType": type(error).__name__})
+            errors.append({"gameID": gid, "message": "Research interrupted or validation failed. Reserved attempt retained; no automatic paid retry.", **details})
             update(errors=list(errors))
+            # A provider/configuration failure affects the batch, not just one
+            # player. Stop here instead of submitting the same failure repeatedly.
+            if details.get("stage") in ("input_preflight", "generation"):
+                break
     update(status="completed" if not errors else "completed_with_errors", progress="Research finished; publishing completed reports")
 
 

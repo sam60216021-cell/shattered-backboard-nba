@@ -156,6 +156,7 @@ def main():
         refresh_manifest(DATA, datetime.now(timezone.utc).isoformat())
         commit("Publish Render-researched NBA five-play reports and audit records")
     if result and result.get("errors"):
+        print(json.dumps({"errors": result["errors"]}), flush=True)
         raise RuntimeError("Some games failed; completed reports saved and unresolved attempts retained")
     # Reconcile actual cost before admitting the rest of a large slate. This
     # keeps the saved daily allowance without stopping after ten cheap reports.
