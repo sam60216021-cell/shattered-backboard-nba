@@ -9,7 +9,7 @@ This directory follows the same deployment model as GridPicks:
    averages and advanced usage, and downloads projected or confirmed starting
    lineups from RotoWire.
 3. The updater validates the responses and atomically saves them in
-   `server/data`. Incomplete rosters and mismatched lineup slates are rejected.
+   `server/data`. Incomplete rosters are rejected. Unmatched or unavailable lineup slates are explicitly marked unavailable without blocking fresh statistics.
 4. The same run exports the complete checked-in player-log archive, roster, and
    schedule into the iOS app's `StarterLogs.json`. Every subsequent app build
    therefore contains a permanent offline baseline and only needs incremental syncs.
@@ -57,62 +57,50 @@ uvicorn app:app --host 0.0.0.0 --port $PORT --workers 1 --no-access-log
 See [AI_DATA_ACCESS.md](AI_DATA_ACCESS.md) for the complete source inventory, targeted AI queries, incremental app snapshot synchronization, measured validation, and unavailable data.
 # Published game reports
 
-## Midnight Arizona AI reports
+## Data-update NBA reports
 
-`.github/workflows/midnight-reports.yml` requests a daily run at **00:00
-America/Phoenix (07:00 UTC)**. GitHub may delay scheduled runs; reports become
-available after research, the publishing commit, and the Render deployment finish.
-The app does not need to be open, and the Mac does not need to be awake.
+`.github/workflows/automatic-reports.yml` starts after validated source feeds are
+pushed to `main`. There is no midnight timer and no two-hour requirement. The
+worker processes unstarted games within the next two days, in tipoff order.
+All OpenAI analysis runs on the existing Render service, using its existing
+`OPENAI_API_KEY`. GitHub uses signed, short-lived OIDC identity; no new Actions
+API key, chat token or deploy-hook secret is required. Automatic Render deployment
+from `main` must remain enabled, with one Uvicorn worker as configured.
 
-Before the first run, add these **repository Actions secrets** in GitHub → Settings
-→ Secrets and variables → Actions:
+Reports contain up to **five ranked numerical plays total per game**, comparing
+both teams. The three stages are recent actual-stat analysis, independent native
+public research (up to four search calls), and structured numerical selection.
+Inputs include last ten games, minutes, usage, roles, projected RotoWire starters,
+injuries, opponent positional observations, pace/efficiency, rest and game script.
+Missing data is disclosed. RotoWire numerical projections and NFL data are never
+used. No OVER/UNDER recommendations or sportsbook lines are produced. Detailed
+reasoning is stored on each prediction for the existing Chat review buttons.
 
-| Secret | Value |
-| --- | --- |
-| `OPENAI_API_KEY` | The existing private OpenAI project API key used on Render |
-| `NBA_CHAT_TOKEN` | The existing private chat token used on Render and in the app |
-| `RENDER_DEPLOY_HOOK` | The existing service's private deploy-hook URL from Render Settings |
+Completed reports are stored in `data/game_reports.json`. Exact supporting data
+and research responses are archived in `data/report_audit/`; original projections
+are retained in `data/report_history.json` before routine schedule turnover.
+Actual generation and last-update timestamps are recorded at completion, not at
+batch launch. `/nba/game_reports` returns only completed numerical reports, plus
+per-game status; opening a report never starts AI. `/nba/reports/status` exposes
+safe deployment/progress information and never exposes credentials.
 
-Render environment variables are not automatically shared with GitHub Actions.
-Never put these values in a commit or chat. This job generates reports on the
-GitHub runner using the refreshed archive and the same bounded chat engine. Its
-local $2 estimated daily allowance is separate from the Render chat allowance;
-it is not a shared or guaranteed billing cap. The slate splits that allowance
-across games, up to $0.25 per game. No provider retry is automatic.
+Before starting work, the workflow commits `data/report_claims.json` reservations.
+This prevents repeated spending across free-tier restarts. It waits for matching
+server code, source-data fingerprint and deployed reservations before one POST.
+Read-only polls keep Render awake while it works. A timeout/restart leaves an
+unresolved reservation; never automatically reset it. Inspect Actions artifacts
+and server logs before an intentional recovery. Completed games are skipped.
+Do not rerun an old batch POST: the saved reservation is its cost safety boundary.
 
-Enable repository Actions with read/write workflow permissions and allow the bot
-to push publishing commits to `main` (branch protections may require a different
-publication arrangement). Then select **Actions → Midnight Arizona reports → Run
-workflow** on `main` for a first check. A successful deployment serves the reports
-at `/nba/game_reports`; paid reports have `policyVersion: nba-midnight-ai-v1`.
+The estimated report allowance is $2 per rolling day (separate from Chat), with
+$0.20 reserved per game. Completed usage releases unused reservation for other
+eligible games. This is conservative admission/accounting, not a guaranteed
+provider billing cap. A larger slate may wait until allowance is available.
+Existing models, paid historical reports, Chat and unrelated app features are
+preserved. The old midnight publisher remains only for historical compatibility;
+the active workflow never calls it and never executes AI on the GitHub runner.
 
-Only upcoming games tipping on the current Arizona date are generated. Each report
-requests three distinct players per stat category (PTS, REB, AST, 3PM, PRA, PR, PA,
-RA, FTM, STL, BLK), whole-number milestones and supporting evidence. Insufficient
-evidence must be disclosed instead of inventing picks. The full report is stored
-in `analysis`; individual review buttons are not generated by this publisher.
-RotoWire projected starters are used as the working lineup until the two-hour
-window. There is **no automatic second run** before tipoff; ask chat for a fresh
-review if desired. Manual workflow runs skip games already published under this
-policy, preserving paid results. Routine desktop publishing also preserves them.
-
-Each completed game is saved immediately. If a later game fails, the workflow
-still commits and deploys successful reports, while the run remains failed for
-inspection. Do not blindly rerun a failed paid job: an interrupted request may
-have incurred cost without returning a saved report. Review the failed step first.
-The run also saves a 14-day report artifact before committing; if a concurrent
-desktop push prevents publication, recover those reports from the artifact rather
-than paying to regenerate them.
-
-`update_server.py` now creates `data/game_reports.json` only after schedule,
-roster, logs, standings, and data-quality validation have succeeded. Reports are
-keyed by canonical NBA game ID and served read-only at `/nba/game_reports`.
-They are durable deployment artifacts, so Render sleep or ephemeral disk cannot
-erase a published report. The iOS app caches the last successful copy locally.
-
-The basic report builder remains deterministic preparation; the midnight CI
-publisher enriches eligible games with AI analysis after validation. It writes
-the same schema atomically and deploys the resulting `game_reports.json`. Reports
-are never generated by expanding the Schedule UI, and provider credentials remain
-outside the app.
-
+To check or rerun orchestration: GitHub → Actions → **NBA data-update reports** →
+Run workflow on `main`. Already completed or unresolved games are not regenerated.
+The usual desktop **NBA Publish.command** refreshes data and starts this workflow
+after its push. Report-only bot commits do not recursively start paid jobs.

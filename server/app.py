@@ -26,6 +26,8 @@ from chat_api import router as chat_router
 app.include_router(chat_router)
 from ai_data import router as ai_data_router
 app.include_router(ai_data_router)
+from report_jobs import router as reports_router
+app.include_router(reports_router)
 
 
 class ChatBodyLimit:
@@ -123,11 +125,20 @@ def schedule(date: Optional[str] = Query(default=None)):
 def game_reports(game_ids: Optional[str] = Query(default=None)):
     """Return already-published, durable reports only; this endpoint never runs AI."""
     payload = load_json("game_reports.json", '{"reports": []}')
-    reports = payload.get("reports") or []
+    # Empty deterministic placeholders are pending work, never completed reports.
+    reports = [r for r in payload.get("reports", []) if r.get("predictions")]
     wanted = {value.strip() for value in (game_ids or "").split(",") if value.strip()}
     if wanted:
         reports = [report for report in reports if str(report.get("game_id") or report.get("gameID") or "") in wanted]
-    return {"reports": reports, "storage": "published_bundle", "generation": "asynchronous"}
+    claims = load_json("report_claims.json", '{"claims": []}').get("claims", [])
+    completed = {r["gameID"] for r in reports}
+    statuses = {str(g["game_id"]): "pending" for g in load_json("schedule.json", '{"games": []}').get("games", [])}
+    for claim in claims:
+        statuses[claim["gameID"]] = "generating" if claim.get("status") == "reserved" else "failed"
+    statuses.update({gid: "completed" for gid in completed})
+    if wanted:
+        statuses = {gid: state for gid, state in statuses.items() if gid in wanted}
+    return {"reports": reports, "statuses": statuses, "storage": "published_bundle", "generation": "data_update_triggered"}
 
 
 @app.get("/nba/standings")

@@ -525,8 +525,9 @@ def refresh_lineups(schedule: dict, generated_at: str) -> dict:
             "home_lineup": parse_lineup_players(home_body, home, status_for(home_body), generated_at),
         })
     expected_today = [row for row in schedule.get("games") or [] if row["date"] == schedule.get("date")]
-    if expected_today and rotowire_games and not rows:
-        raise RuntimeError("RotoWire returned lineup cards, but none matched the ESPN schedule")
+    # Around midnight RotoWire can still show the prior slate. Never attach those
+    # names to a future matchup or prevent unrelated fresh statistics publishing.
+    coverage = "available" if rows else "unavailable_for_current_slate"
     return {
         "last_updated": generated_at,
         "date": schedule.get("date"),
@@ -534,6 +535,7 @@ def refresh_lineups(schedule: dict, generated_at: str) -> dict:
         "game_count": len(expected_today),
         "games_with_lineups": len(rows),
         "source": "RotoWire starting lineups",
+        "coverage": coverage,
     }
 
 
@@ -575,7 +577,14 @@ def main() -> None:
         print(f"Detailed injuries unavailable ({type(error).__name__}); using roster reports", flush=True)
     print("[2/6] Refreshing schedule and starting lineups", flush=True)
     schedule = refresh_schedule(generated_at)
-    lineups = refresh_lineups(schedule, generated_at)
+    try:
+        lineups = refresh_lineups(schedule, generated_at)
+    except (OSError, ValueError):
+        lineups = {"date": schedule.get("date"), "last_updated": generated_at, "rows": [],
+                   "source": "RotoWire starting lineups", "coverage": "source_unavailable",
+                   "game_count": len(schedule.get("games", [])), "games_with_lineups": 0}
+    if not lineups.get("rows"):
+        print("Current-slate RotoWire lineups unavailable; fresh statistics retained and availability marked unverified", flush=True)
     details_path = args.output / "game_details.json"
     details = json.loads(details_path.read_text()).get("games_by_id", {}) if details_path.exists() else {}
     print(f"[3/6] Downloading completed games from the last {args.lookback_days} days", flush=True)
@@ -639,6 +648,14 @@ def main() -> None:
     # across hosting sleep/restarts. The app only reads this artifact.
     report_path = args.output / "game_reports.json"
     previous_reports = json.loads(report_path.read_text()).get("reports", []) if report_path.exists() else []
+    # Historical projections survive when old games leave the active schedule.
+    history_path = args.output / "report_history.json"
+    history = json.loads(history_path.read_text()).get("reports", []) if history_path.exists() else []
+    archived = {(r.get("gameID"), r.get("publishedAt")) for r in history}
+    history.extend(r for r in previous_reports if r.get("predictions")
+                   and (r.get("gameID"), r.get("publishedAt")) not in archived)
+    if history:
+        write_json(history_path, {"reports": history})
     write_json(report_path, {"reports": preserve_ai_reports(build_reports(schedule, standings), previous_reports)})
     quality = audit(args.output)
     write_json(args.output / "data_quality.json", quality)

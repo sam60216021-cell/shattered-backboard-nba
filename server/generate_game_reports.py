@@ -43,6 +43,7 @@ def build_reports(schedule, standings):
             "evidence": evidence,
             "predictions": [],
             "policyVersion": "nba-report-v1-local-evidence",
+            "status": "pending",
         })
     return reports
 
@@ -50,7 +51,8 @@ def build_reports(schedule, standings):
 def preserve_ai_reports(reports, previous):
     """Routine feed updates must not replace a paid report with placeholder text."""
     saved = {r.get("gameID"): r for r in previous
-             if str(r.get("policyVersion", "")).startswith("nba-midnight-ai-")}
+             if (str(r.get("policyVersion", "")).startswith("nba-midnight-ai-")
+                 or r.get("predictions"))}
     return [saved.get(report["gameID"], report) for report in reports]
 
 

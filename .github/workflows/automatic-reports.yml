@@ -1,0 +1,64 @@
+name: NBA data-update reports
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'server/data/schedule.json'
+      - 'server/data/roster.json'
+      - 'server/data/player_logs.json'
+      - 'server/data/lineups.json'
+      - 'server/data/player_advanced.json'
+      - 'server/data/team_advanced.json'
+      - 'server/data/team_position_splits.json'
+      - 'server/data/research_defense.json'
+      - 'server/data/standings.json'
+      - 'server/basketball_reports.py'
+      - 'server/report_generation.py'
+      - 'server/report_jobs.py'
+      - 'server/report_identity.py'
+      - 'server/trigger_reports.py'
+      - '.github/workflows/automatic-reports.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: nba-report-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r server/requirements.txt
+      - name: Verify report and feed regressions
+        run: python -m unittest discover -s server -p 'test_*.py'
+      - name: Configure publication identity
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Research eligible games on Render and publish completed results
+        env:
+          NBA_REPORT_DAILY_USD: '2'
+        run: python -u server/trigger_reports.py
+      - name: Preserve completed reports and unresolved claims if publication fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nba-research-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            server/data/game_reports.json
+            server/data/report_claims.json
+            server/data/report_audit
+            server/data/report_history.json
+          retention-days: 30

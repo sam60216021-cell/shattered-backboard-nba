@@ -5,6 +5,16 @@ import ai_data
 
 
 class FeedUpdateTests(unittest.TestCase):
+    def test_prior_slate_lineups_do_not_block_or_attach_to_future_game(self):
+        html = '<div class="lineup is-nba"><div class="lineup__abbr">BOS</div><div class="lineup__abbr">NYK</div><ul class="lineup__list is-visit"></ul><ul class="lineup__list is-home"></ul>'
+        schedule = {"date": "2026-12-14", "games": [
+            {"game_id": "today", "date": "2026-12-14", "away": "PHX", "home": "DEN"},
+            {"game_id": "future", "date": "2026-12-16", "away": "BOS", "home": "NYK"}]}
+        with patch.object(updater, "fetch_text", return_value=html):
+            result = updater.refresh_lineups(schedule, "now")
+        self.assertEqual(result["rows"], [])
+        self.assertEqual(result["coverage"], "unavailable_for_current_slate")
+
     def test_lineups_match_today_not_future_repeat(self):
         html = '<div class="lineup is-nba"><div class="lineup__abbr">BOS</div><div class="lineup__abbr">NYK</div><ul class="lineup__list is-visit"></ul><ul class="lineup__list is-home"></ul>'
         schedule = {"date": "2026-11-16", "games": [
