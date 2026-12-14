@@ -77,6 +77,13 @@ def save_reports(reports):
         write_json(DATA / "report_history.json", {"reports": history})
 
 
+def attempted_game_ids(claims):
+    """Paid/unresolved attempts require a recorded review for this exact policy."""
+    return {c["gameID"] for c in claims if c.get("status") not in ("authentication_blocked", "preflight_failed", "not_started")
+            and not (c.get("manualRecovery", {}).get("approvedPolicy") == POLICY
+                     and c.get("manualRecovery", {}).get("reason"))}
+
+
 def main():
     now = datetime.now(timezone.utc)
     expected = fingerprint()
@@ -88,7 +95,7 @@ def main():
     reports = read(DATA, "game_reports", {}).get("reports", [])
     completed = {r["gameID"] for r in reports if r.get("predictions")}
     claims = read(DATA, "report_claims", {}).get("claims", [])
-    attempted = {c["gameID"] for c in claims if c.get("status") not in ("authentication_blocked", "preflight_failed", "not_started")}
+    attempted = attempted_game_ids(claims)
     # Durable rolling-day reservations, independent of Render's temporary disk.
     recent = [c for c in claims if c.get("reservedAt", "") > (now-timedelta(days=1)).isoformat()]
     allowance = float(os.environ.get("NBA_REPORT_DAILY_USD", "2"))

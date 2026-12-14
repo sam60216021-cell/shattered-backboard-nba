@@ -134,6 +134,12 @@
       },
       "fingerprint": "2d1cd4737740169338c78b05061d4016ad702bbc144a859a43535360198af04f",
       "gameID": "401910104",
+      "manualRecovery": {
+        "approvedPolicy": "nba-researched-five-v4",
+        "evidence": "https://github.com/sam60216021-cell/shattered-backboard-nba/actions/runs/49237352277",
+        "reason": "Reviewed HTTP 400 token-count failure after one successful local-analysis call. Generation-only preflight fields were corrected in commit 6e6cf8b, and twelve other game reports completed successfully. Permit one new attempt; retain this original reservation and diagnostic history.",
+        "reviewedAt": "2026-12-14T08:15:45.812193+00:00"
+      },
       "reservedAt": "2026-12-14T07:38:37.795289+00:00",
       "reservedUSD": 0.2,
       "status": "unresolved"

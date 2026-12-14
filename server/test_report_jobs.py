@@ -12,6 +12,16 @@ import trigger_reports
 
 
 class ReportJobTests(unittest.TestCase):
+    def test_paid_attempt_recovery_requires_reason_and_exact_policy(self):
+        claim = {"gameID": "g1", "status": "unresolved"}
+        self.assertEqual(trigger_reports.attempted_game_ids([claim]), {"g1"})
+        for review in ({"approvedPolicy": "old", "reason": "Fixed"}, {"approvedPolicy": jobs.POLICY}):
+            self.assertEqual(trigger_reports.attempted_game_ids([{**claim, "manualRecovery": review}]), {"g1"})
+        reviewed = {**claim, "manualRecovery": {"approvedPolicy": jobs.POLICY, "reason": "Reviewed provider parameter failure"}}
+        self.assertEqual(trigger_reports.attempted_game_ids([reviewed]), set())
+        # A new unresolved attempt still blocks this game, even with an older review.
+        self.assertEqual(trigger_reports.attempted_game_ids([reviewed, claim]), {"g1"})
+
     def setUp(self):
         jobs.JOBS.clear()
         self.addCleanup(jobs.JOBS.clear)
