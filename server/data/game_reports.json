@@ -144,114 +144,1766 @@
       "status": "pending"
     },
     {
-      "analysis": "Pre-game NBA report for POR at IND. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Ranked by support from recent actual production and role evidence, not by sportsbook lines or external model projections. The retrieved NBA injury report dated December 16, 2026 listed Portland's Damian Lillard and Shaedon Sharpe out and Jrue Holiday doubtful; Indiana had not yet submitted its report. Indiana played December 16, while Portland's latest listed game was December 15, so Indiana's back-to-back is a modest minutes concern. The supplied game logs show strong recent workloads for Avdija, Clingan, and Camara, but I could not verify a current game-day Indiana injury report, expected starters, a reliable pace estimate, or individual defensive assignments. The cited matchup page is supplementary context, not a basis for asserting a specific defender or positional advantage. Haliburton's availability remains unresolved in the retrieved official report; accordingly, Nembhard's assist opportunity is not treated as confirmed or included among the five.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.073264,
       "evidence": [
-        "Scheduled NBA game: POR at IND on 2026-12-17"
+        "Deni Avdija \u2014 24 PTS. Original reasoning: Avdija's supplied last-10 actual average is 23.95 points, with 25, 25, 27, 23, and 27 in his latest five and 33\u201339 minutes in those appearances. I project 24.0 rather than extending that recent five-game scoring pace: the latest sample includes unusually high free-throw output, and opponent-specific coverage and Portland's final guard availability are not fully established. Portland's December 16 NBA report listed Lillard and Sharpe out and Holiday doubtful, supporting a substantial role if those statuses hold. Recent-game reference: 23.95 from 10 observed games. Recent minutes: [37.0, 35.0, 33.0, 39.0, 33.0, 35.0, 15.0, 37.0, 36.0, 30.0]. Sources: https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17.",
+        "Donovan Clingan \u2014 10 REB. Original reasoning: Clingan's supplied 10-game average is 10.56 rebounds; his last five were 8, 12, 10, 6, and 14, with 27\u201331 minutes in each. That sustained center workload supports a projection around 10, but I trim the raw average slightly because Indiana's supplied roster includes Zubac, a competing center and rebounder, and the specific matchup/rotation was not independently verified. No individual assignment or confirmed positional rebound advantage is assumed. Recent-game reference: 10.56 from 10 observed games. Recent minutes: [27.0, 31.0, 27.0, 28.0, 31.0, 35.0, 36.0, 31.0, 21.0, 29.0]. Sources: https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17.",
+        "Deni Avdija \u2014 6.6 AST. Original reasoning: Avdija averaged 6.6 assists in the supplied last 10 and 7.2 over his latest five (6, 11, 4, 5, 10), while playing 33\u201339 minutes in those five. I keep the projection near the 10-game level rather than matching the five-game spike because assist totals fluctuate with teammate shot conversion and his scoring usage. Portland's listed guard absences could leave him with substantial creation duties, but Holiday's doubtful status was not a confirmed out designation. Recent-game reference: 6.6 from 10 observed games. Recent minutes: [37.0, 35.0, 33.0, 39.0, 33.0, 35.0, 15.0, 37.0, 36.0, 30.0]. Sources: https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17.",
+        "Pascal Siakam \u2014 18.8 PTS. Original reasoning: Siakam's supplied last-10 scoring average is 20.24, and his latest five were 14, 19, 20, 22, and 24. I shade below both averages because he played 23 minutes in Indiana's December 16 game and faces a back-to-back; the remaining four recent games show a useful scoring floor, but the next game's minutes are not confirmed. Indiana's game-day injury report was not yet submitted in the official report retrieved, so I do not assume an injury-driven usage increase. Recent-game reference: 20.24 from 10 observed games. Recent minutes: [23.0, 30.0, 28.0, 25.0, 33.0, 33.0, 30.0, 25.0, 35.0, 33.0]. Sources: https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17.",
+        "Toumani Camara \u2014 2.6 3PM. Original reasoning: Camara's supplied last-10 average is 3.16 made threes; he made 3, 4, 4, 1, and 4 in his latest five, with 31\u201337 minutes in those games. His recent attempt volume (6\u201311 threes per game) and steady minutes support a meaningful projection, but 3-point conversion is volatile, so I reduce the estimate from the recent actual average. No specific defensive matchup or guaranteed shot-volume increase is verified. Recent-game reference: 3.16 from 10 observed games. Recent minutes: [35.0, 37.0, 32.0, 37.0, 34.0, 38.0, 33.0, 31.0, 31.0, 29.0]. Sources: https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_30PM.pdf#page=7",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45PM.pdf#page=9",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_30PM.pdf#page=9",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf#page=9",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=2",
+        "https://apnews.com/article/7f73f435a60291e09684a8859e694d3a",
+        "https://apnews.com/article/d4122fece6c1115cfdb8733d51e70bb1",
+        "https://as.com/baloncesto/nba/aldama-asiste-al-nacimiento-de-una-superestrella-f202612-n/",
+        "https://as.com/baloncesto/nba/dos-posturas-enfrentadas-por-la-lesion-de-lillard-que-investiga-la-nba-f202612-n/",
+        "https://as.com/baloncesto/nba/un-esperpento-en-tierra-sagrada-f202611-n/",
+        "https://askkelly.ai/teams/nba/indiana-pacers-v8bm01tmmhg5emzyvbjm/roster",
+        "https://buzzerbucks.com/nba/games/2026-12-17/",
+        "https://cadenaser.com/nacional/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-para-evaluar-un-posible-coagulo-en-su-pierna-cadena-ser/",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=bucks",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=suns",
+        "https://cdn-uat.nba.com/stats/fantasynews?_rsc=",
+        "https://cdn.nba.com/teams/uploads/sites/1610612754/2026/10/2026-27-Indiana-Pacers-Media-Guide-compressed.pdf#page=142",
+        "https://cypherodds.com/injuries/nba/indiana-pacers",
+        "https://deepmetricanalytics.com/nba/game/401910130",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Indiana_Pacers_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Portland_Trail_Blazers_season",
+        "https://en.wikipedia.org/wiki/Indiana_Pacers",
+        "https://en.wikipedia.org/wiki/Portland_Trail_Blazers",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_des_Trail_Blazers_de_Portland",
+        "https://hoopmetrics.app/games/portland-trail-blazers-vs-indiana-pacers-2026-12-17",
+        "https://it.wikipedia.org/wiki/Indiana_Pacers_2026-2027",
+        "https://linesmart.app/nba/games/portland-trail-blazers-at-indiana-pacers-2026-12-17/",
+        "https://nbahouse.net/minutes/2026-12-17",
+        "https://readthegame.com/today?date=2026-12-17&season=2026-27",
+        "https://sportsbadger.com/nba/games/20261217-por-ind/",
+        "https://statsdmz.nba.com/pdfs/20261202/20261202_INDATL_book.pdf#page=4",
+        "https://statsplits.com/en/nba/games/por-at-ind-2026-12-17",
+        "https://www.axios.com/local/indianapolis/2026/10/07/the-pacers-comeback-story-starts-now",
+        "https://www.axios.com/local/indianapolis/2026/10/23/pacers-prepare-for-emotional-haliburton-homecoming",
+        "https://www.axios.com/local/portland/2026/10/22/damian-lillard-trail-blazers-return",
+        "https://www.covers.com/sport/basketball/nba/matchup/388867",
+        "https://www.nba.com/blazers/player/201950/jrue-holiday",
+        "https://www.nba.com/nuggets/news/nuggets-play-trail-blazers-on-tuesday",
+        "https://www.nba.com/pacers/news/preview-pacers-pistons-261213",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nba.com/stats/fantasynews?Team=clippers",
+        "https://www.nba.com/stats/fantasynews?Team=pacers",
+        "https://www.nba.com/stats/fantasynews?Team=pelicans",
+        "https://www.nba.com/stats/fantasynews?Team=spurs",
+        "https://www.nba.com/stats/fantasynews?Team=thunder",
+        "https://www.reddit.com/r/nba/comments/1ymn8c1/game_thread_golden_state_warriors_1411_vs_indiana/",
+        "https://www.reddit.com/r/nba/comments/1ymrid6/post_game_thread_the_indiana_pacers_1115_blowout/",
+        "https://www.reddit.com/r/pacers/comments/1xi2tcx/available_for_tonights_game/",
+        "https://www.reddit.com/r/pacers/comments/1yayjkn/game_thread_indiana_pacers_714_atlanta_hawks_137/",
+        "https://www.reddit.com/r/pacers/comments/1yf5nhx/game_thread_indiana_pacers_814_vs_miami_heat_147/",
+        "https://www.reddit.com/r/pacers/comments/1yhoko6/game_thread_indiana_pacers_914_washington_wizards/",
+        "https://www.reddit.com/r/pacers/comments/1yjz4o0/game_thread_indiana_pacers_915_vs_detroit_pistons/",
+        "https://www.reddit.com/r/pacers/comments/1ym9r2v/game_thread_indiana_pacers_1015_vs_golden_state/",
+        "https://www.reddit.com/r/pacers/comments/1ymrh6n/postgame_thread_pacers_are_playing_like_the/",
+        "https://www.reddit.com/r/ripcity/comments/1ydy92m/game_thread_the_portland_trail_blazers_157_vs_the/",
+        "https://www.reddit.com/r/ripcity/comments/1yjjjnr/game_thread_the_portland_trail_blazers_159_vs_the/",
+        "https://www.reddit.com/r/ripcity/comments/1ylyy5q/game_thread_the_portland_trail_blazers_1510_vs/",
+        "https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17",
+        "https://www.youtube.com/watch?v=DLL6NyNH50g",
+        "https://www.youtube.com/watch?v=QjqwBLDT8NA"
       ],
       "gameID": "401910130",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242039+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:44:45.466877+00:00",
+      "lastUpdatedAt": "2026-12-17T06:44:45.466877+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 23.95
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:44:45.466877+00:00",
+          "id": "401910130-1630166-PTS",
+          "label": "Deni Avdija \u2014 24 PTS",
+          "market": "PTS",
+          "playerID": "1630166",
+          "projectedValue": 24.0,
+          "rationale": "Avdija's supplied last-10 actual average is 23.95 points, with 25, 25, 27, 23, and 27 in his latest five and 33\u201339 minutes in those appearances. I project 24.0 rather than extending that recent five-game scoring pace: the latest sample includes unusually high free-throw output, and opponent-specific coverage and Portland's final guard availability are not fully established. Portland's December 16 NBA report listed Lillard and Sharpe out and Holiday doubtful, supporting a substantial role if those statuses hold.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 10.56
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:44:45.466877+00:00",
+          "id": "401910130-1642270-REB",
+          "label": "Donovan Clingan \u2014 10 REB",
+          "market": "REB",
+          "playerID": "1642270",
+          "projectedValue": 10.0,
+          "rationale": "Clingan's supplied 10-game average is 10.56 rebounds; his last five were 8, 12, 10, 6, and 14, with 27\u201331 minutes in each. That sustained center workload supports a projection around 10, but I trim the raw average slightly because Indiana's supplied roster includes Zubac, a competing center and rebounder, and the specific matchup/rotation was not independently verified. No individual assignment or confirmed positional rebound advantage is assumed.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 6.6
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:44:45.466877+00:00",
+          "id": "401910130-1630166-AST",
+          "label": "Deni Avdija \u2014 6.6 AST",
+          "market": "AST",
+          "playerID": "1630166",
+          "projectedValue": 6.6,
+          "rationale": "Avdija averaged 6.6 assists in the supplied last 10 and 7.2 over his latest five (6, 11, 4, 5, 10), while playing 33\u201339 minutes in those five. I keep the projection near the 10-game level rather than matching the five-game spike because assist totals fluctuate with teammate shot conversion and his scoring usage. Portland's listed guard absences could leave him with substantial creation duties, but Holiday's doubtful status was not a confirmed out designation.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 20.24
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:44:45.466877+00:00",
+          "id": "401910130-1627783-PTS",
+          "label": "Pascal Siakam \u2014 18.8 PTS",
+          "market": "PTS",
+          "playerID": "1627783",
+          "projectedValue": 18.8,
+          "rationale": "Siakam's supplied last-10 scoring average is 20.24, and his latest five were 14, 19, 20, 22, and 24. I shade below both averages because he played 23 minutes in Indiana's December 16 game and faces a back-to-back; the remaining four recent games show a useful scoring floor, but the next game's minutes are not confirmed. Indiana's game-day injury report was not yet submitted in the official report retrieved, so I do not assume an injury-driven usage increase.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 3.16
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:44:45.466877+00:00",
+          "id": "401910130-1641739-3PM",
+          "label": "Toumani Camara \u2014 2.6 3PM",
+          "market": "3PM",
+          "playerID": "1641739",
+          "projectedValue": 2.6,
+          "rationale": "Camara's supplied last-10 average is 3.16 made threes; he made 3, 4, 4, 1, and 4 in his latest five, with 31\u201337 minutes in those games. His recent attempt volume (6\u201311 threes per game) and steady minutes support a meaningful projection, but 3-point conversion is volatile, so I reduce the estimate from the recent actual average. No specific defensive matchup or guaranteed shot-volume increase is verified.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.statiqsports.com/games/nba/por-at-ind-2026-12-17"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:44:45.466877+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for DAL at PHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Ranked by role and recent-minute support, with projections adjusted rather than copied from recent averages. The official NBA injury report retrieved December 16, 2026 at 7:30 p.m. ET showed Philadelphia's Jaylen Brown, Labaron Philon Jr., and Dean Wade questionable and Dallas's report for this game not yet submitted; availability is therefore conditional, especially for Dallas. Dallas was coming off a December 16 game, while Philadelphia's prior listed game was December 14. The supplied game logs support recent production and minutes, but I could not verify final availability, confirmed starters, current pace/possessions, or defender assignments. Position splits in the supplied data are limited descriptive samples, not reliable matchup assignments. The Philadelphia blowout context is supported by a public game rotation log; Dallas's recent frontcourt context by a public starter report. No RotoWire statistical projections were used.",
+      "completedWebSearches": 2,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.040207,
       "evidence": [
-        "Scheduled NBA game: DAL at PHI on 2026-12-17"
+        "Cooper Flagg \u2014 9 AST. Original reasoning: Flagg averaged 10.4 assists in his last five supplied games and 9.71 across the last ten, with 37\u201341 minutes in each of his most recent five. His exceptional creation volume supports a high projection, but I shade below the last-five rate because he logged 41 minutes on December 16 and faces a back-to-back. The Dallas report for this game had not yet been submitted in the retrieved official report, so this assumes he is available and retains his recent lead-creator role. No verified primary defender or matchup-specific assist adjustment was available. Recent-game reference: 9.71 from 10 observed games. Recent minutes: [41.0, 38.0, 37.0, 41.0, 40.0, 31.0, 42.0, 31.0, 31.0, 36.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9.",
+        "Joel Embiid \u2014 9 REB. Original reasoning: Embiid's last-five supplied rebounding average is 9.2, and his last-ten average is 9.51. His recent minutes range from 27 to 35, so I project close to his recent production rather than assuming a full workload. Philadelphia had several days between games, a modest positive for rest; conversely, the previous Orlando game was a blowout and his rotation ended early in the fourth, making that game's minutes an imperfect guide. No verified Dallas defender assignment was found. Projection assumes Embiid is available and plays his typical rotation. Recent-game reference: 9.51 from 10 observed games. Recent minutes: [29.0, 35.0, 27.0, 35.0, 35.0, 28.0, 34.0, 36.0, 32.0, 28.0]. Sources: https://latescratch.com/games/2026-12-14-phi-orl/, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9.",
+        "Tyrese Maxey \u2014 21 PTS. Original reasoning: Maxey scored 20.8 per game over his last five supplied games, with 31\u201340 minutes in that span; the 21.0 projection stays near those actual results rather than building in a scoring surge. His established starter-level workload supports the opportunity, though the retrieved report listed Jaylen Brown as questionable, which could change Philadelphia's distribution of touches if Brown sits. That availability is unresolved, so no large usage bump is assumed. No reliable matchup assignment or pace estimate was verified. Recent-game reference: 21.11 from 10 observed games. Recent minutes: [31.0, 34.0, 33.0, 40.0, 33.0, 38.0, 26.0, 29.0, 37.0, 35.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9.",
+        "Daniel Gafford \u2014 8 REB. Original reasoning: Gafford averaged 9.2 rebounds in his last five supplied games and played 29\u201333 minutes in each. I reduce the projection to 8.0 because Dallas played the previous day and Morez Johnson Jr. also started and logged 30 minutes in the latest game, creating uncertainty about shared frontcourt opportunities. A public starter report confirms that both were in Dallas's starting group against Brooklyn, but does not establish their minutes for this matchup. Dallas's current-game injury report was still missing from the retrieved official report; this projection is conditional on Gafford being available and maintaining a substantial rotation role. Recent-game reference: 7.98 from 10 observed games. Recent minutes: [30.0, 29.0, 31.0, 33.0, 33.0, 18.0, 21.0, 27.0, 28.0, 31.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9.",
+        "LeBron James \u2014 5.2 AST. Original reasoning: LeBron averaged 5.2 assists over his last five supplied games, with 29\u201338 minutes, and his last-ten average was 5.67. The projection follows the recent actual rate while allowing for a small role-distribution risk: Philadelphia's retrieved report listed Jaylen Brown as questionable, and his status could affect who handles creation. LeBron's minutes have been steady, but no confirmed lineup, matchup assignment, or possession estimate was available. Assumes LeBron is available and plays his recent rotation. Recent-game reference: 5.67 from 10 observed games. Recent minutes: [29.0, 33.0, 32.0, 36.0, 38.0, 27.0, 35.0, 30.0, 35.0, 31.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45PM.pdf#page=9",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15PM.pdf#page=9",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9",
+        "https://apnews.com/article/75b918079f2c498d1a98f68f85754fd8",
+        "https://apnews.com/article/8570b11b8da57da3021baa0821d812a7",
+        "https://as.com/baloncesto/nba/a-los-super76ers-les-pillan-el-truco-f202612-n/",
+        "https://as.com/baloncesto/nba/aldama-asiste-al-nacimiento-de-una-superestrella-f202612-n/",
+        "https://as.com/baloncesto/nba/saltan-las-primeras-costuras-en-los-sixers-f202612-n/",
+        "https://as.com/us/baloncesto/cooper-flagg-supera-a-lebron-james-y-establece-un-nuevo-record-en-la-nba-f202612-n/",
+        "https://dallassportsjournal.com/dallas-mavericks-injuries/",
+        "https://elpais.com/deportes/baloncesto/2026-12-12/asi-ha-hecho-historia-hugo-gonzalez-con-los-boston-celtics-es-el-primer-espanol-en-ganar-la-copa-nba.html",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_Philadelphia_76ers_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Dallas_Mavericks_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Philadelphia_76ers_season",
+        "https://en.wikipedia.org/wiki/Dallas_Mavericks",
+        "https://fantasyteamadvice.com/nba/teams/dallas-mavericks/starting-lineup",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_des_76ers_de_Philadelphie",
+        "https://hoopmetrics.app/games/dallas-mavericks-vs-philadelphia-76ers-2026-12-17",
+        "https://it.wikipedia.org/wiki/Philadelphia_76ers_2026-2027",
+        "https://keelstats.com/games/739",
+        "https://latescratch.com/games/2026-12-14-phi-orl/",
+        "https://nbahouse.net/minutes/2026-12-14",
+        "https://propsims.com/nba/articles/2026-12-14-nba-injury-fallout/",
+        "https://statsdmz.nba.com/pdfs/20261210/20261210_PORDAL.pdf#page=1",
+        "https://statsdmz.nba.com/pdfs/20261210/20261210_PORDAL_book.pdf#page=5",
+        "https://statsplits.com/en/nba/games/dal-at-phi-2026-12-17",
+        "https://www.breakawaystats.com/nba/lineups/mavericks",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/mavs-start-kyrie-martin-flagg-morez-gafford",
+        "https://www.reddit.com/r/BatteredSixersFans/comments/1ykzpx8/injury_report/",
+        "https://www.reddit.com/r/Mavericks/comments/1ykpctm/official_injury_report_for_20261214/",
+        "https://www.reddit.com/r/Mavericks/comments/1ymb6iw/pj_washington_injury_doubtful_for_wednesday/",
+        "https://www.reddit.com/r/Mavericks/comments/1ymnvxg/game_thread_dallas_mavericks_1410_vs_brooklyn/",
+        "https://www.reddit.com/r/Mavericks/comments/1ymsbzl/postgame_thread_dallas_mavericks_1510_defeat/",
+        "https://www.reddit.com/r/nba/comments/1ymscis/post_game_thread_the_dallas_mavericks_1510_defeat/",
+        "https://www.reddit.com/r/sixers/comments/1yjrj82/76ers_daily_discussion_sunday_december_13/",
+        "https://www.reddit.com/r/sixers/comments/1yk68d0/sixers_onoff_numbers_through_26_games_vj_is/",
+        "https://www.reddit.com/r/sixers/comments/1ykjc0f/76ers_daily_discussion_monday_december_14_game/",
+        "https://www.reddit.com/r/sixers/comments/1yl0rw0/game_thread_philadelphia_76ers_188_vs_orlando/",
+        "https://www.reddit.com/r/sixers/comments/1ylcqph/76ers_daily_discussion_tuesday_december_15/",
+        "https://www.reddit.com/r/sixers/comments/1ym6188/76ers_daily_discussion_wednesday_december_16/",
+        "https://www.statiqsports.com/games/nba/dal-at-phi-2026-12-17",
+        "https://www.youtube.com/watch?v=FiPwHVAIS8Y",
+        "https://www.youtube.com/watch?v=JnGPIEALhp8"
       ],
       "gameID": "401910131",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242041+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:45:57.131395+00:00",
+      "lastUpdatedAt": "2026-12-17T06:45:57.131395+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 9.71
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:45:57.131395+00:00",
+          "id": "401910131-1642843-AST",
+          "label": "Cooper Flagg \u2014 9 AST",
+          "market": "AST",
+          "playerID": "1642843",
+          "projectedValue": 9.0,
+          "rationale": "Flagg averaged 10.4 assists in his last five supplied games and 9.71 across the last ten, with 37\u201341 minutes in each of his most recent five. His exceptional creation volume supports a high projection, but I shade below the last-five rate because he logged 41 minutes on December 16 and faces a back-to-back. The Dallas report for this game had not yet been submitted in the retrieved official report, so this assumes he is available and retains his recent lead-creator role. No verified primary defender or matchup-specific assist adjustment was available.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 9.51
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:45:57.131395+00:00",
+          "id": "401910131-203954-REB",
+          "label": "Joel Embiid \u2014 9 REB",
+          "market": "REB",
+          "playerID": "203954",
+          "projectedValue": 9.0,
+          "rationale": "Embiid's last-five supplied rebounding average is 9.2, and his last-ten average is 9.51. His recent minutes range from 27 to 35, so I project close to his recent production rather than assuming a full workload. Philadelphia had several days between games, a modest positive for rest; conversely, the previous Orlando game was a blowout and his rotation ended early in the fourth, making that game's minutes an imperfect guide. No verified Dallas defender assignment was found. Projection assumes Embiid is available and plays his typical rotation.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://latescratch.com/games/2026-12-14-phi-orl/",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 21.11
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:45:57.131395+00:00",
+          "id": "401910131-1630178-PTS",
+          "label": "Tyrese Maxey \u2014 21 PTS",
+          "market": "PTS",
+          "playerID": "1630178",
+          "projectedValue": 21.0,
+          "rationale": "Maxey scored 20.8 per game over his last five supplied games, with 31\u201340 minutes in that span; the 21.0 projection stays near those actual results rather than building in a scoring surge. His established starter-level workload supports the opportunity, though the retrieved report listed Jaylen Brown as questionable, which could change Philadelphia's distribution of touches if Brown sits. That availability is unresolved, so no large usage bump is assumed. No reliable matchup assignment or pace estimate was verified.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.98
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:45:57.131395+00:00",
+          "id": "401910131-1629655-REB",
+          "label": "Daniel Gafford \u2014 8 REB",
+          "market": "REB",
+          "playerID": "1629655",
+          "projectedValue": 8.0,
+          "rationale": "Gafford averaged 9.2 rebounds in his last five supplied games and played 29\u201333 minutes in each. I reduce the projection to 8.0 because Dallas played the previous day and Morez Johnson Jr. also started and logged 30 minutes in the latest game, creating uncertainty about shared frontcourt opportunities. A public starter report confirms that both were in Dallas's starting group against Brooklyn, but does not establish their minutes for this matchup. Dallas's current-game injury report was still missing from the retrieved official report; this projection is conditional on Gafford being available and maintaining a substantial rotation role.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 5.67
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:45:57.131395+00:00",
+          "id": "401910131-2544-AST",
+          "label": "LeBron James \u2014 5.2 AST",
+          "market": "AST",
+          "playerID": "2544",
+          "projectedValue": 5.2,
+          "rationale": "LeBron averaged 5.2 assists over his last five supplied games, with 29\u201338 minutes, and his last-ten average was 5.67. The projection follows the recent actual rate while allowing for a small role-distribution risk: Philadelphia's retrieved report listed Jaylen Brown as questionable, and his status could affect who handles creation. LeBron's minutes have been steady, but no confirmed lineup, matchup assignment, or possession estimate was available. Assumes LeBron is available and plays his recent rotation.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=9"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:45:57.131395+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for ATL at DEN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Ranked by stability of recent role and statistical opportunity, not by name recognition. The supplied game logs are the basis for recent actual performance and minutes; matchup and availability claims are cross-checked against the public URLs listed with each play. The official injury report retrieved was dated December 16, 2026, at 7:45 p.m. ET, not a final game-day report. It listed Atlanta's Jalen Johnson and CJ McCollum out; the four leading candidates below were not listed on that report, which is not confirmation they are available or unrestricted. I could not verify a later game-day report, confirmed starters, individual defensive assignments, or a robust pace/possession estimate. Position-defense figures are descriptive per-player-game samples, not total positional allowances. Projections are independent estimates, not RotoWire statistical projections.",
+      "completedWebSearches": 3,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.051838,
       "evidence": [
-        "Scheduled NBA game: ATL at DEN on 2026-12-17"
+        "Nikola Jokic \u2014 8.5 AST. Original reasoning: Joki\u0107's supplied last five are 6, 10, 7, 10 and 11 assists (8.8 average); his last-10 average is 8.16. I set 8.5: near the recent-five result, but below it because the five-game sample is elevated and Denver's other creators share possessions. His recent minutes were 34, 30, 32, 35 and 39, supporting a substantial role without assuming another 39-minute outing. Atlanta's listed absences may affect the defensive matchup, but I do not apply a large boost: no individual likely defender is verified, and the available center-position sample is not a team-wide assist-allowance measure. Availability remains conditional pending a game-day update. Recent-game reference: 8.16 from 10 observed games. Recent minutes: [34.0, 30.0, 32.0, 35.0, 39.0, 36.0, 39.0, 36.0, 33.0, 42.0]. Sources: https://statsplits.com/en/nba/games/atl-at-den-2026-12-17, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10.",
+        "Dyson Daniels \u2014 9 REB. Original reasoning: Daniels averaged 9.2 rebounds over his supplied last five (15, 4, 10, 10, 7), versus 9.33 over the last 10. I use 9.0 rather than simply carrying forward the recent mean: the 15-board game is an outlier and the other four results range from 4 to 10. His last-five minutes averaged 33.4, with 36\u201338 minutes in three of those games, so the projection assumes a near-regular workload. The independent matchup page lists a 34-minute role estimate, but that is not an official lineup confirmation. Denver's position sample does not prove a favorable guard-rebound matchup; the estimate is driven chiefly by Daniels' own recent role and rebounding activity. Conditional on being available and retaining that role. Recent-game reference: 9.33 from 10 observed games. Recent minutes: [30.0, 27.0, 36.0, 38.0, 36.0, 35.0, 29.0, 37.0, 39.0, 35.0]. Sources: https://statsplits.com/en/nba/games/atl-at-den-2026-12-17, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10.",
+        "Nickeil Alexander-Walker \u2014 19 PTS. Original reasoning: Alexander-Walker's supplied last-five scoring average is 17.8 (15, 24, 20, 21, 9), while his last-10 average is 18.53. His last-five minutes averaged 32.8, consistent with a major rotation role. I project 19.0, only a modest lift from the recent-five rate: the official December 16 report lists Jalen Johnson and CJ McCollum out, but the report is not game-day confirmation and their absences do not guarantee a fixed share of shots for Alexander-Walker. The matchup page provides a useful cross-check, but no individual defender is established; I avoid a larger matchup premium. Availability and role are conditional on the final report and lineup. Recent-game reference: 18.53 from 10 observed games. Recent minutes: [31.0, 34.0, 36.0, 31.0, 32.0, 31.0, 27.0, 32.0, 28.0, 32.0]. Sources: https://statsplits.com/en/nba/games/atl-at-den-2026-12-17, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10.",
+        "Jamal Murray \u2014 23.5 PTS. Original reasoning: Murray's supplied last five scoring results average 24.4 (20, 31, 17, 15, 39), close to his last-10 average of 24.58. His last-five minutes averaged 33.8, supporting a normal starter workload. I shade to 23.5 because the recent scoring includes a 39-point game and Joki\u0107 remains a major competing usage hub; I do not extrapolate a hot shooting stretch. The independent matchup source describes Atlanta's guard matchup as permissive, but its position-based information does not identify Murray's likely defender or establish a definitive team allowance. Availability is conditional: the latest retrieved official report did not list him, but a game-day report was not verified. Recent-game reference: 24.58 from 10 observed games. Recent minutes: [33.0, 32.0, 37.0, 31.0, 36.0, 34.0, 35.0, 36.0, 45.0, 36.0]. Sources: https://statsplits.com/en/nba/games/atl-at-den-2026-12-17, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10, https://www.nba.com/nuggets/news/nuggets-play-trail-blazers-on-tuesday.",
+        "Christian Braun \u2014 4.2 REB. Original reasoning: Braun is the fifth, lower-confidence selection. His supplied last five rebounds are 7, 2, 4, 2 and 5 (4.0 average); the last-10 average is 4.51. I project 4.2, between those references rather than treating the 7-board game as a new baseline. His last-five minutes averaged 31.8 and ranged from 29 to 34, a steadier opportunity base than many role-player alternatives. The supplied Denver role and minutes evidence supports continued rotation time, but the Atlanta positional sample is not a reliable total rebound-allowance figure and no specific defensive assignment is verified, so I add little matchup adjustment. Availability remains conditional pending the game-day report. Recent-game reference: 4.51 from 10 observed games. Recent minutes: [32.0, 29.0, 30.0, 34.0, 34.0, 31.0, 32.0, 29.0, 38.0, 31.0]. Sources: https://statsplits.com/en/nba/games/atl-at-den-2026-12-17, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_15AM.pdf#page=8",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15PM.pdf#page=10",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_09_30AM.pdf#page=8",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_10_00AM.pdf#page=8",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_10_00AM.pdf?utm_source=openai#page=8",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_00PM.pdf#page=8",
+        "https://apnews.com/article/fdb09f9574d2a17d05ab1add2a4c3fe2",
+        "https://as.com/baloncesto/nba/aday-mara-sabe-pasar-f202611-n/",
+        "https://as.com/baloncesto/nba/el-numero-uno-del-draft-que-desaparecio-en-solo-dos-anos-f202608-n/",
+        "https://betsmarterhq.com/game/nba/401910132/research",
+        "https://buzzerbucks.com/nba/games/2026-12-17/",
+        "https://craftednba.com/nba-picks/2026-12-17/hawks-vs-nuggets",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Atlanta_Hawks_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Denver_Nuggets_season",
+        "https://en.wikipedia.org/wiki/Atlanta_Hawks",
+        "https://en.wikipedia.org/wiki/List_of_2026%E2%80%9327_NBA_season_transactions",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_des_Nuggets_de_Denver",
+        "https://it.wikipedia.org/wiki/Atlanta_Hawks_2026-2027",
+        "https://nbahouse.net/minutes/2026-12-17",
+        "https://seamfantasy.com/nba/matchups/hawks-vs-nuggets",
+        "https://statpace.com/games/2026-12-17/atl-at-den/",
+        "https://statsplits.com/en/nba/games/atl-at-den-2026-12-17",
+        "https://statz.ai/nba/games/denver-nuggets-vs-atlanta-hawks-2026-12-17/preview/lineups",
+        "https://www.axios.com/local/denver/2026/02/18/denver-nuggets-nba-title-contenders-injury",
+        "https://www.axios.com/local/denver/2026/10/22/denver-nuggets-2026-season-preview",
+        "https://www.axios.com/local/denver/2026/12/14/denver-nuggets-bad-season",
+        "https://www.nba.com/nuggets/news/nuggets-play-trail-blazers-on-tuesday",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nba.com/stats/fantasynews?Team=hawks",
+        "https://www.probetrics.com/nba/games/337447",
+        "https://www.reddit.com/r/AtlantaHawks/comments/1ybqbe2/hawks_daily_discussion_thursday_december_3/",
+        "https://www.reddit.com/r/AtlantaHawks/comments/1ydea0v/hawks_daily_discussion_saturday_december_5/",
+        "https://www.reddit.com/r/AtlantaHawks/comments/1ye6l41/hawks_daily_discussion_sunday_december_6/",
+        "https://www.reddit.com/r/AtlantaHawks/comments/1yi7wgg/hawks_daily_discussion_friday_december_11/",
+        "https://www.reddit.com/r/AtlantaHawks/comments/1yjrjg7/hawks_daily_discussion_sunday_december_13/",
+        "https://www.reddit.com/r/AtlantaHawks/comments/1ylcqqk/hawks_daily_discussion_tuesday_december_15/",
+        "https://www.reddit.com/r/AtlantaHawks/comments/1ym618z/hawks_daily_discussion_wednesday_december_16/",
+        "https://www.youtube.com/watch?v=GLHFqx-PBcE"
       ],
       "gameID": "401910132",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242088+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:47:12.087192+00:00",
+      "lastUpdatedAt": "2026-12-17T06:47:12.087192+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 8.16
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:47:12.087192+00:00",
+          "id": "401910132-3112335-AST",
+          "label": "Nikola Jokic \u2014 8.5 AST",
+          "market": "AST",
+          "playerID": "3112335",
+          "projectedValue": 8.5,
+          "rationale": "Joki\u0107's supplied last five are 6, 10, 7, 10 and 11 assists (8.8 average); his last-10 average is 8.16. I set 8.5: near the recent-five result, but below it because the five-game sample is elevated and Denver's other creators share possessions. His recent minutes were 34, 30, 32, 35 and 39, supporting a substantial role without assuming another 39-minute outing. Atlanta's listed absences may affect the defensive matchup, but I do not apply a large boost: no individual likely defender is verified, and the available center-position sample is not a team-wide assist-allowance measure. Availability remains conditional pending a game-day update.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://statsplits.com/en/nba/games/atl-at-den-2026-12-17",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 9.33
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:47:12.087192+00:00",
+          "id": "401910132-1630700-REB",
+          "label": "Dyson Daniels \u2014 9 REB",
+          "market": "REB",
+          "playerID": "1630700",
+          "projectedValue": 9.0,
+          "rationale": "Daniels averaged 9.2 rebounds over his supplied last five (15, 4, 10, 10, 7), versus 9.33 over the last 10. I use 9.0 rather than simply carrying forward the recent mean: the 15-board game is an outlier and the other four results range from 4 to 10. His last-five minutes averaged 33.4, with 36\u201338 minutes in three of those games, so the projection assumes a near-regular workload. The independent matchup page lists a 34-minute role estimate, but that is not an official lineup confirmation. Denver's position sample does not prove a favorable guard-rebound matchup; the estimate is driven chiefly by Daniels' own recent role and rebounding activity. Conditional on being available and retaining that role.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://statsplits.com/en/nba/games/atl-at-den-2026-12-17",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 18.53
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:47:12.087192+00:00",
+          "id": "401910132-1629638-PTS",
+          "label": "Nickeil Alexander-Walker \u2014 19 PTS",
+          "market": "PTS",
+          "playerID": "1629638",
+          "projectedValue": 19.0,
+          "rationale": "Alexander-Walker's supplied last-five scoring average is 17.8 (15, 24, 20, 21, 9), while his last-10 average is 18.53. His last-five minutes averaged 32.8, consistent with a major rotation role. I project 19.0, only a modest lift from the recent-five rate: the official December 16 report lists Jalen Johnson and CJ McCollum out, but the report is not game-day confirmation and their absences do not guarantee a fixed share of shots for Alexander-Walker. The matchup page provides a useful cross-check, but no individual defender is established; I avoid a larger matchup premium. Availability and role are conditional on the final report and lineup.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://statsplits.com/en/nba/games/atl-at-den-2026-12-17",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 24.58
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:47:12.087192+00:00",
+          "id": "401910132-1627750-PTS",
+          "label": "Jamal Murray \u2014 23.5 PTS",
+          "market": "PTS",
+          "playerID": "1627750",
+          "projectedValue": 23.5,
+          "rationale": "Murray's supplied last five scoring results average 24.4 (20, 31, 17, 15, 39), close to his last-10 average of 24.58. His last-five minutes averaged 33.8, supporting a normal starter workload. I shade to 23.5 because the recent scoring includes a 39-point game and Joki\u0107 remains a major competing usage hub; I do not extrapolate a hot shooting stretch. The independent matchup source describes Atlanta's guard matchup as permissive, but its position-based information does not identify Murray's likely defender or establish a definitive team allowance. Availability is conditional: the latest retrieved official report did not list him, but a game-day report was not verified.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://statsplits.com/en/nba/games/atl-at-den-2026-12-17",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10",
+            "https://www.nba.com/nuggets/news/nuggets-play-trail-blazers-on-tuesday"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 4.51
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:47:12.087192+00:00",
+          "id": "401910132-1631128-REB",
+          "label": "Christian Braun \u2014 4.2 REB",
+          "market": "REB",
+          "playerID": "1631128",
+          "projectedValue": 4.2,
+          "rationale": "Braun is the fifth, lower-confidence selection. His supplied last five rebounds are 7, 2, 4, 2 and 5 (4.0 average); the last-10 average is 4.51. I project 4.2, between those references rather than treating the 7-board game as a new baseline. His last-five minutes averaged 31.8 and ranged from 29 to 34, a steadier opportunity base than many role-player alternatives. The supplied Denver role and minutes evidence supports continued rotation time, but the Atlanta positional sample is not a reliable total rebound-allowance figure and no specific defensive assignment is verified, so I add little matchup adjustment. Availability remains conditional pending the game-day report.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://statsplits.com/en/nba/games/atl-at-den-2026-12-17",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf#page=10"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:47:12.087192+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for OKC at CHA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Ranked by support across recent actual production, minutes/role stability, and available matchup context. Projections use the supplied game logs rather than simply repeating the listed recent baselines. The official NBA injury report PDF retrieved for Dec. 17, 2026 at 1:15 a.m. ET showed OKC and CHA as not yet submitted for this game; it does not confirm player availability. A secondary game page reported Isaiah Hartenstein out and Alex Caruso day-to-day, but those statuses remain provisional absent official confirmation. Its pace and matchup summaries are useful context, not a game-specific forecast. The supplied recent logs are the source for player performance and minutes; no public source URL for those logs was provided.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.062231,
       "evidence": [
-        "Scheduled NBA game: OKC at CHA on 2026-12-18"
+        "Shai Gilgeous-Alexander \u2014 29 PTS. Original reasoning: Strongest role-backed scoring projection: supplied logs show 28.0 points across his last five, in 34.6 minutes per game, and he remains the highest-usage player in the supplied OKC usage data. I project slightly above the last-five scoring average to reflect his sustained workload, but well below his last-10 listed scoring baseline to avoid extrapolating the hotter earlier games. The secondary matchup page describes both teams as slow, so pace is a reason to avoid a more aggressive scoring estimate. Availability is not specifically flagged in the supplied data; final official team submission was not yet present in the retrieved NBA report. Recent-game reference: 29.24 from 10 observed games. Recent minutes: [30.0, 36.0, 33.0, 38.0, 36.0, 36.0, 35.0, 37.0, 38.0, 37.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf, https://www.probetrics.com/nba/games/337448.",
+        "Moussa Diabate \u2014 10.2 REB. Original reasoning: Diabate averaged 11.2 rebounds in his last five supplied games, with 29.6 minutes per game, including four double-digit rebound totals. I trim the projection to 10.2 because his minutes have varied from 25 to 36 and the recent run should not be treated as a guaranteed repeat. The secondary matchup page reports Hartenstein out for OKC, which could improve the opposing center\u2019s rebounding opportunity if accurate; this is conditional, not official confirmation. The official injury PDF had not yet received either team\u2019s submission when retrieved. Recent-game reference: 10.96 from 10 observed games. Recent minutes: [25.0, 26.0, 30.0, 36.0, 31.0, 31.0, 30.0, 38.0, 35.0, 30.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf, https://www.probetrics.com/nba/games/337448.",
+        "Coby White \u2014 19.2 PTS. Original reasoning: White\u2019s supplied last-five scoring average is 19.8 points, with a relatively steady 31.0 minutes per game. I shade slightly below that recent average because his role shares Charlotte\u2019s scoring opportunities and the available matchup summary describes a slow-paced team context; his last-10 baseline is higher, but recent results are the more relevant check here. His recent minutes support a substantial role, though projected starters and final availability were not independently confirmed in the retrieved official report. Recent-game reference: 21.84 from 10 observed games. Recent minutes: [28.0, 30.0, 33.0, 33.0, 31.0, 30.0, 31.0, 31.0, 25.0, 28.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf, https://www.probetrics.com/nba/games/337448.",
+        "Brandon Miller \u2014 19.3 PTS. Original reasoning: Miller\u2019s supplied last-five average is 20.0 points in 32.4 minutes, with a listed estimated usage rate of 20.38%. I keep the projection close to that recent output but slightly lower, rather than carrying forward the 23- and 25-point games, because his last five also include an 11-point result and the matchup summary gives a pace-related reason to temper volume. The available evidence does not establish a confirmed individual defensive assignment. His availability is not reported as uncertain in the supplied data, but official team submissions were still pending in the retrieved NBA PDF. Recent-game reference: 19.64 from 10 observed games. Recent minutes: [32.0, 33.0, 36.0, 32.0, 29.0, 35.0, 32.0, 33.0, 34.0, 35.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf, https://www.probetrics.com/nba/games/337448.",
+        "Aday Mara \u2014 9.2 REB. Original reasoning: Mara\u2019s last-five supplied rebounding average is 10.8, but his minutes in that span ranged from 21 to 33 and averaged 27.2. I therefore project below the recent average, allowing for the possibility that OKC\u2019s center rotation limits his opportunity. The secondary game page reported Hartenstein out, which would support Mara\u2019s role if confirmed, but I treat that as conditional because the official NBA report had not yet received OKC\u2019s submission. This is the most rotation-sensitive play among the five. Recent-game reference: 10.64 from 10 observed games. Recent minutes: [31.0, 33.0, 25.0, 26.0, 21.0, 29.0, 27.0, 26.0, 21.0, 32.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf, https://www.probetrics.com/nba/games/337448.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-18_10_30PM.pdf#page=5",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_03_00PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_03_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_45AM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_15PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf",
+        "https://apnews.com/article/0bfe0a9d055d01f531b2c5a9644fa33d",
+        "https://apnews.com/article/2418e7e9c9e10abff00361da67322bea",
+        "https://as.com/baloncesto/nba/mara-y-los-thunder-por-fin-se-dan-una-alegria-f202612-n/",
+        "https://cadenaser.com/nacional/2026/12/14/shai-gilgeous-alexander-se-rinde-ante-aday-mara-el-cielo-es-el-limite-si-sigue-trabajando-cadena-ser/",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_Charlotte_Hornets_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Charlotte_Hornets_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Oklahoma_City_Thunder_season",
+        "https://en.wikipedia.org/wiki/List_of_2026%E2%80%9327_NBA_season_transactions",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_des_Hornets_de_Charlotte",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Thunder_d%27Oklahoma_City",
+        "https://hoop.haus/nba/games/2026-12-18-okc-cha",
+        "https://hoopmetrics.app/games/oklahoma-city-thunder-vs-charlotte-hornets-2026-12-18",
+        "https://linesmart.app/nba/games/oklahoma-city-thunder-at-charlotte-hornets-2026-12-18/",
+        "https://parlaydesk.com/nba/games/2026-12-18-oklahoma-city-thunder-at-charlotte-hornets",
+        "https://playdecoded.com/nba/game/okc-at-cha-2026-12-19",
+        "https://statchasers.com/nba/teams/oklahoma-city-thunder/injuries/",
+        "https://statz.ai/nba/teams/charlotte-hornets/injuries",
+        "https://time.com/article/2026/10/08/shai-gilgeous-alexander-sga-interview/",
+        "https://www.actionnetwork.com/nba-game/oklahoma-city-thunder-charlotte-hornets/295585",
+        "https://www.axios.com/local/charlotte/2026/10/20/hornets-2026-2027-season",
+        "https://www.lemonde.fr/en/sports/article/2026/01/03/behind-victor-wembanyama-the-nba-s-frenchmen-have-mixed-fortunes_6749047_9.html",
+        "https://www.nba.com/players/injury-report",
+        "https://www.probetrics.com/nba/games/337448",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1ye7j1i/hornets_daily_discussion_sunday_december_6/",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1yfuoda/hornets_daily_discussion_tuesday_december_8/",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1ygnf2c/hornets_daily_discussion_wednesday_december_9/",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1yi8tsf/hornets_daily_discussion_friday_december_11/",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1yjsfnk/hornets_daily_discussion_sunday_december_13/",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1yldn5u/hornets_daily_discussion_tuesday_december_15/",
+        "https://www.reddit.com/r/Thunder/comments/1yaid2x/injury_report_vs_nets_2_dec/",
+        "https://www.reddit.com/r/Thunder/comments/1ymsnev/postgame_thread_oklahoma_city_thunder_1412_defeat/",
+        "https://www.reddit.com/r/Thunder/comments/1ymt41u/caruso_update/",
+        "https://www.reddit.com/r/nba/comments/1ymrbpl/post_game_thread_the_charlotte_hornets_817_defeat/",
+        "https://www.sportsbugle.com/game/nba-21718294",
+        "https://www.statiqsports.com/games/nba/okc-at-cha-2026-12-18",
+        "https://www.youtube.com/watch?v=7K-8B17z2E4",
+        "https://www.youtube.com/watch?v=GlBkup11wuk"
       ],
       "gameID": "401910133",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242090+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:48:29.467337+00:00",
+      "lastUpdatedAt": "2026-12-17T06:48:29.467337+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 29.24
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:48:29.467337+00:00",
+          "id": "401910133-1628983-PTS",
+          "label": "Shai Gilgeous-Alexander \u2014 29 PTS",
+          "market": "PTS",
+          "playerID": "1628983",
+          "projectedValue": 29.0,
+          "rationale": "Strongest role-backed scoring projection: supplied logs show 28.0 points across his last five, in 34.6 minutes per game, and he remains the highest-usage player in the supplied OKC usage data. I project slightly above the last-five scoring average to reflect his sustained workload, but well below his last-10 listed scoring baseline to avoid extrapolating the hotter earlier games. The secondary matchup page describes both teams as slow, so pace is a reason to avoid a more aggressive scoring estimate. Availability is not specifically flagged in the supplied data; final official team submission was not yet present in the retrieved NBA report.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf",
+            "https://www.probetrics.com/nba/games/337448"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 10.96
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:48:29.467337+00:00",
+          "id": "401910133-4433249-REB",
+          "label": "Moussa Diabate \u2014 10.2 REB",
+          "market": "REB",
+          "playerID": "4433249",
+          "projectedValue": 10.2,
+          "rationale": "Diabate averaged 11.2 rebounds in his last five supplied games, with 29.6 minutes per game, including four double-digit rebound totals. I trim the projection to 10.2 because his minutes have varied from 25 to 36 and the recent run should not be treated as a guaranteed repeat. The secondary matchup page reports Hartenstein out for OKC, which could improve the opposing center\u2019s rebounding opportunity if accurate; this is conditional, not official confirmation. The official injury PDF had not yet received either team\u2019s submission when retrieved.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf",
+            "https://www.probetrics.com/nba/games/337448"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 21.84
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:48:29.467337+00:00",
+          "id": "401910133-1629632-PTS",
+          "label": "Coby White \u2014 19.2 PTS",
+          "market": "PTS",
+          "playerID": "1629632",
+          "projectedValue": 19.2,
+          "rationale": "White\u2019s supplied last-five scoring average is 19.8 points, with a relatively steady 31.0 minutes per game. I shade slightly below that recent average because his role shares Charlotte\u2019s scoring opportunities and the available matchup summary describes a slow-paced team context; his last-10 baseline is higher, but recent results are the more relevant check here. His recent minutes support a substantial role, though projected starters and final availability were not independently confirmed in the retrieved official report.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf",
+            "https://www.probetrics.com/nba/games/337448"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 19.64
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:48:29.467337+00:00",
+          "id": "401910133-1641706-PTS",
+          "label": "Brandon Miller \u2014 19.3 PTS",
+          "market": "PTS",
+          "playerID": "1641706",
+          "projectedValue": 19.3,
+          "rationale": "Miller\u2019s supplied last-five average is 20.0 points in 32.4 minutes, with a listed estimated usage rate of 20.38%. I keep the projection close to that recent output but slightly lower, rather than carrying forward the 23- and 25-point games, because his last five also include an 11-point result and the matchup summary gives a pace-related reason to temper volume. The available evidence does not establish a confirmed individual defensive assignment. His availability is not reported as uncertain in the supplied data, but official team submissions were still pending in the retrieved NBA PDF.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf",
+            "https://www.probetrics.com/nba/games/337448"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 10.64
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:48:29.467337+00:00",
+          "id": "401910133-5174983-REB",
+          "label": "Aday Mara \u2014 9.2 REB",
+          "market": "REB",
+          "playerID": "5174983",
+          "projectedValue": 9.2,
+          "rationale": "Mara\u2019s last-five supplied rebounding average is 10.8, but his minutes in that span ranged from 21 to 33 and averaged 27.2. I therefore project below the recent average, allowing for the possibility that OKC\u2019s center rotation limits his opportunity. The secondary game page reported Hartenstein out, which would support Mara\u2019s role if confirmed, but I treat that as conditional because the official NBA report had not yet received OKC\u2019s submission. This is the most rotation-sensitive play among the five.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf",
+            "https://www.probetrics.com/nba/games/337448"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:48:29.467337+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for NYK at WAS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Ranked by role stability, recent actual opportunity and corroborating matchup evidence. Public sources cited in the preceding research were dated December 17, 2026; the retrieved NBA injury report said New York and Washington had not yet submitted reports for this game. Thus none of these players' availability is officially confirmed here: projections are conditional on active status and no minutes restriction. The matchup source provides season and opponent context, not verified individual defensive assignments. The supplied local team-defense estimates favor New York, so I temper the Wizards' projections. No later game-day injury report or confirmed starting lineup was available for this assessment.",
+      "completedWebSearches": 3,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.050837,
       "evidence": [
-        "Scheduled NBA game: NYK at WAS on 2026-12-18"
+        "Anthony Davis \u2014 12.4 REB. Original reasoning: Conditional on being available without a minutes cap. The supplied recent sample is 13.9 rebounds in about 37.8 minutes, including 19 against Boston and 16 against New York on Dec. 6. I project below that recent mean rather than assume those high outcomes repeat; independent matchup context lists 11.2 rebounds per game for Davis, and New York's stronger estimated defense is a modest reason for caution. Davis's heavy workload and central frontcourt role still give this the strongest combination of volume and opportunity among the shortlist. No individual defender assignment is verified. Recent-game reference: 13.87 from 10 observed games. Recent minutes: [38.0, 33.0, 32.0, 33.0, 40.0, 37.0, 38.0, 37.0, 33.0, 34.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf.",
+        "Karl-Anthony Towns \u2014 11.8 REB. Original reasoning: Conditional on being available without a minutes cap. Towns averaged 12.1 rebounds in the supplied 10-game sample, with recent outputs of 11, 13, 15, 10 and 13 across his latest five listed games; his recent workload is about 32.8 minutes. I shade below the sample average because Washington has size in Davis and Sarr and because Hart and Anunoby also compete for New York rebounds. The independent matchup page lists a higher season rebound average, but I do not simply carry that figure into a single-game projection. Recent-game reference: 12.13 from 10 observed games. Recent minutes: [36.0, 28.0, 31.0, 38.0, 33.0, 32.0, 33.0, 34.0, 33.0, 29.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf.",
+        "Trae Young \u2014 8.6 AST. Original reasoning: Conditional on being available without a minutes cap. Young's supplied recent average is 9.0 assists in about 32.8 minutes; his latest five listed results are 12, 6, 4, 12 and 12, showing a strong creation role but also meaningful game-to-game spread. Independent matchup data lists 8.9 assists and 16.9 potential assists per game, supporting a projection near his established level. I set it slightly below 9 because New York's supplied estimated defense is strong and the matchup page does not verify a specific on-ball matchup. Recent-game reference: 9.02 from 10 observed games. Recent minutes: [36.0, 31.0, 34.0, 33.0, 35.0, 30.0, 31.0, 31.0, 35.0, 28.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf.",
+        "Jalen Brunson \u2014 6.4 AST. Original reasoning: Conditional on being available without a minutes cap. Brunson's workload is highly stable at about 36.6 recent minutes, and his supplied 10-game assist average is 6.75. I use 6.4 rather than repeat the average because his 12 assists on Dec. 16 materially lift the recent sample; his latest five listed outputs are 12, 3, 6, 5 and 7. Independent matchup context supports his lead-guard creation role, but New York's opponent defense and the absence of verified defensive assignments argue against a more aggressive number. Recent-game reference: 6.75 from 10 observed games. Recent minutes: [39.0, 36.0, 37.0, 37.0, 38.0, 38.0, 35.0, 31.0, 40.0, 36.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf.",
+        "AJ Dybantsa \u2014 16.8 PTS. Original reasoning: Conditional on being available without a minutes cap. Dybantsa has a meaningful Washington role in the supplied data: about 33.5 minutes and 17.5 points per game over the recent sample, with 15\u201319 points in four of his latest five listed games. The supplied usage estimate also supports regular scoring chances. I project below the recent mean because New York's estimated defense is stronger and because the recent 22- and 25-point results are not a reliable single-game baseline. The matchup evidence does not establish who will guard him. Recent-game reference: 17.49 from 10 observed games. Recent minutes: [32.0, 34.0, 35.0, 35.0, 35.0, 35.0, 33.0, 36.0, 41.0, 33.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_15PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_45PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_15PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_45PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_04_45PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf",
+        "https://apnews.com/article/26d686bd84b03d9023e862d888c4bda3",
+        "https://apnews.com/article/5925519947ffb360e782578b18471ffa",
+        "https://apnews.com/article/877857d830ca637525fbbf40eaf59c13",
+        "https://as.com/baloncesto/nba/la-capital-de-las-malas-noticias-f202612-n/",
+        "https://deepmetricanalytics.com/nba/game/401910135",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_New_York_Knicks_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Washington_Wizards_season",
+        "https://en.wikipedia.org/wiki/Washington_Wizards",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_des_Knicks_de_New_York",
+        "https://hoopmetrics.app/games/new-york-knicks-vs-washington-wizards-2026-12-18",
+        "https://it.wikipedia.org/wiki/New_York_Knicks_2026-2027",
+        "https://omni.se/mastarna-fran-new-york-uppges-nobba-trump/a/aGPJA4",
+        "https://parlaydesk.com/nba/games/2026-12-18-new-york-knicks-at-washington-wizards",
+        "https://playdecoded.com/nba/game/nyk-at-wsh-2026-12-19",
+        "https://sportsbadger.com/nba/game?id=20261218_NYK_WAS",
+        "https://statpace.com/games/2026-12-18/nyk-at-was/",
+        "https://theslate24.com/games/nba/new-york-knicks-vs-washington-wizards-20261218",
+        "https://www.nba.com/knicks/game/0022600386-knicks-vs-wizards-washington-dc-12-18-2026",
+        "https://www.nba.com/players/injury-report",
+        "https://www.probetrics.com/nba/games/337450",
+        "https://www.probetrics.com/nba/games/337450?utm_source=openai",
+        "https://www.reddit.com/r/NBALiveScores/comments/1yec0jl/game_thread_washington_wizards_715_vs_new_york/",
+        "https://www.reddit.com/r/NYKnicks/comments/1yeqo1y/postgame_thread_washington_wizards_815_defeat_new/",
+        "https://www.reddit.com/r/nba/comments/1yeqobd/post_game_thread_the_washington_wizards_815/",
+        "https://www.reddit.com/r/nba2/comments/1yeeul9/game_thread_washington_wizards_715_vs_new_york/",
+        "https://www.reddit.com/r/nba2/comments/1yeqod1/postgame_thread_washington_wizards_815_defeat_new/",
+        "https://www.reddit.com/r/pacers/comments/1yhoko6/game_thread_indiana_pacers_914_washington_wizards/",
+        "https://www.reddit.com/r/washingtonwizards/comments/1yekllv/game_thread_washington_wizards_715_vs_new_york/",
+        "https://www.reddit.com/r/washingtonwizards/comments/1yeqogz/postgame_thread_washington_wizards_815_defeat_new/",
+        "https://www.statiqsports.com/games/nba/nyk-at-was-2026-12-18",
+        "https://www.statsheet.ca/nba/matchup/NYK/WAS?gameday=2026-12-18",
+        "https://www.thedailybeast.com/obsessed/daily-show-gets-to-bottom-of-nba-champs-trump-snub",
+        "https://www.thedailybeast.com/obsessed/trump-humiliated-as-nba-champs-plan-to-blow-off-white-house",
+        "https://www.youtube.com/watch?v=HUC6JrPWxjw",
+        "https://www.youtube.com/watch?v=kQKBBPkeeCM"
       ],
       "gameID": "401910135",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242091+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:49:36.564369+00:00",
+      "lastUpdatedAt": "2026-12-17T06:49:36.564369+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 13.87
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:49:36.564369+00:00",
+          "id": "401910135-203076-REB",
+          "label": "Anthony Davis \u2014 12.4 REB",
+          "market": "REB",
+          "playerID": "203076",
+          "projectedValue": 12.4,
+          "rationale": "Conditional on being available without a minutes cap. The supplied recent sample is 13.9 rebounds in about 37.8 minutes, including 19 against Boston and 16 against New York on Dec. 6. I project below that recent mean rather than assume those high outcomes repeat; independent matchup context lists 11.2 rebounds per game for Davis, and New York's stronger estimated defense is a modest reason for caution. Davis's heavy workload and central frontcourt role still give this the strongest combination of volume and opportunity among the shortlist. No individual defender assignment is verified.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 12.13
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:49:36.564369+00:00",
+          "id": "401910135-1626157-REB",
+          "label": "Karl-Anthony Towns \u2014 11.8 REB",
+          "market": "REB",
+          "playerID": "1626157",
+          "projectedValue": 11.8,
+          "rationale": "Conditional on being available without a minutes cap. Towns averaged 12.1 rebounds in the supplied 10-game sample, with recent outputs of 11, 13, 15, 10 and 13 across his latest five listed games; his recent workload is about 32.8 minutes. I shade below the sample average because Washington has size in Davis and Sarr and because Hart and Anunoby also compete for New York rebounds. The independent matchup page lists a higher season rebound average, but I do not simply carry that figure into a single-game projection.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 9.02
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:49:36.564369+00:00",
+          "id": "401910135-1629027-AST",
+          "label": "Trae Young \u2014 8.6 AST",
+          "market": "AST",
+          "playerID": "1629027",
+          "projectedValue": 8.6,
+          "rationale": "Conditional on being available without a minutes cap. Young's supplied recent average is 9.0 assists in about 32.8 minutes; his latest five listed results are 12, 6, 4, 12 and 12, showing a strong creation role but also meaningful game-to-game spread. Independent matchup data lists 8.9 assists and 16.9 potential assists per game, supporting a projection near his established level. I set it slightly below 9 because New York's supplied estimated defense is strong and the matchup page does not verify a specific on-ball matchup.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 6.75
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:49:36.564369+00:00",
+          "id": "401910135-1628973-AST",
+          "label": "Jalen Brunson \u2014 6.4 AST",
+          "market": "AST",
+          "playerID": "1628973",
+          "projectedValue": 6.4,
+          "rationale": "Conditional on being available without a minutes cap. Brunson's workload is highly stable at about 36.6 recent minutes, and his supplied 10-game assist average is 6.75. I use 6.4 rather than repeat the average because his 12 assists on Dec. 16 materially lift the recent sample; his latest five listed outputs are 12, 3, 6, 5 and 7. Independent matchup context supports his lead-guard creation role, but New York's opponent defense and the absence of verified defensive assignments argue against a more aggressive number.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 17.49
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:49:36.564369+00:00",
+          "id": "401910135-5142718-PTS",
+          "label": "AJ Dybantsa \u2014 16.8 PTS",
+          "market": "PTS",
+          "playerID": "5142718",
+          "projectedValue": 16.8,
+          "rationale": "Conditional on being available without a minutes cap. Dybantsa has a meaningful Washington role in the supplied data: about 33.5 minutes and 17.5 points per game over the recent sample, with 15\u201319 points in four of his latest five listed games. The supplied usage estimate also supports regular scoring chances. I project below the recent mean because New York's estimated defense is stronger and because the recent 22- and 25-point results are not a reliable single-game baseline. The matchup evidence does not establish who will guard him.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15AM.pdf"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:49:36.564369+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for GSW at TOR. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Ranked five plays by the strength and stability of the available recent role and matchup evidence. The public research snapshot was December 17, 2026: the NBA game-specific injury report was not yet due, so no player\u2019s availability for this game is treated as confirmed. I adjusted projections from the supplied game logs rather than adopting their averages mechanically. Matchup-position observations are limited descriptive samples, not defensive assignments. Curry-dependent and Barnes health-dependent projections are explicitly conditional; if those conditions are not confirmed, pass on those plays. Current expected starters, final injuries, and individual defensive assignments remain unverified.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.063574,
       "evidence": [
-        "Scheduled NBA game: GSW at TOR on 2026-12-18"
+        "Immanuel Quickley \u2014 7.5 AST. Original reasoning: Quickley averaged 8.0 assists across his last five supplied appearances, playing 28\u201335 minutes each time; his last-five results were 6, 2, 11, 11, and 10. His recent workload and lead-guard creation role support a strong assist projection, but I shade below that five-game average for the two-assist outlier and the modestly slower pace context. No reliable, specific matchup assignment was verified. Availability is not confirmed by a game-day report in the research snapshot. Recent-game reference: 8.51 from 10 observed games. Recent minutes: [28.0, 32.0, 33.0, 35.0, 32.0, 33.0, 33.0, 38.0, 32.0, 33.0]. Sources: https://www.nba.com/players/injury-report, https://www.nba.com/stats/fantasynews?Team=raptors, https://craftednba.com/nba-picks/2026-12-18/warriors-vs-raptors.",
+        "Yaxel Lendeborg \u2014 7.2 REB. Original reasoning: Lendeborg averaged 7.6 rebounds over his last five supplied games while averaging about 31 minutes; the individual rebound totals were 5, 8, 7, 9, and 9. That workload and repeatable rebounding production support a projection near his recent level, shaded slightly down for the range in outcomes and the limited pace upside. The supplied positional-defense sample is descriptive, not an assignment-specific edge, and I found no verified defender matchup. Current availability and the expected rotation still require game-day confirmation. Recent-game reference: 7.49 from 10 observed games. Recent minutes: [29.0, 33.0, 36.0, 33.0, 26.0, 34.0, 38.0, 30.0, 31.0, 34.0]. Sources: https://www.nba.com/players/injury-report, https://craftednba.com/nba-picks/2026-12-18/warriors-vs-raptors.",
+        "Jakob Poeltl \u2014 6.8 REB. Original reasoning: Poeltl\u2019s supplied last-five rebound totals were 4, 1, 13, 9, and 10, averaging 7.4, with about 30 minutes per game. His role and playing time are more persuasive than a scoring-based case, but the sharp rebound swings justify projecting below the mean. The supplied opponent-center observations for Golden State are limited and not a direct matchup assignment; they do not justify a meaningful upward adjustment. Availability and the Toronto backup-center rotation are not confirmed for this game. Recent-game reference: 7.4 from 10 observed games. Recent minutes: [30.0, 29.0, 33.0, 23.0, 34.0, 30.0, 28.0, 27.0, 35.0, 28.0]. Sources: https://www.nba.com/players/injury-report, https://www.nba.com/stats/fantasynews?Team=raptors.",
+        "Scottie Barnes \u2014 23.8 PTS. Original reasoning: Barnes scored 15, 29, 24, 27, and 54 in his last five supplied appearances. The 54-point performance substantially distorts the average, so I anchor more on his other recent scoring and shade down. There is also a real minutes/health caveat: reporting on December 16 said he was cleared to return after a leg collision but did not re-enter; that does not establish his status or workload for this game. This projection is conditional on being available without a material minutes restriction; otherwise pass. No specific defender was verified. Recent-game reference: 30.33 from 10 observed games. Recent minutes: [27.0, 36.0, 35.0, 38.0, 39.0, 38.0, 38.0, 36.0, 38.0, 37.0]. Sources: https://as.com/us/baloncesto/wembanyama-impone-su-ley-en-toronto-y-los-raptors-suman-su-tercera-derrota-consecutiva-f202612-n/, https://www.nba.com/players/injury-report.",
+        "Brandin Podziemski \u2014 17 PTS. Original reasoning: Podziemski\u2019s supplied last-five scoring totals were 26, 4, 24, 23, and 12, with about 34 minutes per game; the mean therefore hides substantial volatility. I use a restrained projection near that recent average rather than extrapolating his high game. This is conditional on Stephen Curry being unavailable: NBA.com reported Curry missed the December 16 game with right-elbow inflammation and was day-to-day, which is not confirmation he will miss Toronto. If Curry is active, the usage premise changes and this play should be removed. The game-specific official report was not yet due at the research snapshot. Recent-game reference: 18.44 from 10 observed games. Recent minutes: [31.0, 30.0, 37.0, 33.0, 37.0, 36.0, 34.0, 35.0, 32.0, 38.0]. Sources: https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness, https://www.nba.com/players/injury-report.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_15AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_09_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_09_30PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_30PM.pdf#page=5",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf#page=5",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_00AM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf#page=5",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15AM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15AM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15PM.pdf#page=1",
+        "https://apnews.com/article/d4122fece6c1115cfdb8733d51e70bb1",
+        "https://as.com/baloncesto/nba/cada-vez-hay-mas-garbanzos-negros-f202612-n/",
+        "https://as.com/baloncesto/nba/cleveland-es-la-casa-de-los-abucheos-f202612-n/",
+        "https://as.com/baloncesto/nba/coward-mete-44-y-hace-de-menos-a-curry-f202612-n/",
+        "https://as.com/baloncesto/nba/estreno-positivo-para-baba-miller-f202610-n/",
+        "https://as.com/baloncesto/nba/momento-lendeborg-f202611-n/",
+        "https://as.com/baloncesto/nba/tyrese-haliburton-vuelve-a-sonreir-f202612-n/",
+        "https://as.com/us/baloncesto/los-bucks-sorprenden-a-los-toronto-raptors-y-ponen-fin-a-su-mala-racha-f202611-n/",
+        "https://as.com/us/baloncesto/toronto-raptors-caen-ante-memphis-grizzlies-pese-a-la-destacada-actuacion-de-jamal-shead-f202611-n/",
+        "https://as.com/us/baloncesto/wembanyama-impone-su-ley-en-toronto-y-los-raptors-suman-su-tercera-derrota-consecutiva-f202612-n/",
+        "https://cadenaser.com/nacional/2026/09/26/stephen-curry-renueva-por-dos-anos-con-golden-state-warriors-cadena-ser/",
+        "https://craftednba.com/nba-picks/2026-12-18/warriors-vs-raptors",
+        "https://craftednba.com/nba-picks/2026-12-18/warriors-vs-raptors?utm_source=openai",
+        "https://deepmetricanalytics.com/nba/game/401910139",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_Golden_State_Warriors_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Golden_State_Warriors_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Toronto_Raptors_season",
+        "https://en.wikipedia.org/wiki/Golden_State_Warriors",
+        "https://fantasyteamadvice.com/nba/teams/golden-state-warriors/injury-report",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_des_Warriors_de_Golden_State",
+        "https://hoopmetrics.app/games/golden-state-warriors-vs-toronto-raptors-2026-12-18",
+        "https://hoopmetrics.app/injuries/toronto-raptors",
+        "https://it.wikipedia.org/wiki/Toronto_Raptors_2026-2027",
+        "https://nba.statz.ai/nba/teams/golden-state-warriors/injuries",
+        "https://nbabites.org/game/401910139-warriors-vs-raptors-dec-18-2026/",
+        "https://parlaydesk.com/nba/games/2026-12-18-golden-state-warriors-at-toronto-raptors",
+        "https://pmcountdown.com/sports/basketball/nba/golden-state-warriors-vs-toronto-raptors/2026-12-18",
+        "https://sportsbadger.com/nba/game?id=20261218_GSW_TOR",
+        "https://statpace.com/games/2026-12-18/gsw-at-tor/",
+        "https://statz.ai/nba/teams/toronto-raptors/injuries",
+        "https://swishnews.com/injuries",
+        "https://time.com/5597760/nba-finals-raptors-toronto/",
+        "https://time.com/5601925/toronto-raptors-golden-state-warriors-nba-finals/",
+        "https://www.covers.com/sport/basketball/nba/matchup/388874",
+        "https://www.lemonde.fr/en/sports/article/2026/01/03/behind-victor-wembanyama-the-nba-s-frenchmen-have-mixed-fortunes_6749047_9.html",
+        "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nba.com/stats/fantasynews?Team=raptors",
+        "https://www.nba.com/team/1610612744/warriors",
+        "https://www.probetrics.com/nba/games/337454",
+        "https://www.reddit.com/r/NBASpurs/comments/1yms4yh/postgame_thread_san_antonio_spurs_235_defeat/",
+        "https://www.reddit.com/r/fantasybball/comments/1yjght5/sunday_injury_updates/",
+        "https://www.reddit.com/r/nba/comments/1ymbnc1/daily_discussion_thread_game_thread_index/",
+        "https://www.reddit.com/r/nba/comments/1ymn8c1/game_thread_golden_state_warriors_1411_vs_indiana/",
+        "https://www.reddit.com/r/nba/comments/1ymrid6/post_game_thread_the_indiana_pacers_1115_blowout/",
+        "https://www.reddit.com/r/sportsbook/comments/1ykdyqe/nba_betting_and_picks_121426_monday/",
+        "https://www.reddit.com/r/torontoraptors/comments/1yaylo7/daily_discussion_dec_2nd_segababa_edition_raptors/",
+        "https://www.reddit.com/r/torontoraptors/comments/1ydhtrh/daily_discussion_dec_5th_off_days_edition_part/",
+        "https://www.reddit.com/r/torontoraptors/comments/1yhir9u/daily_discussion_dec_10th_game_day_edition/",
+        "https://www.reddit.com/r/warriors/comments/1ylfr9k/daily_discussion_thread_december_15_2026/",
+        "https://www.reddit.com/r/warriors/comments/1ym91fl/daily_discussion_thread_december_16_2026/",
+        "https://www.reddit.com/r/warriors/comments/1ymrh0n/postgame_thread_indiana_pacers_1115_defeat_golden/",
+        "https://www.statiqsports.com/games/nba/gsw-at-tor-2026-12-18",
+        "https://www.youtube.com/watch?v=VqK2DAhjAag",
+        "https://www.youtube.com/watch?v=ahVO8RYk728",
+        "https://www.youtube.com/watch?v=hNJ5wPDkyvY",
+        "https://www.youtube.com/watch?v=tswIGwed1UY"
       ],
       "gameID": "401910139",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242093+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:51:30.563277+00:00",
+      "lastUpdatedAt": "2026-12-17T06:51:30.563277+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 8.51
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:51:30.563277+00:00",
+          "id": "401910139-1630193-AST",
+          "label": "Immanuel Quickley \u2014 7.5 AST",
+          "market": "AST",
+          "playerID": "1630193",
+          "projectedValue": 7.5,
+          "rationale": "Quickley averaged 8.0 assists across his last five supplied appearances, playing 28\u201335 minutes each time; his last-five results were 6, 2, 11, 11, and 10. His recent workload and lead-guard creation role support a strong assist projection, but I shade below that five-game average for the two-assist outlier and the modestly slower pace context. No reliable, specific matchup assignment was verified. Availability is not confirmed by a game-day report in the research snapshot.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://www.nba.com/stats/fantasynews?Team=raptors",
+            "https://craftednba.com/nba-picks/2026-12-18/warriors-vs-raptors"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.49
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:51:30.563277+00:00",
+          "id": "401910139-5175737-REB",
+          "label": "Yaxel Lendeborg \u2014 7.2 REB",
+          "market": "REB",
+          "playerID": "5175737",
+          "projectedValue": 7.2,
+          "rationale": "Lendeborg averaged 7.6 rebounds over his last five supplied games while averaging about 31 minutes; the individual rebound totals were 5, 8, 7, 9, and 9. That workload and repeatable rebounding production support a projection near his recent level, shaded slightly down for the range in outcomes and the limited pace upside. The supplied positional-defense sample is descriptive, not an assignment-specific edge, and I found no verified defender matchup. Current availability and the expected rotation still require game-day confirmation.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://craftednba.com/nba-picks/2026-12-18/warriors-vs-raptors"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.4
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:51:30.563277+00:00",
+          "id": "401910139-1627751-REB",
+          "label": "Jakob Poeltl \u2014 6.8 REB",
+          "market": "REB",
+          "playerID": "1627751",
+          "projectedValue": 6.8,
+          "rationale": "Poeltl\u2019s supplied last-five rebound totals were 4, 1, 13, 9, and 10, averaging 7.4, with about 30 minutes per game. His role and playing time are more persuasive than a scoring-based case, but the sharp rebound swings justify projecting below the mean. The supplied opponent-center observations for Golden State are limited and not a direct matchup assignment; they do not justify a meaningful upward adjustment. Availability and the Toronto backup-center rotation are not confirmed for this game.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://www.nba.com/stats/fantasynews?Team=raptors"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 30.33
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:51:30.563277+00:00",
+          "id": "401910139-1630567-PTS",
+          "label": "Scottie Barnes \u2014 23.8 PTS",
+          "market": "PTS",
+          "playerID": "1630567",
+          "projectedValue": 23.8,
+          "rationale": "Barnes scored 15, 29, 24, 27, and 54 in his last five supplied appearances. The 54-point performance substantially distorts the average, so I anchor more on his other recent scoring and shade down. There is also a real minutes/health caveat: reporting on December 16 said he was cleared to return after a leg collision but did not re-enter; that does not establish his status or workload for this game. This projection is conditional on being available without a material minutes restriction; otherwise pass. No specific defender was verified.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://as.com/us/baloncesto/wembanyama-impone-su-ley-en-toronto-y-los-raptors-suman-su-tercera-derrota-consecutiva-f202612-n/",
+            "https://www.nba.com/players/injury-report"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 18.44
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:51:30.563277+00:00",
+          "id": "401910139-1641764-PTS",
+          "label": "Brandin Podziemski \u2014 17 PTS",
+          "market": "PTS",
+          "playerID": "1641764",
+          "projectedValue": 17.0,
+          "rationale": "Podziemski\u2019s supplied last-five scoring totals were 26, 4, 24, 23, and 12, with about 34 minutes per game; the mean therefore hides substantial volatility. I use a restrained projection near that recent average rather than extrapolating his high game. This is conditional on Stephen Curry being unavailable: NBA.com reported Curry missed the December 16 game with right-elbow inflammation and was day-to-day, which is not confirmation he will miss Toronto. If Curry is active, the usage premise changes and this play should be removed. The game-specific official report was not yet due at the research snapshot.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness",
+            "https://www.nba.com/players/injury-report"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:51:30.563277+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for UTA at BOS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Provisional projections for Utah at Boston, scheduled Dec. 18. The official NBA injury report retrieved for Dec. 17 at 1:00 a.m. ET listed both teams as NOT YET SUBMITTED, so none of these players' game-day availability is confirmed; each recommendation is conditional on being active. The public team lineup pages provide season role/minute context, not confirmed starters or game-specific minutes. I use the supplied recent box-score logs to adjust for role and opportunity, but treat the supplied position-defense samples as descriptive rather than confirmed assignments. No independently verified game-specific pace, rest/travel, defender matchup, or later injury filing was available in the retrieved sources. The Jazz Dec. 8 injury update is too old to establish current status and is not used to assume a player is out or available. Ranking weighs recent production, minutes stability, and role confidence; the fifth play is less secure than the first four.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.071921,
       "evidence": [
-        "Scheduled NBA game: UTA at BOS on 2026-12-18"
+        "Jayson Tatum \u2014 28.5 PTS. Original reasoning: Conditional on being active. Tatum averaged 29.2 points over his last five supplied games and played 37\u201341 minutes in each, supporting a high-volume projection. I trim slightly below that five-game scoring average rather than extrapolating it: his listed ten-game actual average is 27.49, while the recent minute load is demanding and the retrieved sources do not confirm his game-day status or expected minutes. Boston's season-role page supports a substantial established role, but does not verify a Dec. 18 lineup. The supplied Boston opponent-position sample is relatively restrictive for forwards, though it is a descriptive sample and not evidence of Tatum's individual defender. Recent-game reference: 27.49 from 10 observed games. Recent minutes: [40.0, 38.0, 41.0, 37.0, 37.0, 38.0, 33.0, 31.0, 38.0, 37.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf, https://www.nba.com/players/injury-report, https://www.statiqsports.com/nba/teams/bos/lineup.",
+        "Keyonte George \u2014 6.2 AST. Original reasoning: Conditional on being active. George averaged 7.6 assists across his last five supplied games while playing 28\u201338 minutes; his ten-game average is 6.35. I project below the recent-five figure because his latest game had only 2 assists and the recent output has varied, while his sustained heavy minutes and lead-guard role still support a number near his longer sample. Boston's supplied guard-position observations show 2.75 assists per opposing player-game, but that is a limited position-based description\u2014not a verified matchup or direct allowance. The public Utah lineup page supplies season role context, not confirmed starters or expected game minutes. Recent-game reference: 6.35 from 10 observed games. Recent minutes: [28.0, 38.0, 32.0, 36.0, 36.0, 40.0, 40.0, 39.0, 38.0, 33.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf, https://www.nba.com/players/injury-report, https://www.statiqsports.com/nba/teams/uta/lineup.",
+        "Neemias Queta \u2014 7 REB. Original reasoning: Conditional on being active. Queta's last five supplied games average 7.0 rebounds in about 24.6 minutes, and his ten-game average is 7.25, so the projection stays close to his actual recent production rather than assuming a jump. His recent minutes are useful evidence of a rotation role, but Boston has another center in Mitchell Robinson and no retrieved source confirms the center rotation for this game. Utah's supplied opponent-center sample is 7.22 rebounds per player-game; it offers only modest context because it is not a true positional allowance or an individual matchup assignment. Recent-game reference: 7.25 from 10 observed games. Recent minutes: [28.0, 27.0, 22.0, 27.0, 19.0, 24.0, 21.0, 21.0, 33.0, 25.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf, https://www.nba.com/players/injury-report, https://www.statiqsports.com/nba/teams/bos/lineup.",
+        "Brice Sensabaugh \u2014 14.5 PTS. Original reasoning: Conditional on being active. Sensabaugh averaged 17.2 points over his last five supplied games with about 27 minutes per game, but that scoring run includes a 35-point outlier. His ten-game average is 15.76, so I set the projection below both the recent-five output and the longer average to avoid carrying the outlier forward. The supplied Boston defensive estimate and forward-position observations suggest a potentially tougher scoring environment, but those are non-official descriptive figures rather than confirmed coverage. His public Utah season-role page does not establish that the recent minutes persist. Recent-game reference: 15.76 from 10 observed games. Recent minutes: [25.0, 22.0, 30.0, 24.0, 34.0, 28.0, 34.0, 26.0, 20.0, 17.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf, https://www.nba.com/players/injury-report, https://www.statiqsports.com/nba/teams/uta/lineup.",
+        "Baylor Scheierman \u2014 6 REB. Original reasoning: Conditional on being active. Scheierman's last five supplied games average 7.6 rebounds, but that includes a 14-rebound game; his ten-game average is 6.91. His recent minutes rose to roughly 26.6 per game over those five, above the season-role page's roughly 20-minute context, so I recognize the increased opportunity but temper the rebound figure for uncertainty that the recent rotation change continues. Utah's supplied opponent-forward sample averages 3.71 rebounds per player-game, which cautions against simply extending his recent result; it is not a direct matchup measure. This is the least secure selection because his minutes and role are less established than the first four. Recent-game reference: 6.91 from 10 observed games. Recent minutes: [30.0, 26.0, 30.0, 28.0, 19.0, 16.0, 16.0, 21.0, 18.0, 12.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf, https://www.nba.com/players/injury-report, https://www.statiqsports.com/nba/teams/bos/lineup.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_09_00PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_00PM.pdf#page=7",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_00AM.pdf#page=5",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_00PM.pdf#page=6",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf#page=7",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_30PM.pdf#page=7",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf",
+        "https://craftednba.com/nba-picks/2026-12-18/jazz-vs-celtics",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_Utah_Jazz_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Utah_Jazz_season",
+        "https://en.wikipedia.org/wiki/Utah_Jazz",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Jazz_de_l%27Utah",
+        "https://hoopmetrics.app/games/utah-jazz-vs-boston-celtics-2026-12-18",
+        "https://hoopsnightly.com/teams/celtics",
+        "https://injuriesandsuspensions.com/reports/nba-injury-report-2026-12-17",
+        "https://it.wikipedia.org/wiki/Boston_Celtics_2026-2027",
+        "https://parlaydesk.com/nba/games/2026-12-18-utah-jazz-at-boston-celtics",
+        "https://sportsbadger.com/nba/games/20261218-uta-bos/",
+        "https://theslate24.com/games/nba/utah-jazz-vs-boston-celtics-20261218",
+        "https://www.axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
+        "https://www.axios.com/local/salt-lake-city/2026/12/14/utah-jazz-rebuild-2026-2027-season-losing",
+        "https://www.nba.com/jazz/news/utah-jazz-injury-updates-2",
+        "https://www.nba.com/players/injury-report",
+        "https://www.probetrics.com/nba/games/337451",
+        "https://www.reddit.com/r/NBALiveScores/comments/1ymekua/game_thread_utah_jazz_720_vs_chicago_bulls_1015/",
+        "https://www.reddit.com/r/bostonceltics/comments/1yjlqrj/daily_discussion_thread_december_13_2026/",
+        "https://www.reddit.com/r/bostonceltics/comments/1ykhjc7/next_day_thread_celtics_115_nets_105_dec_13_2026/",
+        "https://www.reddit.com/r/bostonceltics/comments/1yktn91/celtics_inactives_vs_wizards_december_14th/",
+        "https://www.reddit.com/r/bostonceltics/comments/1ylazd8/next_day_thread_celtics_134_wizards_103_dec_14/",
+        "https://www.reddit.com/r/bostonceltics/comments/1ymrwqq/post_game_thread_nba_the_celtics_defeat_the/",
+        "https://www.reddit.com/r/nba/comments/1ra0n1m/tank_off_alert_full_injury_report_for/",
+        "https://www.reddit.com/r/nba/comments/1ymrwht/post_game_thread_the_boston_celtics_188_defeat/",
+        "https://www.reddit.com/r/nba/comments/1ymstpr/post_game_thread_the_chicago_bulls_1115_defeat/",
+        "https://www.reddit.com/r/nba2/comments/1ymhlbb/game_thread_utah_jazz_720_vs_chicago_bulls_1015/",
+        "https://www.reddit.com/r/timberwolves/comments/1yl3f3c/game_thread_minnesota_timberwolves_197_vs_utah/",
+        "https://www.statiqsports.com/games/nba/uta-at-bos-2026-12-18",
+        "https://www.statiqsports.com/nba/teams/bos/lineup",
+        "https://www.statiqsports.com/nba/teams/uta/lineup",
+        "https://www.tonyspicks.com/2026/12/16/jazz-vs-celtics-prediction-picks-12-18-26/",
+        "https://www.youtube.com/watch?v=3bNq8SYexVY",
+        "https://www.youtube.com/watch?v=tG9uO80f5ds"
       ],
       "gameID": "401910136",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242095+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:52:49.863766+00:00",
+      "lastUpdatedAt": "2026-12-17T06:52:49.863766+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 27.49
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:52:49.863766+00:00",
+          "id": "401910136-1628369-PTS",
+          "label": "Jayson Tatum \u2014 28.5 PTS",
+          "market": "PTS",
+          "playerID": "1628369",
+          "projectedValue": 28.5,
+          "rationale": "Conditional on being active. Tatum averaged 29.2 points over his last five supplied games and played 37\u201341 minutes in each, supporting a high-volume projection. I trim slightly below that five-game scoring average rather than extrapolating it: his listed ten-game actual average is 27.49, while the recent minute load is demanding and the retrieved sources do not confirm his game-day status or expected minutes. Boston's season-role page supports a substantial established role, but does not verify a Dec. 18 lineup. The supplied Boston opponent-position sample is relatively restrictive for forwards, though it is a descriptive sample and not evidence of Tatum's individual defender.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf",
+            "https://www.nba.com/players/injury-report",
+            "https://www.statiqsports.com/nba/teams/bos/lineup"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 6.35
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:52:49.863766+00:00",
+          "id": "401910136-1641718-AST",
+          "label": "Keyonte George \u2014 6.2 AST",
+          "market": "AST",
+          "playerID": "1641718",
+          "projectedValue": 6.2,
+          "rationale": "Conditional on being active. George averaged 7.6 assists across his last five supplied games while playing 28\u201338 minutes; his ten-game average is 6.35. I project below the recent-five figure because his latest game had only 2 assists and the recent output has varied, while his sustained heavy minutes and lead-guard role still support a number near his longer sample. Boston's supplied guard-position observations show 2.75 assists per opposing player-game, but that is a limited position-based description\u2014not a verified matchup or direct allowance. The public Utah lineup page supplies season role context, not confirmed starters or expected game minutes.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf",
+            "https://www.nba.com/players/injury-report",
+            "https://www.statiqsports.com/nba/teams/uta/lineup"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.25
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:52:49.863766+00:00",
+          "id": "401910136-1629674-REB",
+          "label": "Neemias Queta \u2014 7 REB",
+          "market": "REB",
+          "playerID": "1629674",
+          "projectedValue": 7.0,
+          "rationale": "Conditional on being active. Queta's last five supplied games average 7.0 rebounds in about 24.6 minutes, and his ten-game average is 7.25, so the projection stays close to his actual recent production rather than assuming a jump. His recent minutes are useful evidence of a rotation role, but Boston has another center in Mitchell Robinson and no retrieved source confirms the center rotation for this game. Utah's supplied opponent-center sample is 7.22 rebounds per player-game; it offers only modest context because it is not a true positional allowance or an individual matchup assignment.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf",
+            "https://www.nba.com/players/injury-report",
+            "https://www.statiqsports.com/nba/teams/bos/lineup"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 15.76
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:52:49.863766+00:00",
+          "id": "401910136-1641729-PTS",
+          "label": "Brice Sensabaugh \u2014 14.5 PTS",
+          "market": "PTS",
+          "playerID": "1641729",
+          "projectedValue": 14.5,
+          "rationale": "Conditional on being active. Sensabaugh averaged 17.2 points over his last five supplied games with about 27 minutes per game, but that scoring run includes a 35-point outlier. His ten-game average is 15.76, so I set the projection below both the recent-five output and the longer average to avoid carrying the outlier forward. The supplied Boston defensive estimate and forward-position observations suggest a potentially tougher scoring environment, but those are non-official descriptive figures rather than confirmed coverage. His public Utah season-role page does not establish that the recent minutes persist.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf",
+            "https://www.nba.com/players/injury-report",
+            "https://www.statiqsports.com/nba/teams/uta/lineup"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 6.91
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:52:49.863766+00:00",
+          "id": "401910136-1631248-REB",
+          "label": "Baylor Scheierman \u2014 6 REB",
+          "market": "REB",
+          "playerID": "1631248",
+          "projectedValue": 6.0,
+          "rationale": "Conditional on being active. Scheierman's last five supplied games average 7.6 rebounds, but that includes a 14-rebound game; his ten-game average is 6.91. His recent minutes rose to roughly 26.6 per game over those five, above the season-role page's roughly 20-minute context, so I recognize the increased opportunity but temper the rebound figure for uncertainty that the recent rotation change continues. Utah's supplied opponent-forward sample averages 3.71 rebounds per player-game, which cautions against simply extending his recent result; it is not a direct matchup measure. This is the least secure selection because his minutes and role are less established than the first four.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00AM.pdf",
+            "https://www.nba.com/players/injury-report",
+            "https://www.statiqsports.com/nba/teams/bos/lineup"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:52:49.863766+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for ORL at BKN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Five independent projections, ranked by support, based on the supplied recent-game logs and matchup sample. Limitation: I cannot perform fresh public-web retrieval in this response, so I cannot honestly say the official injury report, team updates, lineup projections, or the URLs below were re-opened and verified now. The previous response supplied a date-specific NBA injury-report PDF URL, but its status is not independently confirmed here. I therefore treat all listed player availability as conditional on being active and do not assume reported Orlando absences are confirmed. No RotoWire statistical projections or bookmaker lines are used. The supplied position-defense sample is descriptive, not a measure of individual matchups; no specific defender, current pace, or game-script adjustment is verified. Projections are grounded primarily in the supplied actual minutes and box-score trends, with modest regression where appropriate.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.062199,
       "evidence": [
-        "Scheduled NBA game: ORL at BKN on 2026-12-18"
+        "Desmond Bane \u2014 20 PTS. Original reasoning: Conditional on Bane being active. His supplied last five scoring totals are 22, 18, 20, 19, and 20 (19.8 average), while the supplied last-10 average is 19.87. Recent minutes are consistently high: 31, 28, 36, 34, and 35 in those five games. The projection stays near the recent scoring level rather than elevating it for the seven threes in his most recent game, which is a potentially noisy shooting result. Brooklyn's supplied opponent-guard observations are only descriptive and do not establish Bane's defender, so I make no specific matchup boost. Recheck official availability before using this estimate. Recent-game reference: 19.87 from 10 observed games. Recent minutes: [31.0, 28.0, 36.0, 34.0, 35.0, 36.0, 34.0, 29.0, 34.0, 33.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf.",
+        "Julius Randle \u2014 25.5 PTS. Original reasoning: Conditional on Randle being active. His supplied last-five scoring average is 27.0 (28, 25, 26, 32, 24), with about 35 minutes per game across those appearances; his last-10 average is 25.55. I project slightly below the recent five-game mean to temper the strong run and avoid assuming another 32-point result. Orlando's supplied opponent-forward sample is relatively restrictive, but it is not an individual matchup or assignment, so it supports caution rather than a large adjustment. Availability and any late rotation change remain unverified. Recent-game reference: 25.55 from 10 observed games. Recent minutes: [35.0, 35.0, 32.0, 42.0, 31.0, 37.0, 35.0, 35.0, 31.0, 39.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf.",
+        "Anthony Black \u2014 5 AST. Original reasoning: Conditional on Black being active and retaining his recent role. His supplied last-five assists are 1, 8, 6, 6, and 3, averaging 4.8; last-10 average is 4.84. He played 30\u201331 minutes in four of the last five games, supporting a projection near five rather than extrapolating from the 8-assist games. Orlando's other ball handlers may affect the distribution, and I cannot verify current lineup/availability or a Brooklyn matchup assignment, so I do not add an injury-driven usage boost. Recent-game reference: 4.84 from 10 observed games. Recent minutes: [31.0, 31.0, 30.0, 25.0, 30.0, 32.0, 19.0, 28.0, 35.0, 37.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf.",
+        "Wendell Carter Jr. \u2014 8 REB. Original reasoning: Conditional on Carter being active and receiving his usual center rotation. His supplied last-five rebound totals are 8, 7, 10, 11, and 7 (8.6 average), and the last-10 average is 8.73. Minutes varied from 21 to 38 across the last five, including 21 in his most recent game; that role volatility argues for a projection below the recent rebound average. Orlando also has other center options in the supplied roster, and the opponent-position sample does not verify a specific rebound matchup. Recent-game reference: 8.73 from 10 observed games. Recent minutes: [21.0, 26.0, 31.0, 31.0, 27.0, 35.0, 38.0, 27.0, 38.0, 26.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf.",
+        "Tristan da Silva \u2014 12 PTS. Original reasoning: Conditional on da Silva being active and maintaining a substantial wing role. The supplied last-five scoring results are 7, 17, 15, 5, and 14 (11.6 average); his minutes in those games were 25, 33, 32, 28, and 30. The 12-point estimate is close to that recent scoring level but below the supplied last-10 average of 13.25, reflecting the uneven scoring and the risk that shots or minutes fluctuate. I do not assume any reported teammate absence is confirmed, and no individual Brooklyn defender is established by the supplied matchup evidence. Recent-game reference: 13.25 from 10 observed games. Recent minutes: [25.0, 33.0, 32.0, 28.0, 30.0, 31.0, 29.0, 27.0, 33.0, 27.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_45PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_15AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_09_00AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_09_45AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf",
+        "https://apnews.com/article/8ebcd84aca4dcc9b6bd7f15bdf245cc2",
+        "https://apnews.com/article/df2b8c324af1362674e1cee8f25462d3",
+        "https://as.com/baloncesto/nba/a-los-super76ers-les-pillan-el-truco-f202612-n/",
+        "https://as.com/baloncesto/nba/saltan-las-primeras-costuras-en-los-sixers-f202612-n/",
+        "https://as.com/baloncesto/nba/tatum-mitiga-la-resaca-copera-f202612-n/",
+        "https://bleacherreport.com/game/orlando-magic-vs-brooklyn-nets-2026-12-18-19-30",
+        "https://craftednba.com/nba-picks/2026-12-18/magic-vs-nets",
+        "https://deepmetricanalytics.com/nba/game/401910137",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_Orlando_Magic_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brooklyn_Nets_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Orlando_Magic_season",
+        "https://en.wikipedia.org/wiki/Orlando_Magic",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_des_Nets_de_Brooklyn",
+        "https://hoopmetrics.app/games/orlando-magic-vs-brooklyn-nets-2026-12-18",
+        "https://it.wikipedia.org/wiki/Brooklyn_Nets_2026-2027",
+        "https://linesmart.app/nba/games/orlando-magic-at-brooklyn-nets-2026-12-18/",
+        "https://parlaydesk.com/nba/games/2026-12-18-orlando-magic-at-brooklyn-nets",
+        "https://playdecoded.com/nba/game/orl-at-bkn-2026-12-19",
+        "https://pmcountdown.com/sports/basketball/nba/orlando-magic-vs-brooklyn-nets/2026-12-18",
+        "https://thecoalitionpool.com/nba/magic-vs-nets-2026-12-18",
+        "https://www.nba.com/players/injury-report",
+        "https://www.probetrics.com/nba/games/337452",
+        "https://www.reddit.com/r/GoNets/comments/1ymsbzm/postgame_thread_dallas_mavericks_1510_defeat/",
+        "https://www.reddit.com/r/Mavericks/comments/1ymb6iw/pj_washington_injury_doubtful_for_wednesday/",
+        "https://www.reddit.com/r/OrlandoMagic/comments/1ykzfvm/game_thread_philadelphia_76ers_188_vs_orlando/",
+        "https://www.reddit.com/r/OrlandoMagic/comments/1ymlw8k/game_thread_cleveland_cavaliers_1016_vs_orlando/",
+        "https://www.reddit.com/r/OrlandoMagic/comments/1ymrkhj/postgame_thread_cleveland_cavaliers_1116_defeat/",
+        "https://www.reddit.com/r/nba/comments/1yl55zl/post_game_thread_the_orlando_magic_1311_crush_the/",
+        "https://www.reddit.com/r/nba2/comments/1yjae5q/game_thread_orlando_magic_1111_vs_philadelphia/",
+        "https://www.reddit.com/r/nba2/comments/1yjkuvc/postgame_thread_orlando_magic_1211_defeat/",
+        "https://www.reddit.com/r/nba2/comments/1yl55v1/postgame_thread_orlando_magic_1311_defeat/",
+        "https://www.reddit.com/r/sixers/comments/1yjgqji/game_thread_orlando_magic_1111_vs_philadelphia/",
+        "https://www.reddit.com/r/sixers/comments/1yjkv2n/postgame_thread_orlando_magic_1211_defeat/",
+        "https://www.reddit.com/r/sixers/comments/1yl5614/postgame_thread_orlando_magic_1311_defeat/",
+        "https://www.statiqsports.com/games/nba/orl-at-bkn-2026-12-18",
+        "https://www.youtube.com/watch?v=IEBLCIoFWio",
+        "https://www.youtube.com/watch?v=zhXtLr_xYVg"
       ],
       "gameID": "401910137",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242096+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:54:17.657558+00:00",
+      "lastUpdatedAt": "2026-12-17T06:54:17.657558+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 19.87
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:54:17.657558+00:00",
+          "id": "401910137-1630217-PTS",
+          "label": "Desmond Bane \u2014 20 PTS",
+          "market": "PTS",
+          "playerID": "1630217",
+          "projectedValue": 20.0,
+          "rationale": "Conditional on Bane being active. His supplied last five scoring totals are 22, 18, 20, 19, and 20 (19.8 average), while the supplied last-10 average is 19.87. Recent minutes are consistently high: 31, 28, 36, 34, and 35 in those five games. The projection stays near the recent scoring level rather than elevating it for the seven threes in his most recent game, which is a potentially noisy shooting result. Brooklyn's supplied opponent-guard observations are only descriptive and do not establish Bane's defender, so I make no specific matchup boost. Recheck official availability before using this estimate.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 25.55
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:54:17.657558+00:00",
+          "id": "401910137-203944-PTS",
+          "label": "Julius Randle \u2014 25.5 PTS",
+          "market": "PTS",
+          "playerID": "203944",
+          "projectedValue": 25.5,
+          "rationale": "Conditional on Randle being active. His supplied last-five scoring average is 27.0 (28, 25, 26, 32, 24), with about 35 minutes per game across those appearances; his last-10 average is 25.55. I project slightly below the recent five-game mean to temper the strong run and avoid assuming another 32-point result. Orlando's supplied opponent-forward sample is relatively restrictive, but it is not an individual matchup or assignment, so it supports caution rather than a large adjustment. Availability and any late rotation change remain unverified.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 4.84
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:54:17.657558+00:00",
+          "id": "401910137-1641710-AST",
+          "label": "Anthony Black \u2014 5 AST",
+          "market": "AST",
+          "playerID": "1641710",
+          "projectedValue": 5.0,
+          "rationale": "Conditional on Black being active and retaining his recent role. His supplied last-five assists are 1, 8, 6, 6, and 3, averaging 4.8; last-10 average is 4.84. He played 30\u201331 minutes in four of the last five games, supporting a projection near five rather than extrapolating from the 8-assist games. Orlando's other ball handlers may affect the distribution, and I cannot verify current lineup/availability or a Brooklyn matchup assignment, so I do not add an injury-driven usage boost.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 8.73
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:54:17.657558+00:00",
+          "id": "401910137-1628976-REB",
+          "label": "Wendell Carter Jr. \u2014 8 REB",
+          "market": "REB",
+          "playerID": "1628976",
+          "projectedValue": 8.0,
+          "rationale": "Conditional on Carter being active and receiving his usual center rotation. His supplied last-five rebound totals are 8, 7, 10, 11, and 7 (8.6 average), and the last-10 average is 8.73. Minutes varied from 21 to 38 across the last five, including 21 in his most recent game; that role volatility argues for a projection below the recent rebound average. Orlando also has other center options in the supplied roster, and the opponent-position sample does not verify a specific rebound matchup.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 13.25
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:54:17.657558+00:00",
+          "id": "401910137-1641783-PTS",
+          "label": "Tristan da Silva \u2014 12 PTS",
+          "market": "PTS",
+          "playerID": "1641783",
+          "projectedValue": 12.0,
+          "rationale": "Conditional on da Silva being active and maintaining a substantial wing role. The supplied last-five scoring results are 7, 17, 15, 5, and 14 (11.6 average); his minutes in those games were 25, 33, 32, 28, and 30. The 12-point estimate is close to that recent scoring level but below the supplied last-10 average of 13.25, reflecting the uneven scoring and the risk that shots or minutes fluctuate. I do not assume any reported teammate absence is confirmed, and no individual Brooklyn defender is established by the supplied matchup evidence.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:54:17.657558+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for CLE at DET. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Five provisional plays, ranked by support from recent actual production, minutes, and role. Values are independent projections, not betting lines. Availability caveat: I did not verify a December 18 official injury report or confirmed starters. Detroit reporting dated December 15 said Cade Cunningham was expected to miss at least two more weeks and Daniss Jenkins would continue starting; this supports Jenkins only if that status remained current. Duren\u2019s December 16 questionable designation and December 11 return-to-court update are not confirmation of his status or minutes for this game. Cleveland\u2019s December 16 report showed its report as not yet submitted. Cleveland candidates are conditional on being available and playing their usual roles. The supplied position-defense samples are descriptive, not actual defensive assignments; no reliable individual matchup assignment was verified. A third-party pace page suggests a slower environment, but it is not a verified possession forecast, so it supports only modest restraint. Sources: NBA injury notes (Dec. 15, 2026) https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams ; NBA official injury report (Dec. 16, 2026) https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3 ; Pistons update (Dec. 11, 2026) https://cdn-uat.nba.com/news/pistons-share-updates-on-cunningham-and-duren ; NBA Cleveland-Orlando game page (Dec. 16, 2026) https://www.nba.com/game/cle-vs-orl-0022600372 ; third-party pace/matchup page https://cavsdatabase.com/games/2026-12-18-det . Missing checks: game-date official availability for both teams, confirmed starters/minutes limits, current RotoWire role projections, individual defensive assignments, and a robust game-specific pace estimate.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.072302,
       "evidence": [
-        "Scheduled NBA game: CLE at DET on 2026-12-18"
+        "Daniss Jenkins \u2014 19 PTS. Original reasoning: The supplied recent actuals show 20.0 PPG across his last five appearances, with 31\u201335 minutes in each; the latest two were 14 and 21 points. I project 19.0 rather than carrying forward the five-game mean unchanged: his minutes and starting role support volume, but the latest scoring has been lower than the preceding stretch and a slower expected pace argues for modest restraint. NBA injury notes dated Dec. 15 reported Cunningham out for at least two more weeks before reevaluation and Jenkins continuing to start. This projection is conditional on Cunningham remaining unavailable and Jenkins retaining that role; the Dec. 16 report is not confirmation for this game. Recent-game reference: 17.98 from 10 observed games. Recent minutes: [31.0, 35.0, 33.0, 28.0, 37.0, 35.0, 33.0, 34.0, 28.0, 35.0]. Sources: https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3, https://cavsdatabase.com/games/2026-12-18-det.",
+        "James Harden \u2014 6.8 AST. Original reasoning: His supplied last-five actual average is 6.8 assists, including 7 and 9 in the two latest games, and he logged 33 and 36 minutes in those appearances. I keep the projection near that recent level rather than lifting it on the small positive last-two trend: Mitchell also handles creation, so Harden\u2019s assist opportunities are shared. The Dec. 16 Cleveland-Orlando game page supports recent participation, not availability for Dec. 18. Conditional on Harden being available and maintaining his recent heavy workload. Recent-game reference: 7.15 from 10 observed games. Recent minutes: [33.0, 36.0, 37.0, 26.0, 35.0, 32.0, 34.0, 36.0, 37.0, 40.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3, https://cavsdatabase.com/games/2026-12-18-det.",
+        "Ausar Thompson \u2014 8.8 REB. Original reasoning: The supplied last-five actual average is 10.4 rebounds, with 28\u201335 minutes in each game and 8\u201311 rebounds in the most recent four. I reduce that average because Detroit\u2019s frontcourt rotation, especially Jalen Duren\u2019s workload, could change the rebound share. Detroit\u2019s Dec. 11 update said Duren had been cleared to resume on-court activity; the Dec. 16 NBA report listed him questionable for that date, not this matchup. Ausar\u2019s projection is conditional on his normal rotation and should be lowered if Duren is confirmed for a full workload. The local position sample is not an actual defensive assignment or a reliable player-specific matchup measure. Recent-game reference: 8.82 from 10 observed games. Recent minutes: [28.0, 32.0, 30.0, 29.0, 35.0, 33.0, 29.0, 36.0, 26.0, 31.0]. Sources: https://cdn-uat.nba.com/news/pistons-share-updates-on-cunningham-and-duren, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3, https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams.",
+        "Donovan Mitchell \u2014 25 PTS. Original reasoning: His supplied last-five actual average is 26.0 points, with 34\u201337 minutes in four of those five games and substantial shot volume. I trim the projection to 25.0 for the variation in recent scoring, shared creation with Harden, and the possibility of a slower possession environment; I do not treat the non-official defensive-rating estimate as a precise matchup forecast. The Dec. 16 NBA game page supports his recent participation, but not Dec. 18 availability. Conditional on being active and retaining his usual starter workload. Recent-game reference: 25.53 from 10 observed games. Recent minutes: [34.0, 36.0, 37.0, 29.0, 37.0, 36.0, 36.0, 35.0, 34.0, 37.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3, https://cavsdatabase.com/games/2026-12-18-det.",
+        "Evan Mobley \u2014 8 REB. Original reasoning: The supplied last-five appearances yield 8.2 rebounds per game, with 25\u201336 minutes; the last three include 12, 8, and 10 rebounds. I project slightly below that recent average because Allen shares Cleveland\u2019s center minutes and rebounds, and the local Detroit positional data are descriptive per-player samples rather than a dependable matchup advantage. The Dec. 16 Cleveland-Orlando page supports recent participation only. Conditional on Mobley being available and maintaining his usual frontcourt role; no Dec. 18 Cleveland status was verified. Recent-game reference: 7.91 from 10 observed games. Recent minutes: [35.0, 35.0, 36.0, 25.0, 33.0, 24.0, 33.0, 32.0, 33.0, 33.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3, https://cavsdatabase.com/games/2026-12-18-det.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_05_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_30PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_09_30PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_30PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_03_15PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_03_45AM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3",
+        "https://apnews.com/article/9c462ce18006683a01c76e5737a78460",
+        "https://apnews.com/article/ac857042ffc47105a616fa5853abc174",
+        "https://as.com/baloncesto/nba/cleveland-es-la-casa-de-los-abucheos-f202612-n/",
+        "https://as.com/baloncesto/nba/cleveland-tenia-un-plan-wembanyama-otro-f202612-n/",
+        "https://as.com/baloncesto/nba/hezonja-se-diluye-en-medio-del-desastre-f202612-n/",
+        "https://as.com/baloncesto/nba/los-cavs-capean-el-temporal-sin-hezonja-f202612-n/",
+        "https://as.com/baloncesto/nba/los-sixers-no-aciertan-ni-en-una-piscina-f202612-n/",
+        "https://basketnews.com/games/view/127230-cleveland-cavaliers-san-antonio-spurs.html",
+        "https://cavsdatabase.com/games/2026-12-18-det",
+        "https://cdn-uat.nba.com/news/pistons-share-updates-on-cunningham-and-duren",
+        "https://cypherodds.com/injuries/nba/cleveland-cavaliers",
+        "https://dailyil.com/en/team/nba-cle/",
+        "https://deepmetricanalytics.com/nba/game/401910138",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_Cleveland_Cavaliers_season",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_Detroit_Pistons_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Cleveland_Cavaliers_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Detroit_Pistons_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Orlando_Magic_season",
+        "https://en.wikipedia.org/wiki/Cleveland_Cavaliers",
+        "https://en.wikipedia.org/wiki/Detroit_Pistons",
+        "https://fcp.news/matchup/CLE-DET",
+        "https://fr.wikipedia.org/wiki/Saison_2026-2027_des_Cavaliers_de_Cleveland",
+        "https://hoopsgraph.com/games/0022600389",
+        "https://hoopsnightly.com/teams/pistons",
+        "https://it.wikipedia.org/wiki/Cleveland_Cavaliers_2026-2027",
+        "https://linesmart.app/nba/games/cleveland-cavaliers-at-detroit-pistons-2026-12-18/",
+        "https://official.nba.com/referee/injury/Injury-Report_2026-11-18_08_30AM.pdf#page=2",
+        "https://qa.img.cbssports.com/nba/gametracker/boxscore/NBA_20261216_CLE%40ORL/",
+        "https://sportsbadger.com/nba/game?id=20261218_CLE_DET",
+        "https://statsdmz.nba.com/pdfs/20261212/20261212_GSWCLE_book.pdf#page=1",
+        "https://statsdmz.nba.com/pdfs/20261213/20261213_DETIND_book.pdf#page=6",
+        "https://statsdmz.nba.com/pdfs/20261215/20261215_SASCLE.pdf#page=1",
+        "https://theslate24.com/games/nba/cleveland-cavaliers-vs-orlando-magic-20261216",
+        "https://www.axios.com/local/cleveland/2026/10/22/cleveland-cavaliers-cavs-season-predictions-2026-27",
+        "https://www.axios.com/local/cleveland/2026/12/15/cavs-struggles-kenny-atkinson-hot-seat",
+        "https://www.axios.com/local/indianapolis/2026/10/07/the-pacers-comeback-story-starts-now",
+        "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261216_CLE%40ORL/",
+        "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_CLE%40ORL/",
+        "https://www.hoop-fusion.com/games/2026-12-16/21718281",
+        "https://www.nba.com/game/cle-vs-orl-0022600372?watchLive=",
+        "https://www.nba.com/game/cle-vs-orl-0022600372?watchLive=&utm_source=openai",
+        "https://www.nba.com/magic/news/orlando-magic-cleveland-cavaliers-game-preview-injury-report-20261216",
+        "https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams",
+        "https://www.nba.com/pistons/news/short-handed-pistons-out-grit-76ers-in-philly-for-110-93-road-win",
+        "https://www.nba.com/pistons/player/1630595/cade_cunningham",
+        "https://www.probetrics.com/nba/games/337453",
+        "https://www.reddit.com/r/DetPistons/comments/1ymaaxv/pistons_daily_discussion_wednesday_december_16/",
+        "https://www.reddit.com/r/DetroitPistons/comments/1yh2lnq/cade_cunningham_right_knee_tendinopathy_jalen/",
+        "https://www.reddit.com/r/DetroitPistons/comments/1ykqlsz/detroit_pistons_need_a_second_scorer_and_center/",
+        "https://www.reddit.com/r/NBALiveScores/comments/1ymd3d8/game_thread_cleveland_cavaliers_1016_vs_orlando/",
+        "https://www.reddit.com/r/NBAScoreboard/comments/1ymg358/game_thread_cleveland_cavaliers_1016_vs_orlando/",
+        "https://www.reddit.com/r/OrlandoMagic/comments/1ymlw8k/game_thread_cleveland_cavaliers_1016_vs_orlando/",
+        "https://www.reddit.com/r/clevelandcavs/comments/1yltysg/game_thread_cleveland_cavaliers_vs_san_antonio/",
+        "https://www.reddit.com/r/clevelandcavs/comments/1ylzz2c/post_game_thread_cleveland_cavaliers_vs_san/",
+        "https://www.reddit.com/r/clevelandcavs/comments/1ym7zfj/next_day_discussion_cleveland_cavaliers_vs_san/",
+        "https://www.reddit.com/r/clevelandcavs/comments/1ymlw7b/game_thread_cleveland_cavaliers_orlando_magic/",
+        "https://www.reddit.com/r/clevelandcavs/comments/1ymrpw3/post_game_thread_cleveland_cavaliers_orlando/",
+        "https://www.reddit.com/r/nba/comments/1xwbx7v/all_five_cavs_starters_are_out_or_questionable/",
+        "https://www.reddit.com/r/nba/comments/1yj8hf5/terry_pluto_said_he_checked_in_with_sources_on/",
+        "https://www.reddit.com/r/nba/comments/1ylzyj5/post_game_thread_the_san_antonio_spurs_225_defeat/",
+        "https://www.reddit.com/r/nba/comments/1ymn8bn/game_thread_cleveland_cavaliers_1016_vs_orlando/",
+        "https://www.reddit.com/r/nba/comments/1ymuyjx/post_game_thread_the_cleveland_cavaliers_1116/",
+        "https://www.reddit.com/r/nba2/comments/1ymg3hr/game_thread_cleveland_cavaliers_1016_vs_orlando/",
+        "https://www.reddit.com/r/nba2/comments/1ymrl1w/postgame_thread_cleveland_cavaliers_1116_defeat/",
+        "https://www.reddit.com/r/pacers/comments/1yjz4o0/game_thread_indiana_pacers_915_vs_detroit_pistons/",
+        "https://www.statsheet.ca/nba/matchup/CLE/DET?gameday=2026-12-18",
+        "https://www.youtube.com/watch?v=4UguZeBTmZ0",
+        "https://www.youtube.com/watch?v=D88sdCnVNqs",
+        "https://www.youtube.com/watch?v=H0IlGMFgcCs",
+        "https://www.youtube.com/watch?v=vRX9vIsr50w"
       ],
       "gameID": "401910138",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242098+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:55:45.692167+00:00",
+      "lastUpdatedAt": "2026-12-17T06:55:45.692167+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 17.98
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:55:45.692167+00:00",
+          "id": "401910138-1642450-PTS",
+          "label": "Daniss Jenkins \u2014 19 PTS",
+          "market": "PTS",
+          "playerID": "1642450",
+          "projectedValue": 19.0,
+          "rationale": "The supplied recent actuals show 20.0 PPG across his last five appearances, with 31\u201335 minutes in each; the latest two were 14 and 21 points. I project 19.0 rather than carrying forward the five-game mean unchanged: his minutes and starting role support volume, but the latest scoring has been lower than the preceding stretch and a slower expected pace argues for modest restraint. NBA injury notes dated Dec. 15 reported Cunningham out for at least two more weeks before reevaluation and Jenkins continuing to start. This projection is conditional on Cunningham remaining unavailable and Jenkins retaining that role; the Dec. 16 report is not confirmation for this game.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3",
+            "https://cavsdatabase.com/games/2026-12-18-det"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.15
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:55:45.692167+00:00",
+          "id": "401910138-201935-AST",
+          "label": "James Harden \u2014 6.8 AST",
+          "market": "AST",
+          "playerID": "201935",
+          "projectedValue": 6.8,
+          "rationale": "His supplied last-five actual average is 6.8 assists, including 7 and 9 in the two latest games, and he logged 33 and 36 minutes in those appearances. I keep the projection near that recent level rather than lifting it on the small positive last-two trend: Mitchell also handles creation, so Harden\u2019s assist opportunities are shared. The Dec. 16 Cleveland-Orlando game page supports recent participation, not availability for Dec. 18. Conditional on Harden being available and maintaining his recent heavy workload.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3",
+            "https://cavsdatabase.com/games/2026-12-18-det"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 8.82
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:55:45.692167+00:00",
+          "id": "401910138-1641709-REB",
+          "label": "Ausar Thompson \u2014 8.8 REB",
+          "market": "REB",
+          "playerID": "1641709",
+          "projectedValue": 8.8,
+          "rationale": "The supplied last-five actual average is 10.4 rebounds, with 28\u201335 minutes in each game and 8\u201311 rebounds in the most recent four. I reduce that average because Detroit\u2019s frontcourt rotation, especially Jalen Duren\u2019s workload, could change the rebound share. Detroit\u2019s Dec. 11 update said Duren had been cleared to resume on-court activity; the Dec. 16 NBA report listed him questionable for that date, not this matchup. Ausar\u2019s projection is conditional on his normal rotation and should be lowered if Duren is confirmed for a full workload. The local position sample is not an actual defensive assignment or a reliable player-specific matchup measure.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://cdn-uat.nba.com/news/pistons-share-updates-on-cunningham-and-duren",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3",
+            "https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 25.53
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:55:45.692167+00:00",
+          "id": "401910138-1628378-PTS",
+          "label": "Donovan Mitchell \u2014 25 PTS",
+          "market": "PTS",
+          "playerID": "1628378",
+          "projectedValue": 25.0,
+          "rationale": "His supplied last-five actual average is 26.0 points, with 34\u201337 minutes in four of those five games and substantial shot volume. I trim the projection to 25.0 for the variation in recent scoring, shared creation with Harden, and the possibility of a slower possession environment; I do not treat the non-official defensive-rating estimate as a precise matchup forecast. The Dec. 16 NBA game page supports his recent participation, but not Dec. 18 availability. Conditional on being active and retaining his usual starter workload.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3",
+            "https://cavsdatabase.com/games/2026-12-18-det"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.91
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:55:45.692167+00:00",
+          "id": "401910138-1630596-REB",
+          "label": "Evan Mobley \u2014 8 REB",
+          "market": "REB",
+          "playerID": "1630596",
+          "projectedValue": 8.0,
+          "rationale": "The supplied last-five appearances yield 8.2 rebounds per game, with 25\u201336 minutes; the last three include 12, 8, and 10 rebounds. I project slightly below that recent average because Allen shares Cleveland\u2019s center minutes and rebounds, and the local Detroit positional data are descriptive per-player samples rather than a dependable matchup advantage. The Dec. 16 Cleveland-Orlando page supports recent participation only. Conditional on Mobley being available and maintaining his usual frontcourt role; no Dec. 18 Cleveland status was verified.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30AM.pdf#page=3",
+            "https://cavsdatabase.com/games/2026-12-18-det"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:55:45.692167+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for LAC at MIA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Ranked by combined recent production, role evidence, minutes stability, and matchup context. These are independent projections, not sportsbook lines or external model forecasts. Availability remains conditional: the official NBA injury report retrieved for Dec. 17 at 1:45 a.m. ET listed both teams as not yet submitted, so it does not verify any player as active. Secondary matchup pages provide directional positional/team context and estimated minutes only; they do not confirm starters, individual defensive assignments, or final rotations. The supplied recent-game data is the basis for player stat trends. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf ; https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat ; https://fcp.news/matchup/LAC-MIA",
+      "completedWebSearches": 3,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.052627,
       "evidence": [
-        "Scheduled NBA game: LAC at MIA on 2026-12-18"
+        "Davion Mitchell \u2014 8.2 AST. Original reasoning: Conditional on being active and retaining Miami\u2019s lead-guard role; the retrieved NBA report was not yet submitted, so availability is unconfirmed. Mitchell\u2019s latest five actual assist totals were 10, 14, 7, 5, and 8 (8.8 average), while his supplied ten-game average is 9.38. I project 8.2, trimming both samples for the recent 24-minute game and a secondary positional matchup summary that does not signal a clear assist boost. A preview estimates about 38 minutes, but that is not confirmed; I would lower this if the final rotation reduces his run. The matchup evidence is position-level, not a verified defensive assignment. Recent-game reference: 9.38 from 10 observed games. Recent minutes: [37.0, 35.0, 38.0, 24.0, 34.0, 37.0, 37.0, 37.0, 36.0, 40.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf, https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat, https://fcp.news/matchup/LAC-MIA.",
+        "Giannis Antetokounmpo \u2014 12.8 REB. Original reasoning: Conditional on active status; the official report retrieved for Dec. 17 had Miami listed as not yet submitted. Giannis averaged 13.4 rebounds across his latest five supplied games and 13.65 across ten. I project 12.8 rather than extending the 20-rebound outlier, with a public preview estimating roughly 35 minutes compared with about 32 minutes on average in the supplied latest five. Bam Adebayo\u2019s simultaneous frontcourt role may divide rebound chances. No retrieved source verifies who will guard Giannis, so I make no player-specific matchup adjustment. Recent-game reference: 13.65 from 10 observed games. Recent minutes: [34.0, 33.0, 33.0, 27.0, 34.0, 32.0, 32.0, 32.0, 36.0, 32.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf, https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat.",
+        "Bam Adebayo \u2014 21.5 PTS. Original reasoning: Conditional on active status; the official injury report retrieved for Dec. 17 had Miami listed as not yet submitted. Bam\u2019s latest five supplied scoring totals average 22.2, with a wide 11\u201330 range; his ten-game average is 21.62. I set 21.5 near the longer sample rather than assuming the recent 30-point games repeat. A secondary preview estimates about 36 minutes, but his supplied latest-five minutes average is about 32, so the higher estimate is unverified and not fully priced in. Giannis\u2019s role is a plausible usage-sharing factor. No source confirms the individual defensive matchup. Recent-game reference: 21.62 from 10 observed games. Recent minutes: [38.0, 35.0, 31.0, 23.0, 34.0, 35.0, 36.0, 38.0, 37.0, 35.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf, https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat.",
+        "Brandon Ingram \u2014 19.5 PTS. Original reasoning: Conditional on active status; the retrieved official NBA report did not yet include a submitted Clippers report. Ingram\u2019s latest five supplied scoring totals average 21.0, versus 18.54 across nine supplied appearances. I project 19.5, above the longer-sample mean but below the latest-five pace, allowing for his substantial recent role without assuming the elevated stretch persists. A secondary preview estimates about 35 minutes, broadly consistent with the latest-five actual minutes average of roughly 35. The matchup summaries provide only team/positional context and do not verify his defender; the available summary does not justify an upward adjustment. Recent-game reference: 18.54 from 9 observed games. Recent minutes: [26.0, 41.0, 35.0, 37.0, 34.0, 30.0, 32.0, 26.0, 27.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf, https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat, https://fcp.news/matchup/LAC-MIA.",
+        "Darius Garland \u2014 6.7 AST. Original reasoning: Conditional on active status and a normal lead-guard rotation; the official report retrieved for Dec. 17 had the Clippers listed as not yet submitted. Garland\u2019s latest five supplied assist totals average 7.0, matching his ten-game average of 7.02. I shade to 6.7 because his latest appearance was 23 minutes and the secondary preview\u2019s roughly 36-minute estimate is not confirmed. Ingram also handles creation, which can limit Garland\u2019s assist chances. The positional matchup evidence is directional rather than a player assignment and does not support a boost. Recent-game reference: 7.02 from 10 observed games. Recent minutes: [23.0, 38.0, 34.0, 32.0, 20.0, 33.0, 34.0, 32.0, 29.0, 34.0]. Sources: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf, https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat, https://fcp.news/matchup/LAC-MIA.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_15PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_15PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_30AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_03_00AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf",
+        "https://apnews.com/article/bced0458cb037b8157dc41cd02e9b97f",
+        "https://apnews.com/article/fdb09f9574d2a17d05ab1add2a4c3fe2",
+        "https://bleacherreport.com/game/los-angeles-clippers-vs-miami-heat-2026-12-18-19-00",
+        "https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Los_Angeles_Clippers_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Miami_Heat_season",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+        "https://fcp.news/matchup/LAC-MIA",
+        "https://hoop.haus/nba/games/2026-12-18-lac-mia",
+        "https://it.wikipedia.org/wiki/Los_Angeles_Clippers_2026-2027",
+        "https://readthegame.com/today?date=2026-12-18",
+        "https://readthegame.com/today?ratings=adjusted",
+        "https://sportsbadger.com/nba/games/20261218-lac-mia/",
+        "https://statpace.com/games/2026-12-18/lac-at-mia/",
+        "https://www.axios.com/local/fort-lauderdale/2026/08/17/miami-heat-schedule-games-to-watch",
+        "https://www.covers.com/sport/basketball/nba/matchup/388871",
+        "https://www.nba.com/players/injury-report",
+        "https://www.probetrics.com/nba/games/337449",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1yldn5u/hornets_daily_discussion_tuesday_december_15/",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1ym6ycs/game_thread_la_clippers_519_vs_charlotte_hornets/",
+        "https://www.reddit.com/r/LAClippers/comments/1yb7igl/the_developmental_minutes_could_be_worse_look_at/",
+        "https://www.statsheet.ca/nba/matchup/LAC/MIA?gameday=2026-12-18",
+        "https://www.theatlantic.com/culture/2026/05/adam-silver-nba-playoffs-tanking/686918/?utm_source=apple_news",
+        "https://www.theatlantic.com/culture/2026/05/adam-silver-nba-playoffs-tanking/686918/?utm_source=openai"
       ],
       "gameID": "401910134",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242099+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T06:57:12.315167+00:00",
+      "lastUpdatedAt": "2026-12-17T06:57:12.315167+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 9.38
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:57:12.315167+00:00",
+          "id": "401910134-1630558-AST",
+          "label": "Davion Mitchell \u2014 8.2 AST",
+          "market": "AST",
+          "playerID": "1630558",
+          "projectedValue": 8.2,
+          "rationale": "Conditional on being active and retaining Miami\u2019s lead-guard role; the retrieved NBA report was not yet submitted, so availability is unconfirmed. Mitchell\u2019s latest five actual assist totals were 10, 14, 7, 5, and 8 (8.8 average), while his supplied ten-game average is 9.38. I project 8.2, trimming both samples for the recent 24-minute game and a secondary positional matchup summary that does not signal a clear assist boost. A preview estimates about 38 minutes, but that is not confirmed; I would lower this if the final rotation reduces his run. The matchup evidence is position-level, not a verified defensive assignment.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf",
+            "https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat",
+            "https://fcp.news/matchup/LAC-MIA"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 13.65
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:57:12.315167+00:00",
+          "id": "401910134-203507-REB",
+          "label": "Giannis Antetokounmpo \u2014 12.8 REB",
+          "market": "REB",
+          "playerID": "203507",
+          "projectedValue": 12.8,
+          "rationale": "Conditional on active status; the official report retrieved for Dec. 17 had Miami listed as not yet submitted. Giannis averaged 13.4 rebounds across his latest five supplied games and 13.65 across ten. I project 12.8 rather than extending the 20-rebound outlier, with a public preview estimating roughly 35 minutes compared with about 32 minutes on average in the supplied latest five. Bam Adebayo\u2019s simultaneous frontcourt role may divide rebound chances. No retrieved source verifies who will guard Giannis, so I make no player-specific matchup adjustment.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf",
+            "https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 21.62
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:57:12.315167+00:00",
+          "id": "401910134-1628389-PTS",
+          "label": "Bam Adebayo \u2014 21.5 PTS",
+          "market": "PTS",
+          "playerID": "1628389",
+          "projectedValue": 21.5,
+          "rationale": "Conditional on active status; the official injury report retrieved for Dec. 17 had Miami listed as not yet submitted. Bam\u2019s latest five supplied scoring totals average 22.2, with a wide 11\u201330 range; his ten-game average is 21.62. I set 21.5 near the longer sample rather than assuming the recent 30-point games repeat. A secondary preview estimates about 36 minutes, but his supplied latest-five minutes average is about 32, so the higher estimate is unverified and not fully priced in. Giannis\u2019s role is a plausible usage-sharing factor. No source confirms the individual defensive matchup.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf",
+            "https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 9,
+            "value": 18.54
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:57:12.315167+00:00",
+          "id": "401910134-1627742-PTS",
+          "label": "Brandon Ingram \u2014 19.5 PTS",
+          "market": "PTS",
+          "playerID": "1627742",
+          "projectedValue": 19.5,
+          "rationale": "Conditional on active status; the retrieved official NBA report did not yet include a submitted Clippers report. Ingram\u2019s latest five supplied scoring totals average 21.0, versus 18.54 across nine supplied appearances. I project 19.5, above the longer-sample mean but below the latest-five pace, allowing for his substantial recent role without assuming the elevated stretch persists. A secondary preview estimates about 35 minutes, broadly consistent with the latest-five actual minutes average of roughly 35. The matchup summaries provide only team/positional context and do not verify his defender; the available summary does not justify an upward adjustment.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf",
+            "https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat",
+            "https://fcp.news/matchup/LAC-MIA"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.02
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T06:57:12.315167+00:00",
+          "id": "401910134-1629636-AST",
+          "label": "Darius Garland \u2014 6.7 AST",
+          "market": "AST",
+          "playerID": "1629636",
+          "projectedValue": 6.7,
+          "rationale": "Conditional on active status and a normal lead-guard rotation; the official report retrieved for Dec. 17 had the Clippers listed as not yet submitted. Garland\u2019s latest five supplied assist totals average 7.0, matching his ten-game average of 7.02. I shade to 6.7 because his latest appearance was 23 minutes and the secondary preview\u2019s roughly 36-minute estimate is not confirmed. Ingram also handles creation, which can limit Garland\u2019s assist chances. The positional matchup evidence is directional rather than a player assignment and does not support a boost.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45AM.pdf",
+            "https://craftednba.com/nba-picks/2026-12-18/clippers-vs-heat",
+            "https://fcp.news/matchup/LAC-MIA"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T06:57:12.315167+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
       "analysis": "Pre-game NBA report for HOU at MEM. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
