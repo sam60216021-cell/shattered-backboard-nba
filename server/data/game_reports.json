@@ -2867,15 +2867,163 @@
       "status": "completed"
     },
     {
-      "analysis": "Pre-game NBA report for POR at CHA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "analysis": "Ranked by the combined support of recent actual production, playing time and the role evidence available. Availability is conditional for all five: the cited NBA injury-report page indicates the Dec. 19 report was not yet due as of the Dec. 17 cutoff, so none of these players should be treated as game-day cleared. Dec. 15 Portland lineup reporting supports Avdija, Clingan and Camara in the starting group at that time, but it does not confirm Saturday's lineup. A Charlotte depth-chart source lists substantial season minutes for Diabate and Miller, but is not an official projection. The available position splits are limited per-player box-score samples, not reliable positional-allowance ratings or confirmed defensive assignments; I therefore avoid applying a strong matchup or pace adjustment. Rest, travel and game-day rotation changes remain unverified. No RotoWire numerical projections were used.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "estimatedCost": 0.06276,
       "evidence": [
-        "Scheduled NBA game: POR at CHA on 2026-12-19"
+        "Moussa Diabate \u2014 10.1 REB. Original reasoning: Charlotte's strongest rebounding case in this group: the supplied actuals show 10.96 rebounds per game over 10 games and 11.2 over the latest five, with roughly 30 minutes per game across the full sample. I set the projection below both averages to allow for ordinary variation and competition for frontcourt minutes. The Charlotte depth-chart source lists a 30.3-minute season average, supporting a substantial role, but it is not an official Dec. 19 minutes forecast. Portland's supplied center-position sample is too limited and methodologically weak to justify a matchup boost. Conditional on availability and a similar rotation. Recent-game reference: 10.96 from 10 observed games. Recent minutes: [25.0, 26.0, 30.0, 36.0, 31.0, 31.0, 30.0, 38.0, 35.0, 30.0]. Sources: https://www.nba.com/players/injury-report, https://fantasyteamadvice.com/nba/teams/charlotte-hornets/starting-lineup, https://www.nba.com/hornets/schedule.",
+        "Deni Avdija \u2014 6.4 AST. Original reasoning: Avdija's supplied actuals average 6.6 assists over 10 games and 7.2 over his latest five, while he played 33\u201339 minutes in those five. I project slightly below the recent-five pace, accounting for uncertainty in Portland's distribution of creation between Avdija and Morant rather than assuming the recent surge persists. A Dec. 15 lineup report lists Avdija starting, which supports his role at that point, but does not establish his Saturday minutes or availability. No verified assignment or robust matchup evidence supports an additional adjustment. Recent-game reference: 6.6 from 10 observed games. Recent minutes: [37.0, 35.0, 33.0, 39.0, 33.0, 35.0, 15.0, 37.0, 36.0, 30.0]. Sources: https://www.nba.com/players/injury-report.",
+        "Brandon Miller \u2014 19.5 PTS. Original reasoning: The supplied game log gives Miller 19.64 points per game over 10 games and 20.0 over his latest five, with 29\u201336 minutes in those five. The 19.5 projection stays near his broader sample rather than simply extending the recent average; his scoring can fluctuate with shooting and free-throw volume. The Charlotte depth-chart source lists 31.8 season minutes per game, consistent with meaningful opportunity, but it does not confirm Saturday's role. Matchup and availability are not verified, so no opponent-specific scoring premium is applied. Recent-game reference: 19.64 from 10 observed games. Recent minutes: [32.0, 33.0, 36.0, 32.0, 29.0, 35.0, 32.0, 33.0, 34.0, 35.0]. Sources: https://www.nba.com/players/injury-report, https://fantasyteamadvice.com/nba/teams/charlotte-hornets/starting-lineup, https://www.nba.com/hornets/schedule.",
+        "Donovan Clingan \u2014 9.5 REB. Original reasoning: Clingan averaged 10.56 rebounds across the supplied 10 games and 10.0 in the latest five, playing 27\u201331 minutes in that recent stretch. I trim the projection to 9.5 because Portland also has Robert Williams III available in the supplied roster data, creating some center-minute uncertainty, and because the Dec. 15 lineup report is not a game-day confirmation. The report supports Clingan's recent starting role. Charlotte's supplied center-position observations are descriptive, small-sample data rather than a dependable matchup allowance, so they do not warrant increasing the estimate. Recent-game reference: 10.56 from 10 observed games. Recent minutes: [27.0, 31.0, 27.0, 28.0, 31.0, 35.0, 36.0, 31.0, 21.0, 29.0]. Sources: https://www.nba.com/players/injury-report.",
+        "Toumani Camara \u2014 2.7 3PM. Original reasoning: Camara's supplied actuals show 3.16 made threes per game over 10 games and 3.2 over his latest five, alongside 31\u201338 minutes in that recent stretch. I discount the projection to 2.7 because the recent make rate is unusually high and is sensitive to conversion, not just minutes or attempts. A Dec. 15 Portland lineup report lists him starting, which supports opportunity but is not confirmation for Dec. 19. No independently verified defender or matchup-specific three-point allowance is available; availability and role remain conditional. Recent-game reference: 3.16 from 10 observed games. Recent minutes: [35.0, 37.0, 32.0, 37.0, 34.0, 38.0, 33.0, 31.0, 31.0, 29.0]. Sources: https://www.nba.com/players/injury-report.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_04_45AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf#page=6",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_07_00PM.pdf#page=6",
+        "https://as.com/baloncesto/nba/dos-posturas-enfrentadas-por-la-lesion-de-lillard-que-investiga-la-nba-f202612-n/",
+        "https://blog.statsbench.com/nba/teams/charlotte-hornets/starting-lineup/",
+        "https://cadenaser.com/nacional/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-para-evaluar-un-posible-coagulo-en-su-pierna-cadena-ser/",
+        "https://craftednba.com/nba-picks/2026-12-19/trail-blazers-vs-hornets",
+        "https://fantasyteamadvice.com/nba/teams/charlotte-hornets/starting-lineup",
+        "https://hoopmetrics.app/games/portland-trail-blazers-vs-charlotte-hornets-2026-12-19",
+        "https://nba.statz.ai/nba/teams/charlotte-hornets/depth-chart",
+        "https://og.com/learn/trail-blazers-at-hornets-prediction-dec-19-2026",
+        "https://sportsbadger.com/nba/game?id=20261219_POR_CHA",
+        "https://statsdmz.nba.com/pdfs/20261212/20261212_ATLPOR_book.pdf#page=2",
+        "https://statsdmz.nba.com/pdfs/20261215/20261215_DENPOR_book.pdf#page=3",
+        "https://statsdmz.nba.com/pdfs/20261215/20261215_DENPOR_book.pdf#page=8",
+        "https://www.axios.com/local/charlotte/2026/12/17/weekender-december-14-2026",
+        "https://www.axios.com/local/denver/2026/12/14/denver-nuggets-bad-season",
+        "https://www.axios.com/newsletters/axios-denver-9fad13c3-86a7-446c-876a-27b94cb42cb8",
+        "https://www.nba.com/game/0022600381?watch=",
+        "https://www.nba.com/hornets/schedule",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/por-morant-cissoko-avdija-camara-clingan",
+        "https://www.probetrics.com/nba/games/337460",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1yjsfnk/hornets_daily_discussion_sunday_december_13/",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1yldn5u/hornets_daily_discussion_tuesday_december_15/",
+        "https://www.reddit.com/r/CharlotteHornets/comments/1yn01dq/hornets_daily_discussion_thursday_december_17/",
+        "https://www.reddit.com/r/Thunder/comments/1ynfabn/injury_report_vs_hornets_17_dec/",
+        "https://www.reddit.com/r/pacers/comments/1yn3aq5/game_thread_indiana_pacers_1115_vs_portland_trail/",
+        "https://www.reddit.com/r/ripcity/comments/1yjjjnr/game_thread_the_portland_trail_blazers_159_vs_the/",
+        "https://www.reddit.com/r/ripcity/comments/1ylyy5q/game_thread_the_portland_trail_blazers_1510_vs/",
+        "https://www.statmuse.com/nba/game/12-19-2026-por-at-cha-78957",
+        "https://www.youtube.com/watch?v=ByWLsHlCRwo",
+        "https://www.youtube.com/watch?v=RHkTO-RdR5g"
       ],
       "gameID": "401910145",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-17T06:40:27.242108+00:00",
-      "status": "pending"
+      "generatedAt": "2026-12-17T23:43:20.920157+00:00",
+      "lastUpdatedAt": "2026-12-17T23:43:20.920157+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 10.96
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T23:43:20.920157+00:00",
+          "id": "401910145-4433249-REB",
+          "label": "Moussa Diabate \u2014 10.1 REB",
+          "market": "REB",
+          "playerID": "4433249",
+          "projectedValue": 10.1,
+          "rationale": "Charlotte's strongest rebounding case in this group: the supplied actuals show 10.96 rebounds per game over 10 games and 11.2 over the latest five, with roughly 30 minutes per game across the full sample. I set the projection below both averages to allow for ordinary variation and competition for frontcourt minutes. The Charlotte depth-chart source lists a 30.3-minute season average, supporting a substantial role, but it is not an official Dec. 19 minutes forecast. Portland's supplied center-position sample is too limited and methodologically weak to justify a matchup boost. Conditional on availability and a similar rotation.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://fantasyteamadvice.com/nba/teams/charlotte-hornets/starting-lineup",
+            "https://www.nba.com/hornets/schedule"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 6.6
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T23:43:20.920157+00:00",
+          "id": "401910145-1630166-AST",
+          "label": "Deni Avdija \u2014 6.4 AST",
+          "market": "AST",
+          "playerID": "1630166",
+          "projectedValue": 6.4,
+          "rationale": "Avdija's supplied actuals average 6.6 assists over 10 games and 7.2 over his latest five, while he played 33\u201339 minutes in those five. I project slightly below the recent-five pace, accounting for uncertainty in Portland's distribution of creation between Avdija and Morant rather than assuming the recent surge persists. A Dec. 15 lineup report lists Avdija starting, which supports his role at that point, but does not establish his Saturday minutes or availability. No verified assignment or robust matchup evidence supports an additional adjustment.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 19.64
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T23:43:20.920157+00:00",
+          "id": "401910145-1641706-PTS",
+          "label": "Brandon Miller \u2014 19.5 PTS",
+          "market": "PTS",
+          "playerID": "1641706",
+          "projectedValue": 19.5,
+          "rationale": "The supplied game log gives Miller 19.64 points per game over 10 games and 20.0 over his latest five, with 29\u201336 minutes in those five. The 19.5 projection stays near his broader sample rather than simply extending the recent average; his scoring can fluctuate with shooting and free-throw volume. The Charlotte depth-chart source lists 31.8 season minutes per game, consistent with meaningful opportunity, but it does not confirm Saturday's role. Matchup and availability are not verified, so no opponent-specific scoring premium is applied.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://fantasyteamadvice.com/nba/teams/charlotte-hornets/starting-lineup",
+            "https://www.nba.com/hornets/schedule"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 10.56
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T23:43:20.920157+00:00",
+          "id": "401910145-1642270-REB",
+          "label": "Donovan Clingan \u2014 9.5 REB",
+          "market": "REB",
+          "playerID": "1642270",
+          "projectedValue": 9.5,
+          "rationale": "Clingan averaged 10.56 rebounds across the supplied 10 games and 10.0 in the latest five, playing 27\u201331 minutes in that recent stretch. I trim the projection to 9.5 because Portland also has Robert Williams III available in the supplied roster data, creating some center-minute uncertainty, and because the Dec. 15 lineup report is not a game-day confirmation. The report supports Clingan's recent starting role. Charlotte's supplied center-position observations are descriptive, small-sample data rather than a dependable matchup allowance, so they do not warrant increasing the estimate.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 3.16
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-17T23:43:20.920157+00:00",
+          "id": "401910145-1641739-3PM",
+          "label": "Toumani Camara \u2014 2.7 3PM",
+          "market": "3PM",
+          "playerID": "1641739",
+          "projectedValue": 2.7,
+          "rationale": "Camara's supplied actuals show 3.16 made threes per game over 10 games and 3.2 over his latest five, alongside 31\u201338 minutes in that recent stretch. I discount the projection to 2.7 because the recent make rate is unusually high and is sensitive to conversion, not just minutes or attempts. A Dec. 15 Portland lineup report lists him starting, which supports opportunity but is not confirmation for Dec. 19. No independently verified defender or matchup-specific three-point allowance is available; availability and role remain conditional.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T23:43:20.920157+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     },
     {
       "analysis": "Pre-game NBA report for ORL at ATL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
