@@ -439,6 +439,14 @@
       "reservedAt": "2026-12-17T06:57:27.201673+00:00",
       "reservedUSD": 0.073765,
       "status": "completed"
+    },
+    {
+      "batchID": "33179a0f8a674c9297b05aab39b5205d",
+      "fingerprint": "d8ec50b1a7b90425ebbc82dde06103be106866cd1e670358167ce2c65e549b3f",
+      "gameID": "401910145",
+      "reservedAt": "2026-12-17T23:40:06.356025+00:00",
+      "reservedUSD": 0.2,
+      "status": "reserved"
     }
   ]
 }
