@@ -1,11 +1,11 @@
 {
   "counts": {
-    "archived_games": 396,
-    "current_season_logs": 9132,
-    "events": 195701,
+    "archived_games": 411,
+    "current_season_logs": 9442,
+    "events": 203005,
     "games_without_events": 0,
     "games_without_ten_starters": 0,
-    "logs": 28513,
+    "logs": 28823,
     "roster": 530
   },
   "issues": [
@@ -14,7 +14,7 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-17T06:40:28.050308+00:00",
+  "last_updated": "2026-12-19T05:10:30.974829+00:00",
   "limitations": [
     "No direct history may mean no appearances or unresolved provider IDs; do not invent or fuzzy-match records.",
     "Non-null legacy stats do not prove original source completeness; older imports may contain default zeros.",
@@ -94,7 +94,7 @@
     }
   ],
   "source": "Local published-feed audit",
-  "source_updated_at": "2026-12-17T06:40:09.082248+00:00",
+  "source_updated_at": "2026-12-19T05:10:09.793584+00:00",
   "unavailable_feeds": [
     "team_advanced",
     "team_position_splits"
