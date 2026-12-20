@@ -6947,6 +6947,297 @@
         "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
       ],
       "status": "completed"
+    },
+    {
+      "analysis": "Ranked by recent role/minutes evidence and category opportunity. Values are independent projections, not lines. They use the supplied recent actual game logs and are conditional on each player being active. The latest official injury report retrieved was dated Dec. 18, not game day; availability for Dec. 20 therefore remains unconfirmed. Matchup evidence is team-level only: it does not establish individual defensive assignments. The supplied recent logs are the basis for statistical trends; public sources are cited for the availability and matchup context they actually support.",
+      "completedWebSearches": 2,
+      "dataFingerprint": "3acc178b4d5239fd4b144216d3c13e463de428b918012a109e2456ba8a9c4331",
+      "estimatedCost": 0.041243,
+      "evidence": [
+        "Stephon Castle \u2014 7.8 AST. Original reasoning: Conditional on being active. Castle\u2019s supplied last five are 10, 8, 14, 6 and 5 assists, with 36, 28, 36, 40 and 36 minutes; his 10-game average is 8.05. I project 7.8 rather than simply repeat that average: the 14-assist game lifts the short-run mean, while sustained high minutes and primary playmaking responsibility support a high estimate. Fox\u2019s availability could materially change Castle\u2019s creation role. The retrieved official report is from Dec. 18 and does not confirm Dec. 20 status; an earlier Dec. 14 report is not current game-day clearance. The matchup page\u2019s team-level pace figures do not imply a special pace boost, so I make no upward pace adjustment. Recent-game reference: 8.05 from 10 observed games. Recent minutes: [36.0, 28.0, 36.0, 40.0, 36.0, 32.0, 34.0, 36.0, 31.0, 36.0]. Sources: https://www.nba.com/players/injury-report, https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans.",
+        "Victor Wembanyama \u2014 32.5 PTS. Original reasoning: Conditional on being active. Wembanyama scored 28, 26, 39, 46 and 30 in the supplied last five, averaging 33.8 points, while playing 27\u201339 minutes; his last-10 average is 34.0. I shade the estimate to 32.5 because the recent peak includes a 46-point game and should not be treated as a typical outcome. His substantial workload and repeated high shot volume still support a strong projection. The independent matchup comparison gives only broad team-level context, not a confirmed defender or player-specific allowance. Dec. 20 availability was not established by the retrieved official report. Recent-game reference: 34.0 from 10 observed games. Recent minutes: [34.0, 27.0, 31.0, 39.0, 39.0, 35.0, 36.0, 35.0, 31.0, 35.0]. Sources: https://www.nba.com/players/injury-report, https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans.",
+        "Zion Williamson \u2014 23.5 PTS. Original reasoning: Conditional on being active. Williamson\u2019s supplied last five scoring totals are 20, 28, 24, 23 and 31, averaging 25.2, and he played 34\u201336 minutes in those games. I project below that recent average because San Antonio\u2019s team defense rates better than New Orleans\u2019s in the retrieved matchup comparison; that is a modest team-context adjustment, not a claim about a particular defender. The stable minutes and scoring role keep the projection above a conservative low-20s estimate. The Dec. 18 official report does not establish his game-day status, so recheck the Dec. 20 report. Recent-game reference: 25.18 from 10 observed games. Recent minutes: [36.0, 36.0, 34.0, 35.0, 39.0, 32.0, 35.0, 38.0, 31.0, 40.0]. Sources: https://www.nba.com/players/injury-report, https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans.",
+        "Michael Porter Jr. \u2014 3 3PM. Original reasoning: Conditional on being active. Porter\u2019s supplied most recent five made-three totals are 4, 3, 3, 3 and 3, with 31\u201342 minutes. I set the projection at 3.0 rather than the 10-game average of 3.78: the recent run is strong, but the longer sample includes earlier team context and the latest four listed games are a more relevant, though still small, sample. His reliable recent minutes and repeated three-point volume support the play; no retrieved source establishes a specific favorable individual matchup or defender. Game-day availability and expected minutes remain unconfirmed. Recent-game reference: 3.78 from 10 observed games. Recent minutes: [31.0, 31.0, 33.0, 34.0, 42.0, 32.0, 41.0, 38.0, 37.0, 31.0]. Sources: https://www.nba.com/players/injury-report, https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans.",
+        "Dylan Harper \u2014 5 AST. Original reasoning: Conditional on being active. Harper\u2019s supplied last five show 4, 7, 7, 0 and 4 assists; the zero came in an 8-minute appearance. In the other four he played 32, 32, 32 and 36 minutes and averaged 5.5 assists. I project 5.0, discounting that full-minute rate slightly because Castle also has substantial playmaking opportunity and because Harper\u2019s role may depend on Fox\u2019s status. The short-minute game is not treated as a full-game performance. The official report available to this research was not for Dec. 20, so neither availability nor the precise rotation is confirmed. Recent-game reference: 4.44 from 10 observed games. Recent minutes: [32.0, 32.0, 32.0, 8.0, 36.0, 30.0, 27.0, 24.0, 35.0, 34.0]. Sources: https://www.nba.com/players/injury-report, https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf#page=7",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf?utm_source=openai#page=7",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_00PM.pdf#page=5",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_30PM.pdf#page=6",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_03_00AM.pdf#page=8",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_15AM.pdf#page=8",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_30AM.pdf#page=8",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=pelicans",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=spurs",
+        "https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans",
+        "https://hoopmetrics.app/games/san-antonio-spurs-vs-new-orleans-pelicans-2026-12-20",
+        "https://linesmart.app/nba/games/san-antonio-spurs-at-new-orleans-pelicans-2026-12-20/",
+        "https://sportsbadger.com/nba/games/20261220-sas-nop/",
+        "https://www.actionnetwork.com/nba-game/spurs-pelicans-score-odds-december-20-2026/295607",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nba.com/stats/fantasynews?Team=pelicans",
+        "https://www.nba.com/stats/fantasynews?Team=spurs",
+        "https://www.probetrics.com/nba/games/337470",
+        "https://www.tonyspicks.com/2026/12/18/spurs-vs-pelicans-prediction-picks-12-20-26/"
+      ],
+      "gameID": "401910155",
+      "generatedAt": "2026-12-19T05:28:35.941508+00:00",
+      "lastUpdatedAt": "2026-12-19T05:28:35.941508+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 8.05
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:28:35.941508+00:00",
+          "id": "401910155-1642264-AST",
+          "label": "Stephon Castle \u2014 7.8 AST",
+          "market": "AST",
+          "playerID": "1642264",
+          "projectedValue": 7.8,
+          "rationale": "Conditional on being active. Castle\u2019s supplied last five are 10, 8, 14, 6 and 5 assists, with 36, 28, 36, 40 and 36 minutes; his 10-game average is 8.05. I project 7.8 rather than simply repeat that average: the 14-assist game lifts the short-run mean, while sustained high minutes and primary playmaking responsibility support a high estimate. Fox\u2019s availability could materially change Castle\u2019s creation role. The retrieved official report is from Dec. 18 and does not confirm Dec. 20 status; an earlier Dec. 14 report is not current game-day clearance. The matchup page\u2019s team-level pace figures do not imply a special pace boost, so I make no upward pace adjustment.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 34.0
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:28:35.941508+00:00",
+          "id": "401910155-1641705-PTS",
+          "label": "Victor Wembanyama \u2014 32.5 PTS",
+          "market": "PTS",
+          "playerID": "1641705",
+          "projectedValue": 32.5,
+          "rationale": "Conditional on being active. Wembanyama scored 28, 26, 39, 46 and 30 in the supplied last five, averaging 33.8 points, while playing 27\u201339 minutes; his last-10 average is 34.0. I shade the estimate to 32.5 because the recent peak includes a 46-point game and should not be treated as a typical outcome. His substantial workload and repeated high shot volume still support a strong projection. The independent matchup comparison gives only broad team-level context, not a confirmed defender or player-specific allowance. Dec. 20 availability was not established by the retrieved official report.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 25.18
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:28:35.941508+00:00",
+          "id": "401910155-1629627-PTS",
+          "label": "Zion Williamson \u2014 23.5 PTS",
+          "market": "PTS",
+          "playerID": "1629627",
+          "projectedValue": 23.5,
+          "rationale": "Conditional on being active. Williamson\u2019s supplied last five scoring totals are 20, 28, 24, 23 and 31, averaging 25.2, and he played 34\u201336 minutes in those games. I project below that recent average because San Antonio\u2019s team defense rates better than New Orleans\u2019s in the retrieved matchup comparison; that is a modest team-context adjustment, not a claim about a particular defender. The stable minutes and scoring role keep the projection above a conservative low-20s estimate. The Dec. 18 official report does not establish his game-day status, so recheck the Dec. 20 report.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 3.78
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:28:35.941508+00:00",
+          "id": "401910155-1629008-3PM",
+          "label": "Michael Porter Jr. \u2014 3 3PM",
+          "market": "3PM",
+          "playerID": "1629008",
+          "projectedValue": 3.0,
+          "rationale": "Conditional on being active. Porter\u2019s supplied most recent five made-three totals are 4, 3, 3, 3 and 3, with 31\u201342 minutes. I set the projection at 3.0 rather than the 10-game average of 3.78: the recent run is strong, but the longer sample includes earlier team context and the latest four listed games are a more relevant, though still small, sample. His reliable recent minutes and repeated three-point volume support the play; no retrieved source establishes a specific favorable individual matchup or defender. Game-day availability and expected minutes remain unconfirmed.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 4.44
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:28:35.941508+00:00",
+          "id": "401910155-1642844-AST",
+          "label": "Dylan Harper \u2014 5 AST",
+          "market": "AST",
+          "playerID": "1642844",
+          "projectedValue": 5.0,
+          "rationale": "Conditional on being active. Harper\u2019s supplied last five show 4, 7, 7, 0 and 4 assists; the zero came in an 8-minute appearance. In the other four he played 32, 32, 32 and 36 minutes and averaged 5.5 assists. I project 5.0, discounting that full-minute rate slightly because Castle also has substantial playmaking opportunity and because Harper\u2019s role may depend on Fox\u2019s status. The short-minute game is not treated as a full-game performance. The official report available to this research was not for Dec. 20, so neither availability nor the precise rotation is confirmed.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://craftednba.com/nba-picks/2026-12-20/spurs-vs-pelicans"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-19T05:28:35.941508+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
+    },
+    {
+      "analysis": "Ranked by support across supplied recent game logs, role evidence, and retrieved public updates. Indiana and the Clippers were listed as not yet submitted on the Dec. 19, 2026, 12:15 a.m. ET NBA injury report; this does not confirm final availability for the game. NBA.com reported Haliburton\u2019s hamstring aggravation and Ingram\u2019s and Jackson\u2019s head injuries, but their game-day status and any resulting rotation changes remain conditional pending an updated report. No reliable game-specific positional matchup, expected-minutes, pace, travel, or blowout check was verified, so projections are not adjusted on those grounds. No RotoWire statistical projections or app model forecasts used.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "3acc178b4d5239fd4b144216d3c13e463de428b918012a109e2456ba8a9c4331",
+      "estimatedCost": 0.062802,
+      "evidence": [
+        "Andrew Nembhard \u2014 7 AST. Original reasoning: The supplied latest five actuals are 9, 6, 10, 4 and 6 assists (7.0 average), with playing time averaging about 32 minutes. NBA.com reports Haliburton aggravated his hamstring and identifies Nembhard as a likely playmaking beneficiary; that supports retaining a lead-creator projection, but I do not inflate it beyond the recent average because game-day availability and rotation are not confirmed and assists vary game to game. No verified defender or positional matchup adjustment. Recent-game reference: 7.4 from 10 observed games. Recent minutes: [37.0, 29.0, 38.0, 28.0, 27.0, 35.0, 27.0, 38.0, 26.0, 38.0]. Sources: https://www.nba.com/stats/fantasynews?Team=pacers, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf.",
+        "Ivica Zubac \u2014 10.7 REB. Original reasoning: The supplied latest five actuals average 11.8 rebounds, while the NBA.com Pacers feed independently reports 10.6 rebounds per game in seven December appearances and four double-doubles in the latest five. I project 10.7, close to that broader recent role evidence but below the five-game spike. The supplied recent minutes are variable, so I avoid assuming a full workload; the official report retrieved had not yet been submitted, and no opponent center matchup or rebounding allowance was verified. Recent-game reference: 11.31 from 10 observed games. Recent minutes: [28.0, 24.0, 36.0, 32.0, 24.0, 19.0, 30.0, 34.0, 24.0, 26.0]. Sources: https://www.nba.com/stats/fantasynews?Team=pacers, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf.",
+        "Darius Garland \u2014 6.8 AST. Original reasoning: The supplied latest five actual assist totals are 7, 6, 7, 7 and 7, averaging 6.8. His recent minutes are uneven (20\u201338 in the last five), so I use the actual recent assist average rather than scaling up from his highest-minute games. No independently verified current Clippers rotation, game-day availability update, or specific Pacers guard matchup was available to justify an additional adjustment. Recent-game reference: 7.0 from 10 observed games. Recent minutes: [27.0, 23.0, 38.0, 34.0, 32.0, 20.0, 33.0, 34.0, 32.0, 29.0]. Sources: https://www.nba.com/stats/fantasynews?Team=clippers, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf.",
+        "Pascal Siakam \u2014 18.5 PTS. Original reasoning: The supplied latest five actual scoring totals are 18, 14, 19, 20 and 22 (18.6 average), despite a higher 10-game mean. I stay near the latest-five level rather than carrying forward the broader average; NBA.com\u2019s Pacers feed also noted three consecutive games below 20, which argues against projecting a recent scoring surge. Recent minutes vary, and no verified individual Clippers matchup or defensive assignment supports a further matchup-based change. Recent-game reference: 19.75 from 10 observed games. Recent minutes: [36.0, 23.0, 30.0, 28.0, 25.0, 33.0, 33.0, 30.0, 25.0, 35.0]. Sources: https://www.nba.com/stats/fantasynews?Team=pacers.",
+        "Aaron Nesmith \u2014 17 PTS. Original reasoning: Nesmith\u2019s supplied latest five actuals average 18.8 points, with about 31 minutes per game; his 10-game average is 17.22. I shade the projection to 17.0 rather than extrapolating the recent scoring, since the supplied advanced data shows a modest estimated usage share and the scoring includes variable shooting outcomes. His listed minutes support a regular role, but the retrieved material did not establish a specific Clippers matchup or final game-day rotation. Recent-game reference: 17.22 from 10 observed games. Recent minutes: [33.0, 23.0, 34.0, 33.0, 30.0, 32.0, 34.0, 35.0, 24.0, 32.0]. Sources: https://www.nba.com/stats/fantasynews?Team=pacers, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_00PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_30PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_45PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=pacers",
+        "https://craftednba.com/nba-picks/2026-12-20/pacers-vs-clippers",
+        "https://hoopmetrics.app/games/indiana-pacers-vs-los-angeles-clippers-2026-12-20",
+        "https://sportsbadger.com/nba/game?id=20261220_IND_LAC",
+        "https://stat.space/games/0022600409",
+        "https://statz.ai/nba/teams/indiana-pacers/injuries",
+        "https://www-ng.nba.com/stats/fantasynews?Team=pacers",
+        "https://www.nba.com/clippers/game/0022600409-pacers-vs-clippers-inglewood-ca-12-20-2026",
+        "https://www.nba.com/pacers/schedule",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nba.com/stats/fantasynews?Team=clippers",
+        "https://www.nba.com/stats/fantasynews?Team=pacers"
+      ],
+      "gameID": "401910158",
+      "generatedAt": "2026-12-19T05:36:29.249641+00:00",
+      "lastUpdatedAt": "2026-12-19T05:36:29.249641+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.4
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:36:29.249641+00:00",
+          "id": "401910158-1629614-AST",
+          "label": "Andrew Nembhard \u2014 7 AST",
+          "market": "AST",
+          "playerID": "1629614",
+          "projectedValue": 7.0,
+          "rationale": "The supplied latest five actuals are 9, 6, 10, 4 and 6 assists (7.0 average), with playing time averaging about 32 minutes. NBA.com reports Haliburton aggravated his hamstring and identifies Nembhard as a likely playmaking beneficiary; that supports retaining a lead-creator projection, but I do not inflate it beyond the recent average because game-day availability and rotation are not confirmed and assists vary game to game. No verified defender or positional matchup adjustment.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/stats/fantasynews?Team=pacers",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 11.31
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:36:29.249641+00:00",
+          "id": "401910158-1627826-REB",
+          "label": "Ivica Zubac \u2014 10.7 REB",
+          "market": "REB",
+          "playerID": "1627826",
+          "projectedValue": 10.7,
+          "rationale": "The supplied latest five actuals average 11.8 rebounds, while the NBA.com Pacers feed independently reports 10.6 rebounds per game in seven December appearances and four double-doubles in the latest five. I project 10.7, close to that broader recent role evidence but below the five-game spike. The supplied recent minutes are variable, so I avoid assuming a full workload; the official report retrieved had not yet been submitted, and no opponent center matchup or rebounding allowance was verified.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/stats/fantasynews?Team=pacers",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.0
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:36:29.249641+00:00",
+          "id": "401910158-1629636-AST",
+          "label": "Darius Garland \u2014 6.8 AST",
+          "market": "AST",
+          "playerID": "1629636",
+          "projectedValue": 6.8,
+          "rationale": "The supplied latest five actual assist totals are 7, 6, 7, 7 and 7, averaging 6.8. His recent minutes are uneven (20\u201338 in the last five), so I use the actual recent assist average rather than scaling up from his highest-minute games. No independently verified current Clippers rotation, game-day availability update, or specific Pacers guard matchup was available to justify an additional adjustment.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/stats/fantasynews?Team=clippers",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 19.75
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:36:29.249641+00:00",
+          "id": "401910158-1627783-PTS",
+          "label": "Pascal Siakam \u2014 18.5 PTS",
+          "market": "PTS",
+          "playerID": "1627783",
+          "projectedValue": 18.5,
+          "rationale": "The supplied latest five actual scoring totals are 18, 14, 19, 20 and 22 (18.6 average), despite a higher 10-game mean. I stay near the latest-five level rather than carrying forward the broader average; NBA.com\u2019s Pacers feed also noted three consecutive games below 20, which argues against projecting a recent scoring surge. Recent minutes vary, and no verified individual Clippers matchup or defensive assignment supports a further matchup-based change.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/stats/fantasynews?Team=pacers"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 17.22
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-19T05:36:29.249641+00:00",
+          "id": "401910158-1630174-PTS",
+          "label": "Aaron Nesmith \u2014 17 PTS",
+          "market": "PTS",
+          "playerID": "1630174",
+          "projectedValue": 17.0,
+          "rationale": "Nesmith\u2019s supplied latest five actuals average 18.8 points, with about 31 minutes per game; his 10-game average is 17.22. I shade the projection to 17.0 rather than extrapolating the recent scoring, since the supplied advanced data shows a modest estimated usage share and the scoring includes variable shooting outcomes. His listed minutes support a regular role, but the retrieved material did not establish a specific Clippers matchup or final game-day rotation.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/stats/fantasynews?Team=pacers",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15AM.pdf"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-19T05:36:29.249641+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     }
   ]
 }
