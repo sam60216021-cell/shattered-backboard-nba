@@ -8658,6 +8658,179 @@
         "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
       ],
       "status": "completed"
+    },
+    {
+      "analysis": "Ranked by role stability and consistency of recent actual production. The numerical evidence below comes from the supplied game logs, recalculated from visible rows rather than accepting every stored baseline; linked public sources support schedule, trade/rotation context, and the limits of the injury information, not the box-score averages. The retrieved official injury report is dated Dec. 19 and is not a final DEN\u2013LAC report. Ingram and Isaiah Jackson\u2019s questionable tags in the available material refer to the Clippers\u2019 Dec. 20 game, so their availability for this matchup is unresolved; none of these plays depends on assuming they are in or out. The Clippers\u2019 Sunday game before Monday\u2019s matchup creates a likely one-night turnaround, but actual Sunday minutes were not available. Missing checks: final target-game injury report, confirmed starters and expected minutes, a target-game RotoWire role page, reliable pace/positional-defense figures, and verified individual defensive assignments. The supplied positional samples are descriptive player-game averages, not matchup assignments, so I make no positional-defense adjustment. The trade information matters for moved players\u2019 roles; I favor established roles here and avoid projecting traded players from their old-team minutes.",
+      "completedWebSearches": 2,
+      "dataFingerprint": "0a80518c1d9a8c96be265798e3144e2f39acaeab8d7a4d7cfe9df1c329f60663",
+      "estimatedCost": 0.042649,
+      "evidence": [
+        "Nikola Jokic \u2014 8.1 AST. Original reasoning: The visible supplied log has Jokic at 8.4 assists across 10 games and 7.8 across the last five; his minutes averaged about 36.1 across the 10 and 34.4 in the last five. His playmaking output has remained strong despite a modest recent minutes dip. I project 8.1\u2014slightly below the 10-game rate, but above the last-five rate\u2014rather than simply repeating the stored 8.05 baseline, which does not exactly match the visible rows. No verified matchup-specific coverage evidence supports a larger adjustment. Target-game availability was not confirmed by the retrieved final injury report, which was unavailable. Recent-game reference: 8.05 from 10 observed games. Recent minutes: [37.0, 39.0, 34.0, 30.0, 32.0, 35.0, 39.0, 36.0, 39.0, 36.0]. Sources: https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10, https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone?utm_source=openai.",
+        "Jamal Murray \u2014 25.5 PTS. Original reasoning: The visible log gives Murray 25.8 points per game over 10 and 26.0 over his last five, with roughly 35.6 and 36.8 minutes per game over those spans. That sustained workload supports a projection near his recent scoring level. I shade to 25.5 to allow for normal shooting variation and shared creation with Jokic rather than treating a high-usage role as an automatic increase. The available defensive-rating sample does not establish a reliable individual matchup edge, so I make no opponent-specific scoring bump. Target-game availability still needs confirmation. Recent-game reference: 26.24 from 10 observed games. Recent minutes: [39.0, 39.0, 33.0, 32.0, 37.0, 31.0, 36.0, 34.0, 35.0, 36.0]. Sources: https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10, https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone?utm_source=openai.",
+        "Darius Garland \u2014 6.6 AST. Original reasoning: Garland\u2019s visible log shows 7.0 assists over 10 and 6.8 over his last five. His last-five minutes averaged about 30.8, but the individual recent outings varied from 23 to 38 minutes. I project 6.6, just below his recent rate, to reflect that minutes variability and the Clippers\u2019 Sunday-to-Monday turnaround; Sunday\u2019s actual workload and Monday availability were not verified. I do not assume the questionable status reported for other Clippers applies to Garland, nor do I infer a favorable defender matchup without evidence. Recent-game reference: 7.0 from 10 observed games. Recent minutes: [27.0, 23.0, 38.0, 34.0, 32.0, 20.0, 33.0, 34.0, 32.0, 29.0]. Sources: https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai, https://www.nba.com/pacers/news/preview-pacers-clippers-261220?utm_source=openai, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10.",
+        "Christian Braun \u2014 4.2 REB. Original reasoning: Braun\u2019s visible log supports 4.3 rebounds per game over 10 and 4.2 over his last five, with about 32.7 and 31.4 minutes per game respectively. The stable minutes and close agreement between recent windows support 4.2. I do not raise the projection based on the supplied positional-defense sample because it is not a true positional-allowance measure or an assignment report. His current role and target-game availability should still be checked against the final lineup and injury news. Recent-game reference: 4.25 from 10 observed games. Recent minutes: [33.0, 33.0, 32.0, 29.0, 30.0, 34.0, 34.0, 31.0, 32.0, 29.0]. Sources: https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10.",
+        "Cameron Johnson \u2014 1.8 3PM. Original reasoning: Cameron Johnson made 1.89 threes per game in the supplied 10-game baseline; the visible last five show 10 makes (2.0 per game) on 28 attempts, or 5.6 attempts per game. His minutes averaged about 24.6 in that five-game span, below the 28\u201336-minute range he reached in some earlier games, so I project 1.8 rather than carrying forward the recent 2.0 makes. I make no matchup-driven increase because a reliable target-game defender or three-point allowance check was unavailable. The Dec. 19 Denver report described moved players as part of the roster transition; Johnson\u2019s exact Monday role still needs confirmation from a current lineup report. Recent-game reference: 1.89 from 10 observed games. Recent minutes: [29.0, 27.0, 26.0, 23.0, 21.0, 18.0, 31.0, 36.0, 27.0, 28.0]. Sources: https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai, https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone?utm_source=openai, https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_45PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_07_30AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_08_00AM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_30PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_03_30PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_00PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_15PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf#page=10",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_09_30AM.pdf#page=2",
+        "https://as.com/baloncesto/nba/fin-a-los-nuggets-como-los-conociamos-gordon-traspasado-f202612-n/",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=raptors",
+        "https://cdn.nba.com/manage/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Team-1.pdf#page=13",
+        "https://keelstats.com/games/776",
+        "https://nba.statz.ai/nba/teams/denver-nuggets/injuries",
+        "https://parlaydesk.com/nba/games/2026-12-21-denver-nuggets-at-la-clippers",
+        "https://sports.yahoo.com/nba/articles/lakers-vs-nuggets-injury-report-201524650.html",
+        "https://sportsbadger.com/nba/games/20261221-den-lac/",
+        "https://wheresmyteam.com/games/denver-nuggets-vs-la-clippers/",
+        "https://www-ng.nba.com/stats/fantasynews?Team=clippers",
+        "https://www.axios.com/local/denver/2026/12/14/denver-nuggets-bad-season",
+        "https://www.cbssports.com/nba/teams/LAC/los-angeles-clippers/injuries/",
+        "https://www.covers.com/sport/basketball/nba/matchup/388905",
+        "https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026",
+        "https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai",
+        "https://www.nba.com/clippers/schedule",
+        "https://www.nba.com/gamenotes/clippers.pdf?synorb_edition=14d8180da94ebdee#page=7",
+        "https://www.nba.com/nuggets/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026",
+        "https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone",
+        "https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone?utm_source=openai",
+        "https://www.nba.com/pacers/news/preview-pacers-clippers-261220",
+        "https://www.nba.com/pacers/news/preview-pacers-clippers-261220?utm_source=openai",
+        "https://www.nba.com/schedule/clippers?cal=December&pd=false",
+        "https://www.nba.com/stats/fantasynews?Team=clippers",
+        "https://www.nba.com/stats/fantasynews?Team=clippers&utm_source=openai",
+        "https://www.nba.com/stats/fantasynews?Team=nuggets",
+        "https://www.nba.com/team/1610612746/clippers/roster",
+        "https://www.reddit.com/r/denvernuggets/comments/1yopwzu/gdt_nuggets_1411_vs_lakers_216_dec_19_2026_700_pm/",
+        "https://www.statiqsports.com/games/nba/den-at-lac-2026-12-21",
+        "https://www.youtube.com/watch?v=8t2Hv-fwpyo"
+      ],
+      "gameID": "401910168",
+      "generatedAt": "2026-12-20T09:28:08.446661+00:00",
+      "lastUpdatedAt": "2026-12-20T09:28:08.446661+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 8.05
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-20T09:28:08.446661+00:00",
+          "id": "401910168-3112335-AST",
+          "label": "Nikola Jokic \u2014 8.1 AST",
+          "market": "AST",
+          "playerID": "3112335",
+          "projectedValue": 8.1,
+          "rationale": "The visible supplied log has Jokic at 8.4 assists across 10 games and 7.8 across the last five; his minutes averaged about 36.1 across the 10 and 34.4 in the last five. His playmaking output has remained strong despite a modest recent minutes dip. I project 8.1\u2014slightly below the 10-game rate, but above the last-five rate\u2014rather than simply repeating the stored 8.05 baseline, which does not exactly match the visible rows. No verified matchup-specific coverage evidence supports a larger adjustment. Target-game availability was not confirmed by the retrieved final injury report, which was unavailable.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10",
+            "https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone?utm_source=openai"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 26.24
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-20T09:28:08.446661+00:00",
+          "id": "401910168-1627750-PTS",
+          "label": "Jamal Murray \u2014 25.5 PTS",
+          "market": "PTS",
+          "playerID": "1627750",
+          "projectedValue": 25.5,
+          "rationale": "The visible log gives Murray 25.8 points per game over 10 and 26.0 over his last five, with roughly 35.6 and 36.8 minutes per game over those spans. That sustained workload supports a projection near his recent scoring level. I shade to 25.5 to allow for normal shooting variation and shared creation with Jokic rather than treating a high-usage role as an automatic increase. The available defensive-rating sample does not establish a reliable individual matchup edge, so I make no opponent-specific scoring bump. Target-game availability still needs confirmation.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10",
+            "https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone?utm_source=openai"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.0
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-20T09:28:08.446661+00:00",
+          "id": "401910168-1629636-AST",
+          "label": "Darius Garland \u2014 6.6 AST",
+          "market": "AST",
+          "playerID": "1629636",
+          "projectedValue": 6.6,
+          "rationale": "Garland\u2019s visible log shows 7.0 assists over 10 and 6.8 over his last five. His last-five minutes averaged about 30.8, but the individual recent outings varied from 23 to 38 minutes. I project 6.6, just below his recent rate, to reflect that minutes variability and the Clippers\u2019 Sunday-to-Monday turnaround; Sunday\u2019s actual workload and Monday availability were not verified. I do not assume the questionable status reported for other Clippers applies to Garland, nor do I infer a favorable defender matchup without evidence.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai",
+            "https://www.nba.com/pacers/news/preview-pacers-clippers-261220?utm_source=openai",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 4.25
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-20T09:28:08.446661+00:00",
+          "id": "401910168-1631128-REB",
+          "label": "Christian Braun \u2014 4.2 REB",
+          "market": "REB",
+          "playerID": "1631128",
+          "projectedValue": 4.2,
+          "rationale": "Braun\u2019s visible log supports 4.3 rebounds per game over 10 and 4.2 over his last five, with about 32.7 and 31.4 minutes per game respectively. The stable minutes and close agreement between recent windows support 4.2. I do not raise the projection based on the supplied positional-defense sample because it is not a true positional-allowance measure or an assignment report. His current role and target-game availability should still be checked against the final lineup and injury news.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 1.89
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-20T09:28:08.446661+00:00",
+          "id": "401910168-1629661-3PM",
+          "label": "Cameron Johnson \u2014 1.8 3PM",
+          "market": "3PM",
+          "playerID": "1629661",
+          "projectedValue": 1.8,
+          "rationale": "Cameron Johnson made 1.89 threes per game in the supplied 10-game baseline; the visible last five show 10 makes (2.0 per game) on 28 attempts, or 5.6 attempts per game. His minutes averaged about 24.6 in that five-game span, below the 28\u201336-minute range he reached in some earlier games, so I project 1.8 rather than carrying forward the recent 2.0 makes. I make no matchup-driven increase because a reliable target-game defender or three-point allowance check was unavailable. The Dec. 19 Denver report described moved players as part of the roster transition; Johnson\u2019s exact Monday role still needs confirmation from a current lineup report.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/clippers/game/0022600419-nuggets-vs-clippers-inglewood-ca-12-21-2026?utm_source=openai",
+            "https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone?utm_source=openai",
+            "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_30PM.pdf?utm_source=openai#page=10"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-20T09:28:08.446661+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     }
   ]
 }
