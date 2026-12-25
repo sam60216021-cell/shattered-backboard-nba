@@ -7,6 +7,7 @@ import math
 import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from research_evidence import REVISION as EVIDENCE_REVISION
 
 POLICY = "nba-researched-five-v4"
 DATA = Path(__file__).resolve().parent / "data"
@@ -23,7 +24,7 @@ def read(data, name, fallback=None):
 
 
 def fingerprint(data=DATA):
-    digest = hashlib.sha256(POLICY.encode())
+    digest = hashlib.sha256((POLICY + EVIDENCE_REVISION).encode())
     for name in FEEDS:
         digest.update(name.encode())
         path = Path(data) / (name + ".json")
@@ -135,7 +136,10 @@ def build_packet(game_id, data=DATA, now=None):
     return {"league": "NBA", "game": game, "as_of": now.isoformat(), "season": feeds["player_logs"].get("season"),
             "players": candidates, "matchup_evidence": evidence, "lineups": lineup,
             "data_fingerprint": fingerprint(data),
-            "limitations": ["Position defense observations are descriptive per-player game samples, not total positional allowance.",
+            "coverage": {name: {"updated_at": feeds[name].get("last_updated", feeds[name].get("as_of")),
+                                 "source": feeds[name].get("source", feeds[name].get("method"))} for name in FEEDS},
+            "limitations": ["Derived position splits use complete opponent team-game totals; research_defense position observations use per-player game samples. Neither measures individual defensive assignments.",
+                            "Potential assists, rebound chances, touches and measured tracking matchups are not in the stored feeds; disclose any gaps rather than infer measurements.",
                             "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."]}
 
 
@@ -150,6 +154,10 @@ travel, blowout risk and expected game script. Consider who guards each candidat
 Never use RotoWire statistical projections or app model forecasts. Do not import NFL concepts.
 Actual retrieved public sources may support an independent adjustment missing from stored statistics; explain it and cite its URL.
 Exclude known out/inactive/suspended players. Questionable availability is conditional, not confirmed.
+Use RotoWire projected starters as the working starting lineup more than two hours
+before scheduled tipoff, labeled projected. Inside two hours seek updated lineup
+and availability information; missing official confirmation alone is not a veto.
+Newer confirmed lineups and known injury exclusions override older projections.
 Missing evidence is a disclosed limitation, not an automatic veto or an invented zero. Never pad to five.
 Keep detailed reasoning available in each rationale for the existing Chat tab. Public research is attempted before final selection.
 The final report must list the strongest plays in descending order, valid canonical player IDs and supported stat codes only.

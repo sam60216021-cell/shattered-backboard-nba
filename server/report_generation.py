@@ -6,6 +6,7 @@ from urllib.request import Request
 
 from basketball_reports import INSTRUCTIONS, STATS, tipoff, validate
 from chat_api import provider_json, PRICES, ProviderFailure
+from research_evidence import observations, REVISION as EVIDENCE_REVISION
 
 MODEL = "gpt-6-luna"
 BUDGET = .20
@@ -53,6 +54,7 @@ def post(path, body):
 
 
 def generate(packet, progress=lambda value: None, request=post, clock=lambda: datetime.now(timezone.utc)):
+    packet = observations(packet)
     used = 0.
     responses = []
     paid_calls = 0
@@ -111,7 +113,7 @@ def generate(packet, progress=lambda value: None, request=post, clock=lambda: da
     if tipoff(packet["game"]) <= clock():
         raise ValueError("Game started before generation finished; pregame report not published")
     report = validate(json.loads(text(final)), packet, sources, clock().isoformat())
-    report.update(model=MODEL, estimatedCost=round(used, 6),
+    report.update(model=MODEL, estimatedCost=round(used, 6), evidencePolicy=EVIDENCE_REVISION,
                   completedWebSearches=sum(o.get("type") == "web_search_call" and o.get("status") == "completed"
                                            for o in public.get("output", [])),
                   researchResponses=responses)

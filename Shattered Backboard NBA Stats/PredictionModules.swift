@@ -57,7 +57,7 @@ struct PredictionNumberEngine {
     ) -> ProjectionNumberSet? {
         let analytics = projection.value(for: stat)
         let values = logs.prefix(16).compactMap { $0.observedValue(for: stat) }.map { max(0, $0) }
-        guard analytics > 0, values.count >= 5 else { return nil }
+        guard values.count >= 5 else { return nil }
 
         let baseline = robustMean(values)
         let lastFive = mean(values.prefix(5))
@@ -74,9 +74,7 @@ struct PredictionNumberEngine {
         if stableMinutes > 0 {
             ai *= max(0.88, min(1.12, recentMinutes / stableMinutes))
         }
-        if let defenderMatchup {
-            ai *= defenderMatchup.multiplier(for: stat)
-        }
+        ai *= independentMatchupMultiplier(player: player, game: game, stat: stat)
         if let usage = playerAdvanced?.estimatedUsagePct {
             ai *= max(0.96, min(1.04, 1 + (usage - 20) / 500))
         }
@@ -95,6 +93,29 @@ struct PredictionNumberEngine {
             / (analyticsConfidence + aiConfidence)
 
         return ProjectionNumberSet(analytics: analytics, ai: ai, blended: blended)
+    }
+
+    /// Derive this model's own matchup adjustment from observed team metrics.
+    /// Do not reuse the analytics engine's projected defender or player forecast.
+    static func independentMatchupMultiplier(player: Player, game: ScheduleGame?, stat: String) -> Double {
+        guard let game, let team = player.team,
+              team == game.awayTeam || team == game.homeTeam else { return 1 }
+        let opponent = team == game.homeTeam ? game.awayTeam : game.homeTeam
+        let teams = LocalDataService.shared.teamAdvancedMap
+        guard let matchup = teams[opponent] else { return 1 }
+        let pace = teams.values.compactMap(\.pace)
+        let defense = teams.values.compactMap(\.defRating)
+        let leaguePace = pace.isEmpty ? nil : pace.reduce(0, +) / Double(pace.count)
+        let leagueDefense = defense.isEmpty ? nil : defense.reduce(0, +) / Double(defense.count)
+        var adjustment = 0.0
+        if let actual = matchup.pace, let leaguePace, leaguePace > 0 {
+            adjustment += (actual / leaguePace - 1) * 0.12
+        }
+        if ["PTS", "AST", "3PM", "FTM", "PRA", "PR", "PA", "RA"].contains(stat),
+           let actual = matchup.defRating, let leagueDefense, leagueDefense > 0 {
+            adjustment += (actual / leagueDefense - 1) * 0.15
+        }
+        return 1 + max(-0.04, min(0.04, adjustment))
     }
 
     private static func robustMean(_ values: [Double]) -> Double {
@@ -151,13 +172,58 @@ struct AnalyticsPredictionModule {
 }
 
 struct OnDeviceAIPredictionModule {
-    let modelVersion = "nba-local-ai-v2"
+    let modelVersion = "nba-local-ai-v3"
+
+    private struct Candidate {
+        let player: Player
+        let stat: String
+        let logs: [GameLog]
+        let game: ScheduleGame?
+        var id: String { "\(player.playerID)_\(stat)_\(PropDirection.over.rawValue)_\(game?.id ?? "")" }
+    }
 
     func projections(
         from entries: [TopPickEntry],
         playerAdvanced: [String: PlayerAdvancedEntry]
     ) -> [ModuleProjection] {
-        entries.compactMap { entry in
+        project(candidates: entries.map {
+            Candidate(player: $0.player, stat: $0.stat, logs: $0.logs, game: $0.game)
+        }, playerAdvanced: playerAdvanced)
+    }
+
+    /// Discover the AI pool from roster/history, without the Analytics shortlist.
+    func projections(
+        players: [Player], games: [ScheduleGame], logsByPlayer: [String: [GameLog]],
+        playerAdvanced: [String: PlayerAdvancedEntry], now: Date
+    ) -> [ModuleProjection] {
+        var candidates: [Candidate] = []
+        for game in games {
+            guard let tip = game.tipoffDate, tip > now,
+                  !["final", "cancel", "postpon", "live", "in progress"].contains(where: {
+                      (game.status ?? "").lowercased().contains($0)
+                  }) else { continue }
+            let missing = game.missingAwayPlayers + game.missingHomePlayers
+            for player in players where player.team == game.awayTeam || player.team == game.homeTeam {
+                guard !missing.contains(where: {
+                    $0.name?.caseInsensitiveCompare(player.name) == .orderedSame && RotationMinutesEstimator.isOut($0.status)
+                }) else { continue }
+                let history = (logsByPlayer[player.playerID] ?? [])
+                    .filter { $0.gameDate < game.date && $0.season == SportConfig.currentSeason }
+                    .sorted { $0.gameDate > $1.gameDate }
+                for stat in PredictionStatWeights.supportedStats {
+                    candidates.append(Candidate(player: player, stat: stat, logs: history, game: game))
+                }
+            }
+        }
+        return project(candidates: candidates, playerAdvanced: playerAdvanced)
+    }
+
+    private func project(
+        candidates: [Candidate], playerAdvanced: [String: PlayerAdvancedEntry]
+    ) -> [ModuleProjection] {
+        var seen = Set<String>()
+        return candidates.compactMap { entry in
+            guard seen.insert(entry.id).inserted else { return nil }
             guard let game = entry.game else { return nil }
             let values = entry.logs.prefix(16).compactMap { $0.observedValue(for: entry.stat) }.map { max(0, $0) }
             guard values.count >= 5 else { return nil }
@@ -192,16 +258,9 @@ struct OnDeviceAIPredictionModule {
                 neutral: "Minutes are stable"
             ))
 
-            if let matchup = entry.defenderMatchup {
-                let matchupMultiplier = matchup.multiplier(for: entry.stat)
-                value *= matchupMultiplier
-                reasoning.append(multiplierReason(
-                    matchupMultiplier,
-                    positive: "Individual matchup is favorable",
-                    negative: "Individual matchup adds resistance",
-                    neutral: "Individual matchup is neutral"
-                ))
-            }
+            value *= PredictionNumberEngine.independentMatchupMultiplier(
+                player: entry.player, game: game, stat: entry.stat
+            )
 
             if let usage = playerAdvanced[entry.player.playerID]?.estimatedUsagePct {
                 let usageMultiplier = max(0.96, min(1.04, 1 + (usage - 20) / 500))
@@ -230,8 +289,8 @@ struct OnDeviceAIPredictionModule {
                 team: entry.player.team,
                 opponent: opponent(for: entry.player, in: game),
                 stat: entry.stat,
-                direction: entry.direction,
-                line: entry.suggestedLine,
+                direction: .over,
+                line: max(0.5, (value * 2).rounded() / 2),
                 projectedValue: max(0, value),
                 confidence: confidence,
                 sampleSize: values.count,
@@ -338,7 +397,19 @@ final class PredictionPipeline {
         now: Date = Date()
     ) -> [ModuleProjection] {
         let analytics = AnalyticsPredictionModule().projections(from: entries)
-        let ai = OnDeviceAIPredictionModule().projections(from: entries, playerAdvanced: playerAdvanced)
+        let service = LocalDataService.shared
+        let ai: [ModuleProjection]
+        if let snapshot = service.snapshot {
+            let logs = Dictionary(snapshot.players.map {
+                ($0.playerID, service.localLogs(for: $0))
+            }, uniquingKeysWith: { first, _ in first })
+            ai = OnDeviceAIPredictionModule().projections(
+                players: snapshot.players, games: snapshot.games, logsByPlayer: logs,
+                playerAdvanced: playerAdvanced, now: now
+            )
+        } else {
+            ai = OnDeviceAIPredictionModule().projections(from: entries, playerAdvanced: playerAdvanced)
+        }
         let blended = BlendedPredictionModule().projections(analytics: analytics, ai: ai)
         latestOutputs = analytics + ai + blended
         lastRunAt = now

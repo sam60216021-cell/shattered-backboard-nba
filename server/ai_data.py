@@ -316,7 +316,8 @@ class DataAccess:
                     and (not q.opponent or (r.get("opponent") or "").upper() == q.opponent.upper())]
             summary = {}
             for stat in ("pts", "reb", "ast", "three_p", "ftm", "fga", "fta", "stl", "blk", "tov", "mp_seconds"):
-                values = [r[stat] for r in rows if isinstance(r.get(stat), (float, int)) and not isinstance(r[stat], bool) and math.isfinite(r[stat])]
+                values = [r[stat] for r in rows if stat not in r.get("app_differences", {})
+                          and isinstance(r.get(stat), (float, int)) and not isinstance(r[stat], bool) and math.isfinite(r[stat])]
                 summary[stat] = {"n": len(values), "mean": statistics.mean(values) if values else None,
                                  "sd": statistics.pstdev(values) if values else None}
             return {**page(rows, q), "summary_all_matching_games": summary, "player_id": q.player_id,

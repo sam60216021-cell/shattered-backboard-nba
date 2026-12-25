@@ -122,6 +122,8 @@ class DataTests(unittest.TestCase):
         self.assertEqual(result["total"], 4)
         self.assertEqual(result["rows"][1]["pts"], 20)
         self.assertEqual(result["rows"][1]["app_differences"]["pts"], 22)
+        self.assertEqual(result["summary_all_matching_games"]["pts"]["n"], 3)
+        self.assertAlmostEqual(result["summary_all_matching_games"]["pts"]["mean"], 80 / 3)
 
     def test_matchup_projections_are_separate_from_observations(self):
         player = self.upload({"projections": [{"game_id": "g", "stats": {"PTS": {"analytics": 25, "ai": 23}}}],
@@ -241,7 +243,7 @@ class DataTests(unittest.TestCase):
         function = {"type": "function_call", "name": "query_nba_data", "call_id": "game", "arguments": json.dumps({"queries": [{"kind": "matchup", "game_id": "g"}]})}
         with patch.object(chat, "post_openai", side_effect=[{"input_tokens": 1000}, response([function]),
                 {"input_tokens": 2000}, response()]) as provider:
-            result = chat.run_analysis(request(context={"players": [], "data_records": records}))
+            result = chat.run_analysis(request(context={"players": [], "data_records": records}, include_analytics=True))
         self.assertEqual(result["stop_reason"], "completed")
         output = next(r for r in provider.call_args.args[1]["input"] if r.get("type") == "function_call_output")
         self.assertEqual(json.loads(output["output"])["results"][0]["rows"][0]["app"]["simulation"], game_values)

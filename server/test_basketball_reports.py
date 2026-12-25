@@ -111,7 +111,12 @@ class BasketballReportTests(unittest.TestCase):
             if len(calls) == 2:
                 output.append({"type": "web_search_call", "status": "completed", "action": {"sources": [{"url": "https://nba.com/report"}]}})
             return {"status": "completed", "output": output, "usage": {"input_tokens": 1000, "output_tokens": 100}}
-        report = generate(self.packet(), request=request, clock=lambda: self.now+timedelta(seconds=35))
+        packet = self.packet()
+        packet["game"]["simulation"] = {"score": "MODEL_OUTPUT_SENTINEL"}
+        packet["players"][0]["analyticsProjection"] = "MODEL_OUTPUT_SENTINEL"
+        report = generate(packet, request=request, clock=lambda: self.now+timedelta(seconds=35))
+        self.assertNotIn("MODEL_OUTPUT_SENTINEL", json.dumps(calls))
+        self.assertEqual(report["evidencePolicy"], "independent-observations-v1")
         self.assertEqual(len(calls), 3)
         self.assertNotIn("tools", calls[0])
         self.assertEqual(calls[1]["max_tool_calls"], 4)

@@ -2,6 +2,26 @@
 
 ## Prediction input repairs
 
+Independent recommendations use an observation-only evidence boundary. Automatic
+chat context, detailed player retrieval, matchup tools and report research remove
+app forecasts, simulations, model confidence, inferred defender assignments and
+generated prop targets. `POST /nba/chat` defaults to `include_analytics: false`;
+only an explicit `include_analytics: true` request enables model comparison.
+Authenticated data-only snapshot APIs retain their existing comparison behavior.
+Chat returns `evidence_mode`, `/health` identifies the observation-only revision,
+and generated reports save `evidencePolicy`. Recommendation evidence still
+includes observed player history, season statistics, estimated possession usage,
+injuries, RotoWire projected starters, and observed/derived team matchup inputs.
+Missing tracking measurements stay explicitly unavailable. The report fingerprint
+includes the evidence revision so an older deployment cannot satisfy readiness.
+
+The on-device AI statistical model independently discovers candidates from the
+roster and history, including bench players, without Analytics' rotation shortlist.
+Its own target and matchup adjustment do not reuse Analytics projection values,
+confidence, target lines or inferred defenders. Blended remains an explicitly
+combined model. Neither the on-device formula nor an evidence filter establishes
+that a live language-model recommendation is accurate; evaluate saved outcomes.
+
 Routine publishing now attaches roster injury evidence to scheduled games, exports
 both current and legacy standings team keys, and produces `team_advanced.json`
 and `team_position_splits.json` from archived observed box scores. Team ratings

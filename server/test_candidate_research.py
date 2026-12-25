@@ -15,7 +15,9 @@ class CandidateResearchTests(unittest.TestCase):
             result=chat.run_analysis(request(context={'players':players}))
         overview=json.loads(api.call_args.args[1]['input'][0]['content'].removeprefix('APP EVIDENCE: '))
         self.assertEqual(len(overview['candidates']),160)
-        self.assertEqual(next(p for p in overview['candidates'] if p['id']=='159')['stats']['PTS']['projection'],159)
+        last = next(p for p in overview['candidates'] if p['id']=='159')['stats']['PTS']
+        self.assertEqual(last['mean5'], 158)
+        self.assertNotIn('projection', last)
         self.assertTrue(all('logs' not in row for row in overview['candidates']))
         self.assertEqual(result['research_coverage']['player_ids_retrieved'],[])
         self.assertEqual(api.call_args.args[1]['max_output_tokens'],100000)
@@ -37,7 +39,8 @@ class CandidateResearchTests(unittest.TestCase):
         with patch.object(chat,'post_openai',side_effect=[{'input_tokens':1000},response()]) as api:
             result = chat.run_analysis(request(context={'players':[player], 'coverage':{'playersOmitted':25}}))
         overview = json.loads(api.call_args.args[1]['input'][0]['content'].removeprefix('APP EVIDENCE: '))
-        self.assertEqual(overview['candidates'][0]['stats'], stats)
+        self.assertEqual(overview['candidates'][0]['stats'],
+                         {stat: {k:v for k,v in values.items() if k != 'projection'} for stat, values in stats.items()})
         self.assertEqual(overview['omittedCandidates'], 25)
         self.assertEqual(result['research_coverage']['candidates_omitted_by_client'],25)
         self.assertEqual(result['research_coverage']['evaluated_targets'], [])

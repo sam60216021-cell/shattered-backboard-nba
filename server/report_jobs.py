@@ -13,6 +13,7 @@ from basketball_reports import DATA, POLICY, build_packet, fingerprint, read
 from report_generation import generate, post, MODEL
 from chat_api import ProviderFailure
 from report_identity import verify_scheduler
+from research_evidence import REVISION as EVIDENCE_REVISION
 
 router = APIRouter()
 INSTANCE = uuid.uuid4().hex
@@ -34,7 +35,7 @@ class StartBatch(BaseModel):
 
 @router.get("/nba/reports/status")
 def status():
-    return {"policy": POLICY, "fingerprint": fingerprint(), "instance": INSTANCE,
+    return {"policy": POLICY, "evidencePolicy": EVIDENCE_REVISION, "fingerprint": fingerprint(), "instance": INSTANCE,
             "ready": bool(os.environ.get("OPENAI_API_KEY")), "storage": "git_published_bundle",
             "jobs": [{"batchID": key, "status": job["status"], "progress": job["progress"], "errors": job["errors"]} for key, job in JOBS.items()]}
 
