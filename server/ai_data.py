@@ -29,7 +29,7 @@ SNAPSHOT_DB = str(Path(tempfile.gettempdir()) / "nba-ai-snapshots-v1.sqlite")
 router = APIRouter(prefix="/nba/ai")
 FEEDS = {"roster": "players", "stats": "players", "standings": "standings",
          "schedule": "games", "lineups": "rows", "team_advanced": "teams",
-         "team_position_splits": "splits", "player_advanced": "players", "player_logs": "logs_by_player", "game_details": "games_by_id", "data_quality": "issues", "research_defense": "teams"}
+         "team_position_splits": "splits", "player_advanced": "players", "player_logs": "logs_by_player", "game_details": "games_by_id", "data_quality": "issues", "research_defense": "teams", "report_accuracy": "predictions"}
 
 
 def authenticate(token):
@@ -131,7 +131,7 @@ def sync_records(value: SyncBatch, x_chat_token: Optional[str] = Header(default=
 
 
 class DataQuery(BaseModel):
-    kind: Literal["coverage", "players", "player", "history", "matchup", "team", "projections", "game_details", "play_by_play", "substitutions", "injuries"]
+    kind: Literal["coverage", "players", "player", "history", "matchup", "team", "projections", "game_details", "play_by_play", "substitutions", "injuries", "accuracy"]
     player_id: Optional[str] = Field(default=None, max_length=80)
     search: Optional[str] = Field(default=None, max_length=120)
     team: Optional[str] = Field(default=None, max_length=12)
@@ -235,6 +235,14 @@ class DataAccess:
             q = DataQuery(**q)
         if q.kind == "coverage":
             return self.coverage()
+        if q.kind == "accuracy":
+            payload = feed("report_accuracy")
+            rows = [r for r in payload.get("predictions", [])
+                    if (not q.player_id or r.get("playerID") == q.player_id)
+                    and (not q.game_id or r.get("gameID") == q.game_id)]
+            return {**page(rows, q), "summaries": payload.get("summaries", []),
+                    "summary_scope": "All archived published picks, regardless of row filters",
+                    "last_updated": payload.get("last_updated"), "limitations": payload.get("limitations")}
         if q.kind == "injuries":
             rows = [r for r in feed("roster").get("players", []) if r.get("injuries")
                     and (not q.team or r.get("team") == q.team.upper())

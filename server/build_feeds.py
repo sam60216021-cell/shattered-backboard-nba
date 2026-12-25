@@ -60,45 +60,13 @@ def collect_logs(source: Path, season: int) -> dict[str, list[dict]]:
 
 
 def build_player_advanced(logs_by_player: dict[str, list[dict]], roster: dict, stats: dict, season: int) -> dict:
-    roster_by_id = {str(row.get("player_id")): row for row in stats.get("players") or []}
-    roster_by_id.update({str(row.get("player_id")): row for row in roster.get("players") or []})
-    team_game_possessions: dict[tuple[str, str], float] = defaultdict(float)
-    for rows in logs_by_player.values():
-        for row in rows:
-            team = str(row.get("team") or "").upper()
-            date = str(row.get("game_date") or "")
-            possessions = float(row.get("fga") or 0) + 0.44 * float(row.get("fta") or 0) + float(row.get("tov") or 0)
-            if team and date:
-                team_game_possessions[(team, date)] += possessions
+    # Keep historical imports on the same minutes-adjusted definition as routine updates.
+    from update_server import rebuild_player_advanced
+    merged_roster = {str(r.get("player_id")): r for r in stats.get("players", [])}
+    merged_roster.update({str(r.get("player_id")): r for r in roster.get("players", [])})
+    return rebuild_player_advanced({"logs_by_player": logs_by_player}, {"players": list(merged_roster.values())},
+                                   datetime.now(timezone.utc).isoformat(), season)
 
-    players = []
-    for player_id, rows in logs_by_player.items():
-        valid = [row for row in rows if float(row.get("mp_seconds") or 0) > 0]
-        if not valid:
-            continue
-        minutes = sum(float(row.get("mp_seconds") or 0) for row in valid) / 60.0
-        possessions = sum(float(row.get("fga") or 0) + 0.44 * float(row.get("fta") or 0) + float(row.get("tov") or 0) for row in valid)
-        shares = []
-        for row in valid:
-            team = str(row.get("team") or "").upper()
-            date = str(row.get("game_date") or "")
-            team_total = team_game_possessions.get((team, date), 0)
-            player_total = float(row.get("fga") or 0) + 0.44 * float(row.get("fta") or 0) + float(row.get("tov") or 0)
-            if team_total > 0:
-                shares.append(player_total / team_total)
-        info = roster_by_id.get(player_id, {})
-        latest = valid[0]
-        players.append({
-            "player_id": player_id,
-            "name": info.get("name") or latest.get("name") or player_id,
-            "team": info.get("team") or latest.get("team"),
-            "games": len(valid),
-            "minutes_per_game": round(minutes / len(valid), 2),
-            "estimated_usage_pct": round(100 * sum(shares) / len(shares), 2) if shares else None,
-            "possessions_used_per_36": round(36 * possessions / minutes, 2) if minutes else None,
-        })
-    players.sort(key=lambda row: (row.get("team") or "", row.get("name") or ""))
-    return {"season": season, "method": "FGA + 0.44*FTA + TOV share", "players": players}
 
 
 def main() -> None:

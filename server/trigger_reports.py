@@ -18,6 +18,7 @@ from basketball_reports import DATA, POLICY, eligible, fingerprint, read
 from report_generation import BUDGET
 from report_identity import AUDIENCE
 from update_server import refresh_manifest, write_json
+from grade_reports import grade
 
 BASE = "https://shattered-backboard-nba.onrender.com"
 
@@ -75,6 +76,7 @@ def save_reports(reports):
     write_json(path, {"reports": list(current.values())})
     if history:
         write_json(DATA / "report_history.json", {"reports": history})
+    write_json(DATA / "report_accuracy.json", grade(DATA))
 
 
 def attempted_game_ids(claims):

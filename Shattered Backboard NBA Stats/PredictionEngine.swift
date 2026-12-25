@@ -201,6 +201,7 @@ struct ProjectionContext {
     let hoursToTip: Double?
     let playerPosition: String?
     let defenderMatchup: DefenderMatchup?   // projected direct defender; nil → skip
+    var expectedMinutes: Double? = nil
 
     init(opponent: String?, isHome: Bool?, isPlayoffs: Bool,
          isFirstRound: Bool = false, gameDate: String,
@@ -328,9 +329,9 @@ final class PredictionEngine {
             },
             sortBy: [SortDescriptor(\.gameDate, order: .reverse)]
         )
-        let allLogs = ((try? ctx.fetch(desc)) ?? [])
-            .filter { playerIDSet.contains($0.playerID) }
-            .map { $0.toGameLog() }
+        let rotationHistory = ((try? ctx.fetch(desc)) ?? []).map { $0.toGameLog() }
+        let allLogs = rotationHistory.filter { playerIDSet.contains($0.playerID ?? "") }
+        let rotationMinutes = RotationMinutesEstimator.estimates(players: gamePlayers, game: game, logs: rotationHistory)
 
         // Group logs by playerID in memory
         var logsByPlayer: [String: [GameLog]] = [:]
@@ -342,6 +343,7 @@ final class PredictionEngine {
         // Project each player using their pre-loaded logs
         var result: [String: PlayerProjection] = [:]
         for player in gamePlayers {
+            if rotationMinutes[player.playerID] == 0 { continue }
             let isHome   = (player.team ?? "").uppercased() == game.homeTeam.uppercased()
             let opponent = isHome ? game.awayTeam : game.homeTeam
             let batchedLogs = Array((logsByPlayer[player.playerID] ?? []).prefix(maxLogs))
@@ -364,7 +366,7 @@ final class PredictionEngine {
             }
 
             let details  = game.gameID.flatMap { LocalDataService.shared.gameDetails[$0] }
-            let hoursToTip = hoursUntilTip(from: game.gameTime)
+            let hoursToTip = game.tipoffDate.map { $0.timeIntervalSinceNow / 3600 }
 
             // Availability risk from injury report + recent minutes trend.
             let statusRisk: Double = {
@@ -409,7 +411,7 @@ final class PredictionEngine {
             let matchup = MatchupDefenseEvaluator.cached(
                 player: player, game: game, dataService: LocalDataService.shared
             )
-            let projCtx  = ProjectionContext(
+            var projCtx  = ProjectionContext(
                 opponent: opponent,
                 isHome: isHome,
                 isPlayoffs: isPlayoffs,
@@ -422,6 +424,7 @@ final class PredictionEngine {
                 playerPosition: player.position,
                 defenderMatchup: matchup
             )
+            projCtx.expectedMinutes = rotationMinutes[player.playerID]
             result[player.playerID] = project(player: player, logs: logs, context: projCtx)
         }
         return result
@@ -431,7 +434,8 @@ final class PredictionEngine {
 
     func project(player: Player, logs: [GameLog], context: ProjectionContext) -> PlayerProjection {
         guard !logs.isEmpty else { return .empty(player: player) }
-        let recent = Array(logs.prefix(maxLogs))
+        let recent = Array(logs.filter { $0.gameDate < context.gameDate }.prefix(maxLogs))
+        guard !recent.isEmpty else { return .empty(player: player) }
         let declineSignal = sustainedDeclineSignal(recent)
 
         let ptsCalibration = calibrationProfile(for: recent, keyPath: \.pts)
@@ -461,7 +465,7 @@ final class PredictionEngine {
 
         // Projected minutes: simple weighted average of recent game minutes
         let minValues = recent.map { $0.min }
-        let minutes   = weightedAverage(minValues)
+        let minutes   = context.expectedMinutes ?? weightedAverage(minValues)
 
         // Per-stat confidence: recency-weighted hit rate vs the projected value (last 15 games)
         let ptsConf = hitRate(recent, keyPath: \.pts,     line: pts)
@@ -688,6 +692,10 @@ final class PredictionEngine {
 
         // Minutes trend penalty: recent minutes drop vs baseline lowers projection.
         let minutesTrendMult: Double = {
+            if let expected = context.expectedMinutes {
+                let baseline = weightedAverage(logs.compactMap { $0.minutesSeconds.map { $0 / 60 } })
+                if baseline > 0 { return max(0.65, min(1.25, expected / baseline)) }
+            }
             let recent3 = Array(logs.prefix(3)).map(\.min)
             let recent10 = Array(logs.prefix(10)).map(\.min)
             guard recent3.count >= 2, recent10.count >= 5 else { return 1.0 }
@@ -1180,7 +1188,9 @@ final class PredictionEngine {
     ) -> Double {
         guard let opp = opponent?.uppercased() else { return 1.0 }
         let map = LocalDataService.shared.teamAdvancedMap
-        guard let team = map[opp], !map.isEmpty else { return 1.0 }
+        guard let team = map[opp], !map.isEmpty else {
+            return positionSplitMultiplier(opponent: opp, keyPath: keyPath, playerPosition: playerPosition)
+        }
 
         func avg(_ values: [Double?]) -> Double? {
             let nums = values.compactMap { $0 }
@@ -1258,11 +1268,11 @@ final class PredictionEngine {
         let map = LocalDataService.shared.teamPositionSplitsMap
         guard !map.isEmpty else { return 1.0 }
         let group = positionGroup(for: playerPosition)
-        guard let teamSplits = map[opponent], let split = teamSplits[group], split.sampleSize >= 20 else {
+        guard let teamSplits = map[opponent], let split = teamSplits[group], split.sampleSize >= 8 else {
             return 1.0
         }
 
-        let allSplits = map.values.flatMap { $0.values }.filter { $0.positionGroup == group && $0.sampleSize >= 20 }
+        let allSplits = map.values.flatMap { $0.values }.filter { $0.positionGroup == group && $0.sampleSize >= 8 }
         guard !allSplits.isEmpty else { return 1.0 }
 
         func avg(_ keyPath: KeyPath<TeamPositionSplitEntry, Double?>) -> Double? {
@@ -1298,6 +1308,8 @@ final class PredictionEngine {
             return ratio(split.praAllowed, avg(\.praAllowed))
         }()
 
+        // Samples are complete opponent team-games, not individual player rows.
+        // Small observed samples receive strong shrinkage toward neutral.
         let weight = min(1.0, Double(split.sampleSize) / 80.0)
         let boost = delta * 0.22 * weight
         return 1.0 + max(-0.05, min(0.05, boost))

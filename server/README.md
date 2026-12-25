@@ -1,5 +1,41 @@
 # Shattered Backboard NBA server
 
+## Prediction input repairs
+
+Routine publishing now attaches roster injury evidence to scheduled games, exports
+both current and legacy standings team keys, and produces `team_advanced.json`
+and `team_position_splits.json` from archived observed box scores. Team ratings
+and pace are labeled estimates; position splits are complete opponent team-game
+totals grouped by source-listed position, not individual defender tracking.
+Pace normalizes observed overtime duration. Small position samples are shrunk
+toward neutral by the app rather than treated as established matchup effects.
+
+Player usage now adjusts recorded offensive actions for playing time and requires
+a complete team box score. Missing source measurements remain null. Exact
+player/date conflicts are retained in `quarantined_logs.json` and excluded from
+prediction inputs, including the offline app bundle. Rebound splits recovered
+from play-by-play must reconcile exactly to the recorded total and must not
+contradict an existing observed split.
+
+`report_accuracy.json`, served at `/nba/report_accuracy`, grades saved reports
+only when an exact player/game result and a matching pregame audit timestamp are
+available. It compares absolute error and bias with the saved recent-average
+baseline on paired observations. Missing results are unresolved, never automatic
+misses or zeroes. Chat can retrieve these observations through the `accuracy`
+data query. These selected picks do not establish full-slate accuracy or betting
+returns. Grading runs during feed refreshes and report publication, without AI.
+
+To rebuild these adapters from an existing archive without network or paid model
+calls, run `python3 server/repair_prediction_data.py`. Normal `update_server.py`
+publishing keeps the same repairs current. Install the updated app build to gain
+the injury/standings decoder fixes, corrected-log updates, richer shooting
+history, absence-based minutes estimates and published-report accuracy display.
+
+Potential assists, rebound chances, touches, measured defender matchups and full
+validated five-player rotation stints are still unavailable. They are not inferred
+or fabricated by these repairs. New source access and separate validation are
+required before those can become prediction inputs.
+
 This directory follows the same deployment model as GridPicks:
 
 1. Double-click the `NBA Publish.command` desktop shortcut on the Mac.

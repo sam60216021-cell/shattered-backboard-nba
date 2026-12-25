@@ -146,6 +146,11 @@ def standings():
     return load_json("standings.json", '{"standings": []}')
 
 
+@app.get("/nba/report_accuracy")
+def report_accuracy():
+    return load_json("report_accuracy.json", '{"predictions": [], "summaries": [], "graded": 0, "total": 0}')
+
+
 @app.get("/nba/stats")
 def stats():
     return load_json("stats.json", '{"players": []}')

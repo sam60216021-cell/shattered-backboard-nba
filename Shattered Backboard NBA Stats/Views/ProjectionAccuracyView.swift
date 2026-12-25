@@ -154,6 +154,7 @@ struct ProjectionAccuracyView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
+                PublishedReportAccuracySection()
                 ProjectionAccuracyOverview(summary: tracker.overallSummary)
                 ProjectionSourceSummarySection(summaries: tracker.sourceSummaries)
                 ProjectionStatSummarySection(summaries: tracker.statSummaries)

@@ -132,6 +132,11 @@ final class StoredGameLog {
     var stl: Double?
     var blk: Double?
     var tov: Double?
+    var gameID: String?
+    var fieldGoalsMade: Double?
+    var threePointAttempts: Double?
+    var offensiveRebounds: Double?
+    var defensiveRebounds: Double?
     var syncedAt: Date
 
     init(logID: String, playerID: String, season: Int, gameDate: String,
@@ -166,7 +171,10 @@ final class StoredGameLog {
             pts: pts, reb: reb, ast: ast,
             threepm: threepm, ftm: ftm,
             fga: fga, fta: fta,
-            stl: stl, blk: blk, tov: tov
+            stl: stl, blk: blk, tov: tov,
+            gameID: gameID, fieldGoalsMade: fieldGoalsMade,
+            threePointAttempts: threePointAttempts,
+            offensiveRebounds: offensiveRebounds, defensiveRebounds: defensiveRebounds
         )
     }
 }

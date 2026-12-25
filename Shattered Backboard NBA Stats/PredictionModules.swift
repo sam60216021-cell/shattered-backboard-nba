@@ -56,7 +56,7 @@ struct PredictionNumberEngine {
         playerAdvanced: PlayerAdvancedEntry?
     ) -> ProjectionNumberSet? {
         let analytics = projection.value(for: stat)
-        let values = logs.prefix(16).map { max(0, $0.value(for: stat)) }
+        let values = logs.prefix(16).compactMap { $0.observedValue(for: stat) }.map { max(0, $0) }
         guard analytics > 0, values.count >= 5 else { return nil }
 
         let baseline = robustMean(values)
@@ -117,7 +117,7 @@ struct PredictionNumberEngine {
 }
 
 struct AnalyticsPredictionModule {
-    let modelVersion = "nba-analytics-v2"
+    let modelVersion = "nba-analytics-v3"
 
     func projections(from entries: [TopPickEntry]) -> [ModuleProjection] {
         entries.compactMap { entry in
@@ -151,7 +151,7 @@ struct AnalyticsPredictionModule {
 }
 
 struct OnDeviceAIPredictionModule {
-    let modelVersion = "nba-local-ai-v1"
+    let modelVersion = "nba-local-ai-v2"
 
     func projections(
         from entries: [TopPickEntry],
@@ -159,7 +159,7 @@ struct OnDeviceAIPredictionModule {
     ) -> [ModuleProjection] {
         entries.compactMap { entry in
             guard let game = entry.game else { return nil }
-            let values = entry.logs.prefix(16).map { max(0, $0.value(for: entry.stat)) }
+            let values = entry.logs.prefix(16).compactMap { $0.observedValue(for: entry.stat) }.map { max(0, $0) }
             guard values.count >= 5 else { return nil }
 
             let baseline = robustMean(values)
@@ -279,7 +279,7 @@ struct OnDeviceAIPredictionModule {
 }
 
 struct BlendedPredictionModule {
-    let modelVersion = "nba-blended-v2"
+    let modelVersion = "nba-blended-v3"
 
     func projections(analytics: [ModuleProjection], ai: [ModuleProjection]) -> [ModuleProjection] {
         let aiByProjection = Dictionary(uniqueKeysWithValues: ai.map { ($0.projectionID, $0) })

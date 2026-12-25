@@ -15,6 +15,7 @@ DEFAULT_OUTPUT = ROOT.parent / "Shattered Backboard NBA Stats" / "StarterLogs.js
 LOG_FIELDS = (
     "season", "player_id", "game_date", "team", "opponent", "mp_seconds",
     "pts", "reb", "ast", "three_p", "ftm", "fga", "fta", "stl", "blk", "tov",
+    "game_id", "fgm", "three_pa", "oreb", "dreb", "plus_minus", "position",
 )
 
 
@@ -72,6 +73,7 @@ def export_bundle(data_dir: Path, output: Path) -> tuple[int, int]:
         "players": players,
         "games": games,
         "logs": logs,
+        "quarantined_logs": read_json(data_dir / "quarantined_logs.json", {}).get("conflicts", []),
     }
     write_json_atomic(output, payload)
     return len(logs), len(players)

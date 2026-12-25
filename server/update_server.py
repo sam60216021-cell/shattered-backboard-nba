@@ -22,6 +22,8 @@ from urllib.request import Request, urlopen
 from export_app_bundle import export_bundle
 from audit_data import audit
 from research_enrichment import enrich_injuries, parse_history, defensive_research, fill_missing_history
+from prediction_data import attach_injuries, build_matchup_feeds, quarantine_conflicting_dates, enrich_rebound_splits, finite
+from grade_reports import grade
 from generate_game_reports import build_reports, preserve_ai_reports
 
 
@@ -73,12 +75,12 @@ def number(value, default: float = 0.0) -> float:
         return default
 
 
-def made_attempted(value: str | None) -> tuple[float, float]:
+def made_attempted(value: str | None) -> tuple[float | None, float | None]:
     try:
-        made, attempted = str(value or "0-0").split("-", 1)
-        return number(made), number(attempted)
+        made, attempted = str(value or "").split("-", 1)
+        return finite(made), finite(attempted)
     except ValueError:
-        return 0.0, 0.0
+        return None, None
 
 
 def minutes_seconds(value: str | None) -> float:
@@ -323,12 +325,14 @@ def refresh_player_logs(output: Path, generated_at: str, season: int, lookback_d
                         "team": team,
                         "opponent": opponent,
                         "mp_seconds": minutes_seconds(stats.get("MIN")),
-                        "pts": number(stats.get("PTS")),
-                        "reb": number(stats.get("REB")),
-                        "ast": number(stats.get("AST")),
-                        "stl": number(stats.get("STL")),
-                        "blk": number(stats.get("BLK")),
-                        "tov": number(stats.get("TO")),
+                        "pts": finite(stats.get("PTS")),
+                        "reb": finite(stats.get("REB")),
+                        "oreb": finite(stats.get("OREB")),
+                        "dreb": finite(stats.get("DREB")),
+                        "ast": finite(stats.get("AST")),
+                        "stl": finite(stats.get("STL")),
+                        "blk": finite(stats.get("BLK")),
+                        "tov": finite(stats.get("TO")),
                         "fgm": fgm,
                         "fga": fga,
                         "three_p": three_p,
@@ -369,10 +373,19 @@ def rebuild_stats(logs_payload: dict, roster: dict, generated_at: str, season: i
         rows = [row for row in all_rows if int(row.get("season") or 0) == season and number(row.get("mp_seconds")) > 0]
         if not rows:
             continue
-        totals = {key: sum(number(row.get(key)) for row in rows) for key in (
+        observations = {key: [finite(row.get(key)) for row in rows if finite(row.get(key)) is not None] for key in (
             "mp_seconds", "pts", "reb", "ast", "stl", "blk", "tov",
             "fgm", "fga", "three_p", "three_pa", "ftm", "fta", "plus_minus",
         )}
+        totals = {key: sum(values) for key, values in observations.items()}
+        def average(key):
+            values = observations[key]
+            return round(sum(values) / len(values), 1) if values else None
+        def shooting_percentage(made, attempted):
+            pairs = [(finite(r.get(made)), finite(r.get(attempted))) for r in rows]
+            pairs = [(a, b) for a, b in pairs if a is not None and b is not None]
+            attempts = sum(b for _, b in pairs)
+            return round(sum(a for a, _ in pairs) / attempts, 3) if attempts else None
         gp = len(rows)
         info = roster_by_id.get(str(player_id), {})
         players.append({
@@ -381,16 +394,13 @@ def rebuild_stats(logs_payload: dict, roster: dict, generated_at: str, season: i
             "team": info.get("team") or rows[0].get("team"),
             "gp": gp,
             "min": round(totals["mp_seconds"] / 60 / gp, 1),
-            "pts": round(totals["pts"] / gp, 1),
-            "reb": round(totals["reb"] / gp, 1),
-            "ast": round(totals["ast"] / gp, 1),
-            "stl": round(totals["stl"] / gp, 1),
-            "blk": round(totals["blk"] / gp, 1),
-            "tov": round(totals["tov"] / gp, 1),
-            "fg_pct": round(totals["fgm"] / totals["fga"], 3) if totals["fga"] else 0,
-            "fg3_pct": round(totals["three_p"] / totals["three_pa"], 3) if totals["three_pa"] else 0,
-            "ft_pct": round(totals["ftm"] / totals["fta"], 3) if totals["fta"] else 0,
-            "plus_minus": round(totals["plus_minus"] / gp, 1),
+            "pts": average("pts"), "reb": average("reb"), "ast": average("ast"),
+            "stl": average("stl"), "blk": average("blk"), "tov": average("tov"),
+            "fg_pct": shooting_percentage("fgm", "fga"),
+            "fg3_pct": shooting_percentage("three_p", "three_pa"),
+            "ft_pct": shooting_percentage("ftm", "fta"),
+            "plus_minus": average("plus_minus"),
+            "observations": {key: len(values) for key, values in observations.items()},
         })
     players.sort(key=lambda row: (row.get("team") or "", row.get("name") or ""))
     return {"season": season, "last_updated": generated_at, "source": "ESPN box score aggregates", "players": players}
@@ -398,6 +408,8 @@ def rebuild_stats(logs_payload: dict, roster: dict, generated_at: str, season: i
 
 def rebuild_player_advanced(logs_payload: dict, roster: dict, generated_at: str, season: int) -> dict:
     team_possessions: dict[tuple[str, str], float] = defaultdict(float)
+    team_minutes: dict[tuple[str, str], float] = defaultdict(float)
+    incomplete_games = set()
     current: dict[str, list[dict]] = {}
     for player_id, all_rows in (logs_payload.get("logs_by_player") or {}).items():
         rows = [row for row in all_rows if int(row.get("season") or 0) == season and number(row.get("mp_seconds")) > 0]
@@ -405,7 +417,10 @@ def rebuild_player_advanced(logs_payload: dict, roster: dict, generated_at: str,
             current[str(player_id)] = rows
         for row in rows:
             key = (normalize_team(row.get("team")), str(row.get("game_date") or ""))
+            if any(finite(row.get(field)) is None for field in ("fga", "fta", "tov")):
+                incomplete_games.add(key)
             team_possessions[key] += number(row.get("fga")) + 0.44 * number(row.get("fta")) + number(row.get("tov"))
+            team_minutes[key] += number(row.get("mp_seconds")) / 60
     roster_by_id = {str(row.get("player_id")): row for row in roster.get("players") or []}
     players = []
     for player_id, rows in current.items():
@@ -415,8 +430,10 @@ def rebuild_player_advanced(logs_payload: dict, roster: dict, generated_at: str,
         for row in rows:
             key = (normalize_team(row.get("team")), str(row.get("game_date") or ""))
             total = team_possessions.get(key, 0)
-            if total:
-                shares.append((number(row.get("fga")) + 0.44 * number(row.get("fta")) + number(row.get("tov"))) / total)
+            player_minutes = number(row.get("mp_seconds")) / 60
+            if total and player_minutes > 0 and team_minutes[key] >= 239 and key not in incomplete_games:
+                shares.append((number(row.get("fga")) + 0.44 * number(row.get("fta")) + number(row.get("tov")))
+                              * (team_minutes[key] / 5) / (player_minutes * total))
         info = roster_by_id.get(player_id, {})
         players.append({
             "player_id": player_id,
@@ -428,7 +445,7 @@ def rebuild_player_advanced(logs_payload: dict, roster: dict, generated_at: str,
             "possessions_used_per_36": round(36 * used / minutes, 2) if minutes else None,
         })
     players.sort(key=lambda row: (row.get("team") or "", row.get("name") or ""))
-    return {"season": season, "last_updated": generated_at, "method": "FGA + 0.44*FTA + TOV share", "players": players}
+    return {"season": season, "last_updated": generated_at, "method": "Minutes-adjusted estimated usage: 100 * player used actions * (team minutes / 5) / (player minutes * team used actions); complete team box scores only", "players": players}
 
 
 def refresh_standings(generated_at: str, season: int) -> dict:
@@ -629,13 +646,25 @@ def main() -> None:
                     failed += 1
         print(f"Legacy history: {filled} missing fields filled; {failed} source requests failed (no retry)", flush=True)
     print("[4/6] Updating statistics and standings", flush=True)
+    enrich_rebound_splits(details, player_logs)
+    conflicts = quarantine_conflicting_dates(player_logs)
+    if conflicts:
+        quarantine_path = args.output / "quarantined_logs.json"
+        prior = json.loads(quarantine_path.read_text()) if quarantine_path.exists() else {"conflicts": []}
+        write_json(args.output / "quarantined_logs.json", {"conflicts": prior.get("conflicts", []) + conflicts})
     stats = rebuild_stats(player_logs, roster, generated_at, season)
     player_advanced = rebuild_player_advanced(player_logs, roster, generated_at, season)
     standings = refresh_standings(generated_at, season)
+    for row in standings.get("standings", []):
+        row["team_abbreviation"] = row.get("abbr") or row.get("team_abbreviation")
+    attach_injuries(schedule, roster)
+    team_advanced, position_splits = build_matchup_feeds(details, player_logs, season, generated_at)
 
     print("[5/6] Saving validated feeds", flush=True)
     # Write only after all downloads and validation succeed, avoiding partial publishes.
     write_json(args.output / "research_defense.json", defensive_research(details, player_logs, season, generated_at))
+    write_json(args.output / "team_advanced.json", team_advanced)
+    write_json(args.output / "team_position_splits.json", position_splits)
     write_json(details_path, {"last_updated": generated_at, "source": "ESPN completed game summaries", "games_by_id": details})
     write_json(args.output / "roster.json", roster)
     write_json(args.output / "schedule.json", schedule)
@@ -658,6 +687,7 @@ def main() -> None:
         write_json(history_path, {"reports": history})
     write_json(report_path, {"reports": preserve_ai_reports(build_reports(schedule, standings), previous_reports)})
     quality = audit(args.output)
+    write_json(args.output / "report_accuracy.json", grade(args.output))
     write_json(args.output / "data_quality.json", quality)
     print(f"Data audit: {len(quality['issues'])} integrity issues; {len(quality['roster_without_direct_history'])} roster IDs without direct history", flush=True)
     refresh_manifest(args.output, generated_at)

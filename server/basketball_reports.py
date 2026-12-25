@@ -130,7 +130,7 @@ def build_packet(game_id, data=DATA, now=None):
     evidence = {}
     for name in ("player_advanced", "team_advanced", "team_position_splits", "research_defense", "standings"):
         feed = feeds[name]
-        evidence[name] = {k: [r for r in v if isinstance(r, dict) and r.get("team") in teams]
+        evidence[name] = {k: [r for r in v if isinstance(r, dict) and (r.get("team") or r.get("team_abbreviation") or r.get("abbr")) in teams]
                           if isinstance(v, list) else v for k, v in feed.items()}
     return {"league": "NBA", "game": game, "as_of": now.isoformat(), "season": feeds["player_logs"].get("season"),
             "players": candidates, "matchup_evidence": evidence, "lineups": lineup,

@@ -30,6 +30,7 @@ struct TrackedNBAProjection: Identifiable, Codable, Equatable {
     let sampleSize: Int
     var actualValue: Double?
     var gradedAt: Date?
+    var scheduledTipoffAt: Date? = nil
 
     var grade: ProjectionGrade? {
         guard let actualValue else { return nil }
@@ -116,6 +117,9 @@ final class ProjectionTracker {
         var additions: [TrackedNBAProjection] = []
 
         for output in outputs where output.line > 0 {
+            guard let game = LocalDataService.shared.snapshot?.games.first(where: {
+                ($0.gameID ?? $0.id) == output.gameID
+            }), let tip = game.tipoffDate, now < tip else { continue }
             let lineKey = String(format: "%.1f", output.line)
             let id = [output.gameID, output.playerID, output.stat,
                       output.direction.rawValue, lineKey, output.modelVersion]
@@ -140,7 +144,8 @@ final class ProjectionTracker {
                 confidence: output.confidence,
                 sampleSize: output.sampleSize,
                 actualValue: nil,
-                gradedAt: nil
+                gradedAt: nil,
+                scheduledTipoffAt: tip
             ))
         }
 
@@ -153,12 +158,21 @@ final class ProjectionTracker {
         var changed = false
         var logsByPlayer: [String: [GameLog]] = [:]
 
-        for index in records.indices where records[index].actualValue == nil {
+        for index in records.indices {
+            guard let tip = records[index].scheduledTipoffAt,
+                  records[index].capturedAt < tip, now >= tip else { continue }
             let playerID = records[index].playerID
             let logs = logsByPlayer[playerID] ?? dataService.localLogs(playerID: playerID)
             logsByPlayer[playerID] = logs
-            guard let log = logs.first(where: { $0.gameDate == records[index].gameDate }) else { continue }
-            records[index].actualValue = log.value(for: records[index].stat)
+            let record = records[index]
+            let matching = logs.filter {
+                if let gameID = $0.gameID { return gameID == record.gameID }
+                return $0.gameDate == record.gameDate && $0.team == record.team && $0.opponent == record.opponent
+            }
+            guard matching.count == 1, let log = matching.first,
+                  let actual = log.observedValue(for: record.stat) else { continue }
+            guard records[index].actualValue != actual else { continue }
+            records[index].actualValue = actual
             records[index].gradedAt = now
             changed = true
         }

@@ -1,0 +1,56 @@
+{
+  "conflicts": [
+    {
+      "game_date": "2026-11-25",
+      "observations": [
+        {
+          "ast": 0.0,
+          "blk": 0.0,
+          "fga": 5.0,
+          "fgm": 0.0,
+          "fta": 0.0,
+          "ftm": 0.0,
+          "game_date": "2026-11-25",
+          "game_id": "401909320",
+          "mp_seconds": 720.0,
+          "opponent": "MIN",
+          "player_id": "1642363",
+          "plus_minus": -6.0,
+          "position": "G",
+          "pts": 0.0,
+          "reb": 2.0,
+          "season": 2027,
+          "stl": 0.0,
+          "team": "OKC",
+          "three_p": 0.0,
+          "three_pa": 0.0,
+          "tov": 0.0
+        },
+        {
+          "ast": 0.0,
+          "blk": 0.0,
+          "fga": 0.0,
+          "fgm": 0.0,
+          "fta": 0.0,
+          "ftm": 0.0,
+          "game_date": "2026-11-25",
+          "game_id": "401909324",
+          "mp_seconds": 0.0,
+          "opponent": "GSW",
+          "player_id": "1642363",
+          "plus_minus": 0.0,
+          "position": "G",
+          "pts": 0.0,
+          "reb": 0.0,
+          "season": 2027,
+          "stl": 0.0,
+          "team": "SAC",
+          "three_p": 0.0,
+          "three_pa": 0.0,
+          "tov": 0.0
+        }
+      ],
+      "player_id": "1642363"
+    }
+  ]
+}

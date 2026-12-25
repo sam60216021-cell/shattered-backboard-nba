@@ -66,6 +66,15 @@ private struct RawStatPlayer: Decodable {
     let name: String?
     let team: String?
     let pos: String?
+    let injuries: [RawRosterInjury]?
+    let injury_checked_at: String?
+}
+
+private struct RawRosterInjury: Decodable {
+    let status: String?
+    let summary: String?
+    let report: String?
+    let detail: String?
 }
 
 private struct RawLineupsResponse: Decodable {
@@ -162,6 +171,7 @@ private struct RawTeamAdvancedEntry: Decodable {
 }
 
 private struct RawStandingsEntry: Decodable {
+    let abbr: String?
     let team_abbreviation: String?
     let conference: String?
     let wins: Int?
@@ -192,6 +202,11 @@ private struct RawGameLog: Decodable, Sendable {
     let stl: Double?
     let blk: Double?
     let tov: Double?
+    let game_id: String?
+    let fgm: Double?
+    let three_pa: Double?
+    let oreb: Double?
+    let dreb: Double?
 }
 
 private struct BundleSourceStatus: Decodable {
@@ -209,6 +224,12 @@ private struct BundleLogsFile: Decodable {
     let players: [RawStatPlayer]?
     let games: [RawGame]?
     let logs: [RawGameLog]?
+    let quarantined_logs: [RawQuarantinedLog]?
+}
+
+private struct RawQuarantinedLog: Decodable {
+    let player_id: String
+    let game_date: String
 }
 
 // MARK: - Service
@@ -416,6 +437,13 @@ final class LocalDataService: ObservableObject {
         )
 
         let season = file.season ?? SportConfig.currentSeason
+        if let quarantined = file.quarantined_logs, !quarantined.isEmpty {
+            let invalidIDs = Set(quarantined.map { "\($0.player_id)_\($0.game_date)" })
+            let saved = (try? modelContext.fetch(FetchDescriptor<StoredGameLog>())) ?? []
+            for row in saved where invalidIDs.contains(row.logID) { modelContext.delete(row) }
+            try? modelContext.save()
+            logMemoryCache.removeAll()
+        }
         persistLogs(logs, defaultPlayerID: "", defaultSeason: season)
 
         if !bundledPlayers.isEmpty {
@@ -1404,6 +1432,38 @@ final class LocalDataService: ObservableObject {
         }
         syncLog("[persist] lineup rows: \(lineupRows)  players upserted: \(playersUpserted)")
 
+        // Retain roster injury evidence even when the schedule omits injury lists.
+        // An empty injuries array means no listed report, never confirmed healthy.
+        let rosterPlayers = (stats?.players ?? []).filter { $0.injuries != nil }
+        if !rosterPlayers.isEmpty {
+            let games = (try? ctx.fetch(FetchDescriptor<StoredGame>())) ?? []
+            let existing = (try? ctx.fetch(FetchDescriptor<StoredMissingPlayer>())) ?? []
+            for game in games {
+                for player in rosterPlayers where player.team == game.awayTeam || player.team == game.homeTeam {
+                    guard let name = player.name else { continue }
+                    let matching = existing.filter {
+                        $0.gameID == game.gameID && $0.name?.caseInsensitiveCompare(name) == .orderedSame
+                    }
+                    // Schedule-provided reports take precedence over roster supplements.
+                    if let rawGame = rawGames.first(where: { $0.game_id == game.gameID }),
+                       ((rawGame.missing_away_players ?? []) + (rawGame.missing_home_players ?? []))
+                        .contains(where: { $0.name?.caseInsensitiveCompare(name) == .orderedSame }) {
+                        continue
+                    }
+                    for row in matching { ctx.delete(row) }
+                    for injury in player.injuries ?? [] {
+                        let rawStatus = (injury.status ?? "UNKNOWN").uppercased()
+                        let status = ["DAY-TO-DAY", "DAY TO DAY"].contains(rawStatus) ? "QUESTIONABLE" : rawStatus
+                        ctx.insert(StoredMissingPlayer(
+                            gameID: game.gameID, name: name, status: status,
+                            reason: injury.summary ?? injury.report ?? injury.detail,
+                            isAway: player.team == game.awayTeam, syncedAt: now
+                        ))
+                    }
+                }
+            }
+        }
+
         // Save everything
         do {
             try ctx.save()
@@ -1831,6 +1891,18 @@ final class LocalDataService: ObservableObject {
             }
         }
 
+        let missingRows = (try? ctx.fetch(FetchDescriptor<StoredMissingPlayer>())) ?? []
+        for raw in games {
+            guard let gameID = raw.game_id else { continue }
+            for row in missingRows where row.gameID == gameID { ctx.delete(row) }
+            for (injury, isAway) in (raw.missing_away_players ?? []).map({ ($0, true) })
+                + (raw.missing_home_players ?? []).map({ ($0, false) }) {
+                ctx.insert(StoredMissingPlayer(
+                    gameID: gameID, name: injury.name, status: injury.status,
+                    reason: injury.reason, isAway: isAway, syncedAt: now
+                ))
+            }
+        }
         try? ctx.save()
         syncLog("[bundleImport] bundled games: \(inserted) inserted, \(updated) updated in place")
     }
@@ -2056,7 +2128,7 @@ final class LocalDataService: ObservableObject {
     ) async {
         async let lineupsTask  = fetchDataWithCache(from: lineupsURL, maxAge: 10 * 60, tag: "lineups")
         async let statsTask    = fetchDataWithCache(from: statsURL, maxAge: 6 * 60 * 60, tag: "stats")
-        async let rosterTask   = fetchDataWithCache(from: rosterURL, maxAge: 6 * 60 * 60, tag: "roster")
+        async let rosterTask   = fetchDataWithCache(from: rosterURL, maxAge: 5 * 60, tag: "roster")
         async let standTask    = fetchDataWithCache(from: standingsURL, maxAge: 20 * 60, tag: "standings")
         async let teamAdvTask  = fetchDataWithCache(from: teamAdvURL, maxAge: 30 * 60, tag: "team_advanced")
         async let playerAdvTask = fetchDataWithCache(from: playerAdvURL, maxAge: 30 * 60, tag: "player_advanced")
@@ -2089,7 +2161,7 @@ final class LocalDataService: ObservableObject {
            let rawStandings = try? JSONDecoder().decode(RawStandingsResponse.self, from: stndData) {
             var map: [String: StandingsEntry] = [:]
             for s in rawStandings.standings ?? [] {
-                guard let abbr = s.team_abbreviation, !abbr.isEmpty else { continue }
+                guard let abbr = s.team_abbreviation ?? s.abbr, !abbr.isEmpty else { continue }
                 map[abbr] = StandingsEntry(
                     abbr: abbr,
                     conference: s.conference ?? "",
@@ -2529,113 +2601,73 @@ final class LocalDataService: ObservableObject {
 
     private func persistLogs(_ rawLogs: [RawGameLog],
                              defaultPlayerID: String, defaultSeason: Int) {
-        let ctx    = modelContext
-        let now    = Date()
-        var newRowCount = 0
-        let cutoffStr = Self.isoDateString(
-            Calendar.current.date(byAdding: .day,
-                                  value: -Self.logRetentionDays, to: now) ?? now
-        )
-
-        // Load existing log IDs for this player to avoid re-inserting
-        let pid = defaultPlayerID
-        var existing: FetchDescriptor<StoredGameLog> {
-            var d = FetchDescriptor<StoredGameLog>(
-                predicate: #Predicate { $0.playerID == pid }
-            )
-            d.propertiesToFetch = [\.logID]
-            return d
-        }
-        let existingIDs = Set(
-            ((try? ctx.fetch(existing)) ?? []).map { $0.logID }
-        )
-
-        for r in rawLogs {
-            let resolvedPlayerID = r.player_id ?? defaultPlayerID
-            guard let date = r.game_date, !date.isEmpty,
-                  date >= cutoffStr,
-                  r.mp_seconds != nil || r.pts != nil else { continue }
-            let logID = "\(resolvedPlayerID)_\(date)"
-            guard !existingIDs.contains(logID) else { continue }   // already stored
-            ctx.insert(StoredGameLog(
-                logID: logID,
-                playerID: resolvedPlayerID,
-                season: r.season ?? defaultSeason,
-                gameDate: date,
-                team: r.team, opponent: r.opponent,
-                minutesSeconds: r.mp_seconds,
-                pts: r.pts, reb: r.reb, ast: r.ast,
-                threepm: r.three_p, ftm: r.ftm,
-                fga: r.fga, fta: r.fta,
-                stl: r.stl, blk: r.blk, tov: r.tov,
-                syncedAt: now
-            ))
-            newRowCount += 1
-        }
-        try? ctx.save()
-        // Invalidate the memory cache for this player so the next localLogs() call
-        // re-reads the freshly written rows from SwiftData.
-        logMemoryCache.removeValue(forKey: defaultPlayerID)
-        if newRowCount > 0 {
-            logsRevision &+= 1
-        }
+        persistLogBatches([defaultPlayerID: rawLogs], defaultSeason: defaultSeason)
     }
 
-    /// Persists a complete server batch with one SwiftData save and one published
-    /// invalidation. The old per-player save/revision loop caused WAL checkpoints
-    /// and full prediction recomputes hundreds of times during launch.
+    /// Upsert corrected observations as well as new games. Optional new fields
+    /// preserve older clients' stores and never turn unknown observations into zero.
     private func persistLogBatches(_ batches: [String: [RawGameLog]], defaultSeason: Int) {
         guard !batches.isEmpty else { return }
         let ctx = modelContext
         let now = Date()
-        let cutoffStr = Self.isoDateString(
+        let cutoff = Self.isoDateString(
             Calendar.current.date(byAdding: .day, value: -Self.logRetentionDays, to: now) ?? now
         )
-        let playerIDs = Set(batches.keys)
-        let storedLogs = (try? ctx.fetch(FetchDescriptor<StoredGameLog>())) ?? []
-        var existingIDs = Set(storedLogs.lazy
-            .filter { playerIDs.contains($0.playerID) }
-            .map(\.logID))
-        var changedPlayerIDs = Set<String>()
-
-        for (defaultPlayerID, rawLogs) in batches {
-            for row in rawLogs {
-                let playerID = row.player_id ?? defaultPlayerID
-                guard let date = row.game_date, !date.isEmpty,
-                      date >= cutoffStr,
-                      row.mp_seconds != nil || row.pts != nil else { continue }
-                let logID = "\(playerID)_\(date)"
-                guard existingIDs.insert(logID).inserted else { continue }
-                ctx.insert(StoredGameLog(
-                    logID: logID,
-                    playerID: playerID,
-                    season: row.season ?? defaultSeason,
-                    gameDate: date,
-                    team: row.team,
-                    opponent: row.opponent,
-                    minutesSeconds: row.mp_seconds,
-                    pts: row.pts,
-                    reb: row.reb,
-                    ast: row.ast,
-                    threepm: row.three_p,
-                    ftm: row.ftm,
-                    fga: row.fga,
-                    fta: row.fta,
-                    stl: row.stl,
-                    blk: row.blk,
-                    tov: row.tov,
-                    syncedAt: now
-                ))
-                changedPlayerIDs.insert(playerID)
+        var existing = Dictionary(
+            ((try? ctx.fetch(FetchDescriptor<StoredGameLog>())) ?? []).map { ($0.logID, $0) },
+            uniquingKeysWith: { first, _ in first }
+        )
+        var changed = Set<String>()
+        for (defaultPlayerID, rows) in batches {
+            for raw in rows {
+                let playerID = raw.player_id ?? defaultPlayerID
+                guard let date = raw.game_date, date >= cutoff,
+                      raw.mp_seconds != nil || raw.pts != nil else { continue }
+                let key = "\(playerID)_\(date)"
+                let stored: StoredGameLog
+                if let saved = existing[key] {
+                    // Conflicting exact games must not silently collapse onto one date.
+                    if let previousID = saved.gameID, let incomingID = raw.game_id, previousID != incomingID {
+                        continue
+                    }
+                    stored = saved
+                } else {
+                    stored = StoredGameLog(
+                        logID: key, playerID: playerID, season: raw.season ?? defaultSeason,
+                        gameDate: date, team: raw.team, opponent: raw.opponent,
+                        minutesSeconds: raw.mp_seconds, pts: raw.pts, reb: raw.reb, ast: raw.ast,
+                        threepm: raw.three_p, ftm: raw.ftm, fga: raw.fga, fta: raw.fta,
+                        stl: raw.stl, blk: raw.blk, tov: raw.tov, syncedAt: now
+                    )
+                    ctx.insert(stored)
+                    existing[key] = stored
+                }
+                stored.team = raw.team
+                stored.opponent = raw.opponent
+                stored.minutesSeconds = raw.mp_seconds
+                stored.pts = raw.pts
+                stored.reb = raw.reb
+                stored.ast = raw.ast
+                stored.threepm = raw.three_p
+                stored.ftm = raw.ftm
+                stored.fga = raw.fga
+                stored.fta = raw.fta
+                stored.stl = raw.stl
+                stored.blk = raw.blk
+                stored.tov = raw.tov
+                stored.gameID = raw.game_id ?? stored.gameID
+                stored.fieldGoalsMade = raw.fgm ?? stored.fieldGoalsMade
+                stored.threePointAttempts = raw.three_pa ?? stored.threePointAttempts
+                stored.offensiveRebounds = raw.oreb ?? stored.offensiveRebounds
+                stored.defensiveRebounds = raw.dreb ?? stored.defensiveRebounds
+                stored.syncedAt = now
+                changed.insert(playerID)
             }
         }
-
-        guard !changedPlayerIDs.isEmpty else { return }
+        guard !changed.isEmpty else { return }
         do {
             try ctx.save()
-            for playerID in changedPlayerIDs {
-                logMemoryCache.removeValue(forKey: playerID)
-            }
+            for playerID in changed { logMemoryCache.removeValue(forKey: playerID) }
             logsRevision &+= 1
         } catch {
             syncLog("[persistLogBatches] save failed: \(error.localizedDescription)")
@@ -2717,13 +2749,15 @@ final class LocalDataService: ObservableObject {
         let statKeys = ["PTS", "REB", "AST", "3PM", "FTM", "STL", "BLK"]
         struct Agg {
             var ratioWeightedSum: Double = 0
-            var apeWeightedSum: Double = 0
+            var absoluteErrorWeightedSum: Double = 0
             var sumW: Double = 0
             var count: Int = 0
         }
         var aggByStat = Dictionary(uniqueKeysWithValues: statKeys.map { ($0, Agg()) })
 
-        let samplePlayers = Array(players.prefix(120))
+        let activeIDs = Set(snapshot?.players.map(\.playerID) ?? [])
+        let samplePlayers = players.filter { activeIDs.isEmpty || activeIDs.contains($0.playerID) }
+            .sorted { $0.playerID < $1.playerID }
         for sp in samplePlayers {
             let logs = localLogs(playerID: sp.playerID)
             guard logs.count >= 14 else { continue }
@@ -2736,19 +2770,19 @@ final class LocalDataService: ObservableObject {
                 guard history.count >= 6 else { continue }
 
                 for stat in statKeys {
-                    let histVals = history.map { $0.value(for: stat) }.filter { $0 >= 0 }
+                    let histVals = history.compactMap { $0.observedValue(for: stat) }.filter { $0 >= 0 }
                     guard histVals.count >= 4 else { continue }
                     let pred = recencyWeightedAverage(histVals)
                     guard pred > 0 else { continue }
 
-                    let actual = target.value(for: stat)
+                    guard let actual = target.observedValue(for: stat) else { continue }
                     let ratio = actual / pred
-                    let ape = abs(actual - pred) / max(1.0, pred)
+                    let absoluteError = abs(actual - pred)
                     let w = exp(-Double(idx) * 0.30)
 
                     var agg = aggByStat[stat] ?? Agg()
                     agg.ratioWeightedSum += ratio * w
-                    agg.apeWeightedSum += ape * w
+                    agg.absoluteErrorWeightedSum += absoluteError * w
                     agg.sumW += w
                     agg.count += 1
                     aggByStat[stat] = agg
@@ -2764,7 +2798,7 @@ final class LocalDataService: ObservableObject {
         for stat in statKeys {
             guard let agg = aggByStat[stat], agg.sumW > 0, agg.count >= 20 else { continue }
             let rawBias = agg.ratioWeightedSum / agg.sumW
-            let rawMAE = agg.apeWeightedSum / agg.sumW
+            let rawMAE = agg.absoluteErrorWeightedSum / agg.sumW
             let strength = min(1.0, Double(agg.count) / 120.0)
             let shrunk = 1.0 + ((rawBias - 1.0) * strength * 0.9)
             let tuned = max(0.90, min(1.10, shrunk))

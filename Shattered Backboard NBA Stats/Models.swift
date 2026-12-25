@@ -94,6 +94,19 @@ struct ScheduleGame: Identifiable, Codable, Hashable {
         ScheduleGame.tipMinutesSinceMidnight(from: gameTime)
     }
 
+    /// Absolute tipoff uses this game's date, never the current day's clock.
+    var tipoffDate: Date? {
+        if let raw = gameTime {
+            let iso = ISO8601DateFormatter()
+            if let date = iso.date(from: raw) { return date }
+            if let date = Self.isoMinuteParser.date(from: raw) { return date }
+        }
+        guard let day = Self.isoDayParser.date(from: date), let minutes = tipTimeSortKey else { return nil }
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: SportConfig.appTimeZoneID) ?? .current
+        return calendar.date(byAdding: .minute, value: minutes, to: calendar.startOfDay(for: day))
+    }
+
     /// Consistent Phoenix-local, 12-hour display used throughout the schedule UI.
     /// Incoming values are normalized during sync; this also cleans older cached
     /// 24-hour strings and legacy MST/MDT labels.
@@ -684,6 +697,41 @@ struct GameLog: Identifiable {
     let stl: Double?
     let blk: Double?
     let tov: Double?
+    var gameID: String? = nil
+    var fieldGoalsMade: Double? = nil
+    var threePointAttempts: Double? = nil
+    var offensiveRebounds: Double? = nil
+    var defensiveRebounds: Double? = nil
+
+    /// Missing observations must remain missing in research and grading.
+    func observedValue(for key: String) -> Double? {
+        let parts: [Double?]
+        switch key {
+        case "PTS": parts = [pts]
+        case "REB": parts = [reb]
+        case "AST": parts = [ast]
+        case "3PM": parts = [threepm]
+        case "FTM": parts = [ftm]
+        case "STL": parts = [stl]
+        case "BLK": parts = [blk]
+        case "TOV": parts = [tov]
+        case "MIN": return minutesSeconds.map { $0 / 60 }
+        case "PR": parts = [pts, reb]
+        case "PA": parts = [pts, ast]
+        case "RA": parts = [reb, ast]
+        case "PRA": parts = [pts, reb, ast]
+        case "FPTS":
+            guard let pts, let reb, let ast, let stl, let blk, let tov else { return nil }
+            return pts + 1.2 * reb + 1.5 * ast + 3 * stl + 3 * blk - tov
+        case "DD", "TD":
+            guard let pts, let reb, let ast else { return nil }
+            let count = [pts, reb, ast].filter { $0 >= 10 }.count
+            return count >= (key == "DD" ? 2 : 3) ? 1 : 0
+        default: return nil
+        }
+        guard parts.allSatisfy({ $0?.isFinite == true }) else { return nil }
+        return parts.compactMap { $0 }.reduce(0, +)
+    }
 
     var min: Double { (minutesSeconds ?? 0) / 60.0 }
     var pra: Double { (pts ?? 0) + (reb ?? 0) + (ast ?? 0) }
