@@ -637,80 +637,90 @@
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401909097",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.062589,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401909098",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.044064,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401909099",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.043906,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401909100",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.073605,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401909101",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.043477,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401910187",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.072998,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401910188",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.052067,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401910189",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.064012,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401910190",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
-      "reservedUSD": 0.2,
-      "status": "reserved"
+      "reservedUSD": 0.073812,
+      "status": "completed"
     },
     {
       "batchID": "26fd2c81f9444fccb764ca79789ed03d",
+      "diagnostics": {
+        "endpoint": "/v1/responses",
+        "errorType": "ProviderFailure",
+        "gameID": "401910191",
+        "message": "Research interrupted or validation failed. Reserved attempt retained; no automatic paid retry.",
+        "paidCallsStarted": 1,
+        "providerCode": "unclassified",
+        "providerStatus": 429,
+        "stage": "generation"
+      },
       "fingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
       "gameID": "401910191",
       "reservedAt": "2026-12-25T00:08:23.593242+00:00",
       "reservedUSD": 0.2,
-      "status": "reserved"
+      "status": "unresolved"
     }
   ]
 }
