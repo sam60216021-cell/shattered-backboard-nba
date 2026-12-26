@@ -1,6 +1,6 @@
 {
   "graded": 273,
-  "last_updated": "2026-12-26T21:28:27.485870+00:00",
+  "last_updated": "2026-12-26T21:38:38.499274+00:00",
   "limitations": "Selected published picks only, not the entire slate. Unmatched results are unknown. Errors measure forecasts, not betting returns or calibrated success probabilities.",
   "predictions": [
     {
@@ -4924,6 +4924,226 @@
       "status": "unresolved"
     },
     {
+      "gameID": "401910202",
+      "model": "gpt-6-luna",
+      "playerID": "1641705",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 12.8,
+      "publishedAt": "2026-12-26T21:32:24.285848+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "REB",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910202",
+      "model": "gpt-6-luna",
+      "playerID": "1642264",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 7.3,
+      "publishedAt": "2026-12-26T21:32:24.285848+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "AST",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910202",
+      "model": "gpt-6-luna",
+      "playerID": "1630700",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 6.7,
+      "publishedAt": "2026-12-26T21:32:24.285848+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "AST",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910202",
+      "model": "gpt-6-luna",
+      "playerID": "1629638",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 20.3,
+      "publishedAt": "2026-12-26T21:32:24.285848+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910202",
+      "model": "gpt-6-luna",
+      "playerID": "1630577",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 2.2,
+      "publishedAt": "2026-12-26T21:32:24.285848+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "3PM",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910203",
+      "model": "gpt-6-luna",
+      "playerID": "3112335",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 9.8,
+      "publishedAt": "2026-12-26T21:33:35.219306+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "AST",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910203",
+      "model": "gpt-6-luna",
+      "playerID": "1629614",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 8.0,
+      "publishedAt": "2026-12-26T21:33:35.219306+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "AST",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910203",
+      "model": "gpt-6-luna",
+      "playerID": "1627750",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 26.0,
+      "publishedAt": "2026-12-26T21:33:35.219306+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910203",
+      "model": "gpt-6-luna",
+      "playerID": "1627783",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 19.5,
+      "publishedAt": "2026-12-26T21:33:35.219306+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910203",
+      "model": "gpt-6-luna",
+      "playerID": "1630174",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 18.5,
+      "publishedAt": "2026-12-26T21:33:35.219306+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910204",
+      "model": "gpt-6-luna",
+      "playerID": "203497",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 11.5,
+      "publishedAt": "2026-12-26T21:35:21.545529+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "REB",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910204",
+      "model": "gpt-6-luna",
+      "playerID": "1630163",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 7.5,
+      "publishedAt": "2026-12-26T21:35:21.545529+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "AST",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910204",
+      "model": "gpt-6-luna",
+      "playerID": "1630245",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 15.5,
+      "publishedAt": "2026-12-26T21:35:21.545529+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910204",
+      "model": "gpt-6-luna",
+      "playerID": "1641764",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 18.0,
+      "publishedAt": "2026-12-26T21:35:21.545529+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910204",
+      "model": "gpt-6-luna",
+      "playerID": "201939",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 26.0,
+      "publishedAt": "2026-12-26T21:35:21.545529+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910205",
+      "model": "gpt-6-luna",
+      "playerID": "1630178",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 23.5,
+      "publishedAt": "2026-12-26T21:37:09.575812+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910205",
+      "model": "gpt-6-luna",
+      "playerID": "1642845",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 4.2,
+      "publishedAt": "2026-12-26T21:37:09.575812+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "AST",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910205",
+      "model": "gpt-6-luna",
+      "playerID": "201572",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 12.5,
+      "publishedAt": "2026-12-26T21:37:09.575812+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910205",
+      "model": "gpt-6-luna",
+      "playerID": "5075626",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 5.0,
+      "publishedAt": "2026-12-26T21:37:09.575812+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "REB",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910205",
+      "model": "gpt-6-luna",
+      "playerID": "2544",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 6.0,
+      "publishedAt": "2026-12-26T21:37:09.575812+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "AST",
+      "status": "unresolved"
+    },
+    {
       "gameID": "401910201",
       "model": "gpt-6-luna",
       "playerID": "1630166",
@@ -4974,6 +5194,39 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 13.8,
       "publishedAt": "2026-12-26T21:28:12.122635+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "PTS",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910206",
+      "model": "gpt-6-luna",
+      "playerID": "1631117",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 11.6,
+      "publishedAt": "2026-12-26T21:38:23.533023+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "REB",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910206",
+      "model": "gpt-6-luna",
+      "playerID": "1642285",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 7.2,
+      "publishedAt": "2026-12-26T21:38:23.533023+00:00",
+      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "stat": "AST",
+      "status": "unresolved"
+    },
+    {
+      "gameID": "401910206",
+      "model": "gpt-6-luna",
+      "playerID": "1642907",
+      "policyVersion": "nba-researched-five-v4",
+      "projectedValue": 20.5,
+      "publishedAt": "2026-12-26T21:38:23.533023+00:00",
       "reason": "No unique exact player/game result; do not infer a DNP or a zero",
       "stat": "PTS",
       "status": "unresolved"
@@ -5035,5 +5288,5 @@
       "stat": "REB"
     }
   ],
-  "total": 353
+  "total": 376
 }
