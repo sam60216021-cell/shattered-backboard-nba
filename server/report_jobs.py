@@ -9,11 +9,12 @@ from datetime import datetime, timezone
 from fastapi import APIRouter, Header, HTTPException
 from pydantic import BaseModel, Field
 
-from basketball_reports import DATA, POLICY, build_packet, fingerprint, read
+from basketball_reports import DATA, POLICY, build_packet, fingerprint, read, completed_report
 from report_generation import generate, post, MODEL
 from chat_api import ProviderFailure
 from report_identity import verify_scheduler
 from research_evidence import REVISION as EVIDENCE_REVISION
+from recommendation_contract import REVISION as RECOMMENDATION_REVISION
 
 router = APIRouter()
 INSTANCE = uuid.uuid4().hex
@@ -35,7 +36,8 @@ class StartBatch(BaseModel):
 
 @router.get("/nba/reports/status")
 def status():
-    return {"policy": POLICY, "evidencePolicy": EVIDENCE_REVISION, "fingerprint": fingerprint(), "instance": INSTANCE,
+    return {"policy": POLICY, "recommendationPolicy": RECOMMENDATION_REVISION, "researchEngine": "ai_chat",
+            "evidencePolicy": EVIDENCE_REVISION, "fingerprint": fingerprint(), "instance": INSTANCE,
             "ready": bool(os.environ.get("OPENAI_API_KEY")), "storage": "git_published_bundle",
             "jobs": [{"batchID": key, "status": job["status"], "progress": job["progress"], "errors": job["errors"]} for key, job in JOBS.items()]}
 
@@ -103,7 +105,7 @@ def start(body: StartBatch, authorization: str = Header(default="")):
     # A committed reservation is required before any paid request. It survives restarts.
     if not claims or len(claims) > 15:
         raise HTTPException(409, "No valid durable reservation for this batch")
-    completed = {r.get("gameID") for r in read(DATA, "game_reports", {}).get("reports", []) if r.get("predictions")}
+    completed = {r.get("gameID") for r in read(DATA, "game_reports", {}).get("reports", []) if completed_report(r)}
     if any(c["gameID"] in completed for c in claims):
         raise HTTPException(409, "Completed reports already exist; no duplicate analysis")
     with LOCK:

@@ -123,20 +123,36 @@ All OpenAI analysis runs on the existing Render service, using its existing
 API key, chat token or deploy-hook secret is required. Automatic Render deployment
 from `main` must remain enabled, with one Uvicorn worker as configured.
 
-Reports contain up to **five ranked numerical plays total per game**, comparing
-both teams. The three stages are recent actual-stat analysis, independent native
-public research (up to four search calls), and structured numerical selection.
+Reports use **the same research engine, instructions, target-evaluation tools and
+selection standard as AI Chat**, rather than a separate forecast generator.
+They contain up to **five ranked whole-number targets per game**, comparing both
+teams. A number means at least that many: 7 assists is evaluated as reaching 7,
+not as a rounded 7.2-assist mean forecast. Every published target requires an
+exact target-tool evaluation and independently matching observations in the saved
+game snapshot. The shared conservative screen requires at least five measured
+last-10 observations with 70% clearing the target and at least three measured
+last-5 observations with 60% clearing it. These are screening rules, not calibrated
+probabilities; minutes, role and matchup can still justify rejecting a target.
+Weak or unevaluated targets are omitted, and a completed no-pick report is valid.
+Research uses the chat engine's existing tool and spending limits, including up
+to two native search actions by default. No paid retry is automatic.
 Inputs include last ten games, minutes, usage, roles, projected RotoWire starters,
 injuries, opponent positional observations, pace/efficiency, rest and game script.
 Missing data is disclosed. RotoWire numerical projections and NFL data are never
 used. No OVER/UNDER recommendations or sportsbook lines are produced. Detailed
-reasoning is stored on each prediction for the existing Chat review buttons.
+reasoning, target counts, assessment timestamp and evidence fingerprint are saved
+on each selection. Chat review passes that exact player/game/target and its
+original assessment time. A changed verdict must identify the correction or
+dated new evidence; chat must never agree solely for consistency. Older forecast
+reports are explicitly marked as requiring review, not silently reclassified as
+chat-approved targets. Existing paid reports and their audits are preserved.
 
 Completed reports are stored in `data/game_reports.json`. Exact supporting data
-and research responses are archived in `data/report_audit/`; original projections
+and chat research diagnostics are archived in `data/report_audit/`; original projections
 are retained in `data/report_history.json` before routine schedule turnover.
 Actual generation and last-update timestamps are recorded at completion, not at
-batch launch. `/nba/game_reports` returns only completed numerical reports, plus
+batch launch. `/nba/game_reports` returns completed target reports (including
+explicit no-pick results) and labeled earlier forecast reports, plus
 per-game status; opening a report never starts AI. `/nba/reports/status` exposes
 safe deployment/progress information and never exposes credentials.
 

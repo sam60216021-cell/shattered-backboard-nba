@@ -98,31 +98,47 @@ class BasketballReportTests(unittest.TestCase):
         saved = {"gameID": "g1", "predictions": [{"id": "p"}], "policyVersion": POLICY}
         self.assertEqual(preserve_ai_reports([{"gameID": "g1"}], [saved]), [saved])
 
-    def test_three_phase_research_and_actual_timestamp(self):
+    def test_report_uses_chat_research_and_exact_target_evaluation(self):
+        import chat_api
+        from recommendation_contract import REPORT_TASK
         calls = []
-        final = {"analysis": "Researched outlook", "predictions": [{"player_id": "1", "stat": "PTS", "value": 16.5,
-                 "rationale": "Recent minutes plus matchup support.", "source_urls": ["https://nba.com/report"]}]}
+        final = {"analysis": "Chat researched outlook", "predictions": [
+            {"player_id": "1", "stat": "PTS", "value": 16, "verdict": "supported",
+             "rationale": "Ten of ten and five of five observed games reached 16 points; minutes support the target.",
+             "source_urls": ["https://nba.com/report"]}]}
+        target = {"type": "function_call", "name": "evaluate_player_target", "call_id": "target",
+                  "arguments": json.dumps({"targets": [{"player_id": "1", "stat": "PTS", "target": 15.5, "direction": "OVER"}]})}
         def request(path, body):
             if path.endswith("input_tokens"):
-                self.assertLessEqual(set(body), {"model", "instructions", "input", "tools"})
                 return {"input_tokens": 1000}
-            calls.append(body)
-            output = [{"type": "message", "content": [{"type": "output_text", "text": json.dumps(final) if len(calls) == 3 else "Evidence reviewed"}]}]
-            if len(calls) == 2:
-                output.append({"type": "web_search_call", "status": "completed", "action": {"sources": [{"url": "https://nba.com/report"}]}})
-            return {"status": "completed", "output": output, "usage": {"input_tokens": 1000, "output_tokens": 100}}
+            calls.append(copy.deepcopy(body))
+            if len(calls) == 1:
+                output = [{"type": "web_search_call", "status": "completed", "action": {"type": "search", "sources": [{"url": "https://nba.com/report"}]}}, target]
+            else:
+                output = [{"type": "message", "content": [{"type": "output_text", "text": json.dumps(final)}]}]
+            return {"model": "gpt-6-luna", "status": "completed", "output": output,
+                    "usage": {"input_tokens": 1000, "output_tokens": 100}}
         packet = self.packet()
+        packet["players"][0]["last_10_games"] = [
+            {"game_date": f"2026-12-{day:02}", "pts": 20, "mp_seconds": 1800} for day in range(12, 2, -1)]
+        packet["players"][0]["baseline"]["PTS"] = {"value": 20, "observations": 10}
         packet["game"]["simulation"] = {"score": "MODEL_OUTPUT_SENTINEL"}
         packet["players"][0]["analyticsProjection"] = "MODEL_OUTPUT_SENTINEL"
-        report = generate(packet, request=request, clock=lambda: self.now+timedelta(seconds=35))
+        evaluated = {"player_id": "1", "stat": "PTS", "target": 15.5, "direction": "OVER",
+                     "last_10": {"games_available": 10, "observations": 10, "hits": 10},
+                     "last_5": {"games_available": 5, "observations": 5, "hits": 5}}
+        with patch.object(chat_api, "evaluate_target", return_value=evaluated):
+            report = generate(packet, request=request, clock=lambda: self.now+timedelta(seconds=35))
         self.assertNotIn("MODEL_OUTPUT_SENTINEL", json.dumps(calls))
-        self.assertEqual(report["evidencePolicy"], "independent-observations-v1")
-        self.assertEqual(len(calls), 3)
-        self.assertNotIn("tools", calls[0])
-        self.assertEqual(calls[1]["max_tool_calls"], 4)
-        self.assertEqual(calls[2]["text"]["format"]["type"], "json_schema")
-        self.assertEqual(report["generatedAt"], (self.now+timedelta(seconds=35)).isoformat())
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(calls[0]["instructions"], chat_api.INSTRUCTIONS + "\n" + REPORT_TASK)
+        self.assertTrue(any(tool.get("name") == "evaluate_player_target" for tool in calls[0]["tools"]))
+        self.assertEqual(calls[1]["text"]["format"]["type"], "json_schema")
+        self.assertEqual(report["researchEngine"], "ai_chat")
+        self.assertEqual(report["predictions"][0]["recommendationType"], "at_least")
+        self.assertEqual(report["predictions"][0]["target"], 16)
         self.assertEqual(report["completedWebSearches"], 1)
+        self.assertEqual(report["generatedAt"], (self.now+timedelta(seconds=35)).isoformat())
 
     def test_no_new_paid_call_after_tipoff(self):
         with self.assertRaises(ValueError):
@@ -134,8 +150,10 @@ class BasketballReportTests(unittest.TestCase):
         def request(path, body):
             paths.append(path)
             return {}
-        with self.assertRaises(ValueError):
+        from report_generation import ResearchFailure
+        with self.assertRaises(ResearchFailure) as error:
             generate(self.packet(), request=request, clock=lambda: self.now)
+        self.assertEqual(error.exception.details["paidCallsStarted"], 0)
         self.assertEqual(paths, ["responses/input_tokens"])
 
 

@@ -8,8 +8,10 @@ private struct PublishedReportAccuracy: Decodable {
 }
 
 private struct PublishedReportStatSummary: Decodable, Identifiable {
-    var id: String { stat }
+    var id: String { stat + (measurementType ?? "forecast") }
     let stat: String
+    let measurementType: String?
+    let targetsReached: Int?
     let graded: Int
     let meanAbsoluteError: Double
     let baselineMeanAbsoluteError: Double?
@@ -28,7 +30,7 @@ struct PublishedReportAccuracySection: View {
             if let accuracy {
                 Text("\(accuracy.graded) of \(accuracy.total) published picks matched to verified pregame results.")
                     .font(.subheadline)
-                Text("Average error is measured in each stat's units. Lower is better. Unmatched outcomes are excluded.")
+                Text("Forecasts show average error; lower is better. Targets show how often the listed milestone was reached. Unmatched outcomes are excluded.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 ForEach(accuracy.summaries) { summary in
@@ -91,8 +93,13 @@ private struct PublishedReportStatRow: View {
         VStack(alignment: .leading, spacing: 4) {
             Text("\(summary.stat) · \(summary.graded) results")
                 .font(.subheadline.bold())
-            Text("AI mean error: \(summary.meanAbsoluteError, format: .number.precision(.fractionLength(2)))")
-                .font(.caption)
+            if summary.measurementType == "milestone", let reached = summary.targetsReached {
+                Text("Targets reached: \(reached) of \(summary.graded)")
+                    .font(.caption)
+            } else {
+                Text("Forecast mean error: \(summary.meanAbsoluteError, format: .number.precision(.fractionLength(2)))")
+                    .font(.caption)
+            }
             if let baseline = summary.baselineMeanAbsoluteError,
                let paired = summary.pairedModelMeanAbsoluteError {
                 Text("Matched comparison — AI: \(paired, format: .number.precision(.fractionLength(2))); recent-average baseline: \(baseline, format: .number.precision(.fractionLength(2)))")

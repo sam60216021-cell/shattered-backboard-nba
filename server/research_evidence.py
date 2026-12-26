@@ -2,7 +2,7 @@
 import re
 
 REVISION = "independent-observations-v1"
-CONTEXT_FIELDS = {"games", "lineups", "coverage", "now", "timezone", "slateDate"}
+CONTEXT_FIELDS = {"games", "lineups", "coverage", "now", "timezone", "slateDate", "report_packet"}
 PLAYER_FIELDS = {"id", "name", "team", "game", "samples", "latestLog", "availability",
                  "minutes", "stats", "matchup", "logs", "injuries", "position"}
 MODEL_FIELDS = {"props", "player_props", "playerprops", "stored_props", "over_pct", "under_pct",

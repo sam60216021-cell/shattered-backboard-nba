@@ -98,8 +98,10 @@ def index_head():
 
 @app.get("/health")
 def health():
+    from recommendation_contract import REVISION as RECOMMENDATION_REVISION
     return {"status": "ok", "manifest": (DATA / "manifest.json").exists(),
-            "chat_revision": "independent-observations-v1", "chat_storage": "ephemeral"}
+            "chat_revision": "independent-observations-v1", "recommendation_policy": RECOMMENDATION_REVISION,
+            "report_engine": "ai_chat", "chat_storage": "ephemeral"}
 
 
 @app.head("/health", status_code=200)
@@ -126,7 +128,14 @@ def game_reports(game_ids: Optional[str] = Query(default=None)):
     """Return already-published, durable reports only; this endpoint never runs AI."""
     payload = load_json("game_reports.json", '{"reports": []}')
     # Empty deterministic placeholders are pending work, never completed reports.
-    reports = [r for r in payload.get("reports", []) if r.get("predictions")]
+    from basketball_reports import completed_report
+    from recommendation_contract import REVISION as RECOMMENDATION_REVISION
+    reports = [dict(r) for r in payload.get("reports", []) if completed_report(r)]
+    for report in reports:
+        if report.get("recommendationPolicy") != RECOMMENDATION_REVISION:
+            report["reviewRequired"] = True
+            report["analysis"] = ("Earlier forecast report: these numbers were not validated as at-least picks by the current AI Chat policy. Review the exact target in AI Chat before using it.\n\n"
+                                  + report.get("analysis", ""))
     wanted = {value.strip() for value in (game_ids or "").split(",") if value.strip()}
     if wanted:
         reports = [report for report in reports if str(report.get("game_id") or report.get("gameID") or "") in wanted]

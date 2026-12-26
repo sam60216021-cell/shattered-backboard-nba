@@ -13,7 +13,7 @@ import logging
 import math
 import tempfile
 import uuid
-from typing import Optional
+from typing import Optional, Literal
 import re
 from urllib.error import HTTPError, URLError
 from contextlib import contextmanager
@@ -21,6 +21,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlsplit, quote
 from datetime import datetime, timezone
 from research_evidence import IndependentDataAccess, player_evidence, context_evidence, REVISION as EVIDENCE_REVISION
+from recommendation_contract import REPORT_SCHEMA, REPORT_TASK, explicit_targets, REVISION as RECOMMENDATION_REVISION
 from fastapi import APIRouter, Header, HTTPException, Query
 from pydantic import BaseModel, Field
 
@@ -191,6 +192,15 @@ threshold: the target tool uses strict OVER, so test a milestone of N with
 direction OVER and target N minus 0.5. For example, test 3 assists using 2.5
 internally, then display only 3 assists. Do not round observed averages or source
 statistics to integers; only the recommendation target uses this presentation.
+Reports and chat use the same milestone meaning and research standard. A forecast
+of 7.2 assists is not evidence that 7 assists is a good pick. For any question
+about a specific player and number, evaluate that exact milestone with
+evaluate_player_target and discuss its observed hits/misses, role, availability
+and main risks. Do not silently switch to evaluating the mean forecast.
+When reviewing a published pick, state whether you support, change or reject
+that exact target. If your verdict changes, identify the dated new evidence or
+the specific correction in the earlier assessment. Do not claim new information
+when none was retrieved, and do not defend a weak pick merely for agreement.
 Include hit rates or detailed statistical breakdowns when the user asks for them.
 Never include app model projection values. A rate is historical, not a calibrated
 probability. Do not invent missing targets or statistics.
@@ -300,6 +310,7 @@ class Analysis(BaseModel):
     web: bool = True
     context: dict
     include_analytics: bool = False
+    output_mode: Literal["chat", "game_report"] = "chat"
     messages: list[dict] = Field(max_length=8)
 
 def authorize(token, require_openai=True):
@@ -377,7 +388,8 @@ TOOLS.append(function("query_nba_data", "Batch up to four targeted queries for s
                       {"queries": {"type": "array", "minItems": 1, "maxItems": 4,
                                    "items": {"type": "object", "properties": _data_properties,
                                              "required": list(_data_properties), "additionalProperties": False}}}, ["queries"]))
-from research_targets import STAT_FIELDS, evaluate_target
+from research_targets import STAT_FIELDS, evaluate_target, TARGET_POLICY
+INSTRUCTIONS += "\n" + TARGET_POLICY
 _target_properties = {"player_id": {"type": "string"}, "stat": {"type": "string", "enum": list(STAT_FIELDS)},
                        "target": {"type": "number", "minimum": 0},
                        "direction": {"type": "string", "enum": ["OVER", "UNDER"]}}
@@ -441,7 +453,8 @@ def usage_cost(usage, model):
     return (regular * rate + read * read_rate + (write-long_write)*rate*1.25 +
             long_write*rate*2.5 + usage["output_tokens"]*output_rate)/1_000_000
 
-def run_analysis(a):
+def run_analysis(a, provider=None):
+    post_openai = provider if provider is not None else globals()["post_openai"]
     started = time.monotonic()
     trace_id = uuid.uuid4().hex
     diagnostics = []
@@ -451,6 +464,8 @@ def run_analysis(a):
         log.warning("analysis=%s", compact(row))
     limits = analysis_settings()
     output_allowance = limits["NBA_CHAT_MAX_OUTPUT_TOKENS"]
+    if a.output_mode == "game_report":
+        output_allowance = min(output_allowance, 12000)
     model_calls = limits["NBA_CHAT_MAX_MODEL_CALLS"]
     data_calls = limits["NBA_CHAT_MAX_DATA_TOOL_CALLS"]
     researched_ids = set()
@@ -483,9 +498,22 @@ def run_analysis(a):
     data_access = DataAccess(a.context.get("data_records", {}))
     if not a.include_analytics:
         data_access = IndependentDataAccess(data_access)
+    requested_assessments = []
+    if a.output_mode == "chat" and a.messages:
+        # Free deterministic evidence for an unambiguous named target is supplied
+        # before the first model call, even if the model omits a target-tool call.
+        directory = DataAccess(a.context.get("data_records", {})).players()
+        for target in explicit_targets(a.messages[-1]["content"], directory):
+            assessment = evaluate_target(data_access, **target)
+            if "error" not in assessment:
+                requested_assessments.append(assessment)
+                database_queries += 1
+                researched_ids.add(target["player_id"])
     overview = ({k: v for k, v in a.context.items() if k not in {"players", "data_records"}}
                 if a.include_analytics else context_evidence(a.context))
     overview["evidenceMode"] = "explicit_model_comparison" if a.include_analytics else EVIDENCE_REVISION
+    if requested_assessments:
+        overview["requestedTargetAssessments"] = requested_assessments
     overview["serverTimeUTC"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     overview["dataAccess"] = {"tool": "query_nba_data", "appRecords": len(data_access.records),
                               "scope": ("All server players and historical logs, paginated; app-only projections require sync. Ask coverage for missing feeds."
@@ -534,10 +562,12 @@ def run_analysis(a):
             conversation.append({"role": "user", "content": "Tool limit reached for this request. Answer the current user question using available evidence and label unresolved checks. Give picks only if the current question asks for them."})
         body = {"model": a.model, "store": False, "service_tier": "default",
                 "prompt_cache_options": {"mode": "explicit"},
-                "instructions": INSTRUCTIONS, "input": conversation,
+                "instructions": INSTRUCTIONS + ("\n" + REPORT_TASK if a.output_mode == "game_report" else ""), "input": conversation,
                 "max_output_tokens": output_allowance if a.model == "gpt-6-luna" else min(2500, 8000-output_total),
                 "parallel_tool_calls": False, "tools": tools,
                 "include": ["reasoning.encrypted_content", "web_search_call.action.sources"]}
+        if a.output_mode == "game_report":
+            body["text"] = {"format": {"type": "json_schema", "name": "chat_game_report", "strict": True, "schema": REPORT_SCHEMA}}
         if any(t["type"] == "web_search" for t in tools):
             body["max_tool_calls"] = 1
             # An enabled app toggle promises an attempted live check. Without a
@@ -705,7 +735,7 @@ def run_analysis(a):
             break
         functions = [item for item in output if item.get("type") == "function_call"]
         if not functions:
-            text = cited_text(output, bool(sources))
+            text = cited_text(output, bool(sources) and a.output_mode != "game_report")
             stop_reason = "completed" if text else "empty_response"
             if not text:
                 notes.append("OpenAI returned completed status without a final message or executable tool call. No automatic retry.")
@@ -772,9 +802,9 @@ def run_analysis(a):
         text = f"Analysis stopped: {stop_reason}. No final predictions were produced. No automatic retry."
     if stop_reason != "completed":
         notes.append("Diagnostic reference: " + trace_id)
-    if not sources:
+    if not sources and a.output_mode != "game_report":
         text += "\n\nNo live web evidence was retrieved in this analysis. Current injuries and player availability remain unverified by web research."
-    else:
+    elif sources and a.output_mode != "game_report":
         text += "\n\nSources retrieved: " + max(source["retrieved_at"] for source in sources.values()) + "."
     event("research_coverage", candidates_supplied=len(players), player_records_retrieved=len(researched_ids), database_queries=database_queries, successful_searches=successful_searches,
           targets_evaluated=len(evaluated_targets), target_players_evaluated=len({t["player_id"] for t in evaluated_targets}))
@@ -784,6 +814,7 @@ def run_analysis(a):
           remaining_budget=max(0, a.budget-spent))
     return {"text": text, "notes": notes, "model": a.model,
             "evidence_mode": "explicit_model_comparison" if a.include_analytics else EVIDENCE_REVISION,
+            "recommendation_policy": RECOMMENDATION_REVISION,
             "research_coverage": {"candidates_supplied": len(players), "player_ids_retrieved": sorted(researched_ids), "database_queries": database_queries, "successful_searches": successful_searches,
                                   "evaluated_targets": evaluated_targets, "candidates_omitted_by_client": overview["omittedCandidates"]}, "input_tokens": input_total,
             "output_tokens": output_total, "searches": searches, "successful_searches": successful_searches, "tool_calls": calls,

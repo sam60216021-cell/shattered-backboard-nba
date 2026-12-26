@@ -39,7 +39,8 @@ def grade(data):
             seen.add(identity)
             row = {"gameID": gid, "playerID": pid, "stat": stat, "publishedAt": report.get("publishedAt"),
                    "model": report.get("model"), "policyVersion": report.get("policyVersion"),
-                   "projectedValue": pick.get("projectedValue"), "status": "unresolved"}
+                   "projectedValue": pick.get("projectedValue"), "status": "unresolved",
+                   "measurementType": "milestone" if pick.get("recommendationType") == "at_least" else "forecast"}
             observations = [r for r in logs.get(pid, []) if str(r.get("game_id")) == gid]
             fields = FIELDS.get(stat, ())
             prediction = finite(pick.get("projectedValue"))
@@ -52,18 +53,21 @@ def grade(data):
             else:
                 actual = sum(observations[0][f] for f in fields)
                 row.update(status="graded", actualValue=actual, absoluteError=abs(prediction - actual), signedError=prediction - actual)
+                if row["measurementType"] == "milestone":
+                    row.update(target=pick.get("target", prediction), reachedTarget=actual >= pick.get("target", prediction))
                 baseline = finite(pick.get("baseline", {}).get("value"))
-                if baseline is not None:
+                if baseline is not None and row["measurementType"] == "forecast":
                     row.update(baselineValue=baseline, baselineAbsoluteError=abs(baseline - actual))
             results.append(row)
     grouped = defaultdict(list)
     for row in results:
         if row["status"] == "graded":
-            grouped[row["stat"]].append(row)
+            grouped[(row["stat"], row["measurementType"])].append(row)
     summaries = []
-    for stat, rows in sorted(grouped.items()):
+    for (stat, measurement_type), rows in sorted(grouped.items()):
         paired = [r for r in rows if "baselineAbsoluteError" in r]
-        summaries.append({"stat": stat, "graded": len(rows),
+        summaries.append({"stat": stat, "measurementType": measurement_type, "graded": len(rows),
+                          "targetsReached": sum(r.get("reachedTarget", False) for r in rows) if measurement_type == "milestone" else None,
                           "meanAbsoluteError": sum(r["absoluteError"] for r in rows) / len(rows),
                           "bias": sum(r["signedError"] for r in rows) / len(rows),
                           "baselineComparisons": len(paired),

@@ -14,7 +14,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from basketball_reports import DATA, POLICY, eligible, fingerprint, read
+from basketball_reports import DATA, POLICY, eligible, fingerprint, read, completed_report
 from report_generation import BUDGET
 from report_identity import AUDIENCE
 from update_server import refresh_manifest, write_json
@@ -95,7 +95,7 @@ def main():
     if not readiness.get("ready"):
         raise RuntimeError("Render provider readiness failed before any new report reservation")
     reports = read(DATA, "game_reports", {}).get("reports", [])
-    completed = {r["gameID"] for r in reports if r.get("predictions")}
+    completed = {r["gameID"] for r in reports if completed_report(r)}
     claims = read(DATA, "report_claims", {}).get("claims", [])
     attempted = attempted_game_ids(claims)
     # Durable rolling-day reservations, independent of Render's temporary disk.
