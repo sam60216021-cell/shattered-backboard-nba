@@ -37,8 +37,8 @@
       "sha256": "2c9cee1c9b8db4dacc3f93ce3959614392e5f95a860367d600ce3d4331d4d2c6"
     },
     "report_claims": {
-      "bytes": 30462,
-      "sha256": "f69452af0cda3f02741571ed99f1ee9db71cb22ff131ea5c55f33d084c1ac6c1"
+      "bytes": 33392,
+      "sha256": "36ccf6bca2ed501e0da7b7ad2d00a2addb402f7a029c8dffa2adef28136b0bea"
     },
     "report_history": {
       "bytes": 991469,
@@ -73,7 +73,7 @@
       "sha256": "1e99e0d137411b431f0a22db8cb590e7cb70d2620cd1cdbe8d462632acf29f4b"
     }
   },
-  "generated_at": "2026-12-26T21:09:41.362761+00:00",
+  "generated_at": "2026-12-26T21:10:46.678681+00:00",
   "schema_version": 3,
   "season": 2027,
   "source": "desktop-nba-updater"
