@@ -55,13 +55,44 @@ REPORT_SCHEMA = {
         }},
     },
 }
+RESEARCH_EVALUATION_SCHEMA = {
+    "type": "object", "additionalProperties": False,
+    "required": ["stat", "projection", "target", "verdict", "analysis", "evidence", "uncertainties", "rejection_reason", "source_urls"],
+    "properties": {
+        "stat": REPORT_SCHEMA["properties"]["predictions"]["items"]["properties"]["stat"],
+        "projection": {"type": ["number", "null"], "minimum": 0, "maximum": 150},
+        "target": {"type": ["integer", "null"], "minimum": 1, "maximum": 150},
+        "verdict": REPORT_SCHEMA["properties"]["predictions"]["items"]["properties"]["verdict"],
+        "analysis": {"type": "string"},
+        "evidence": {"type": "array", "items": {"type": "string"}},
+        "uncertainties": {"type": "array", "items": {"type": "string"}},
+        "rejection_reason": {"type": ["string", "null"]},
+        "source_urls": {"type": "array", "items": {"type": "string"}},
+    },
+}
+REPORT_SCHEMA["required"].append("research")
+REPORT_SCHEMA["properties"]["research"] = {
+    "type": "array", "items": {
+        "type": "object", "additionalProperties": False,
+        "required": ["player_id", "analysis", "evaluations"],
+        "properties": {"player_id": {"type": "string"}, "analysis": {"type": "string"},
+                       "evaluations": {"type": "array", "items": RESEARCH_EVALUATION_SCHEMA}},
+    },
+}
 REPORT_TASK = """Write a game report using the same research and selection standard as a direct chat question asking whether each exact target is a good pick.
-Choose up to five strongest supported player/stat targets across both teams; do not force a quota.
+Research beyond five players across both teams. The five-player limit is ONLY for the compact overview, never the research pool or evaluated statistics.
+Screen every supplied player, then investigate meaningful statistics and alternative targets using the same tools. Save every researched player and every evaluated statistic, including rejected candidates, in research; there is no five-item cap on research.
+Choose up to five strongest supported targets from DISTINCT players for predictions, ordered by strength; do not force a quota.
+Keep overview analysis and each overview rationale concise (one or two evidence-based sentences). Detailed analysis belongs in research.
+For each research evaluation save a separately reasoned projection (null if not defensible), the exact assessed target (null if none), verdict, analytical explanation, supporting evidence, uncertainties, rejection_reason for avoid/insufficient_evidence, and source URLs.
+Projections are AI assessments of expected production, not recommended at-least targets. Explain how minutes, availability, role, matchup and variability affect the number. Repeating statistical averages is not analysis; use null rather than copying an average as a projection.
+Do not invent evaluations, evidence or rejection reasons. If a player or statistic cannot be assessed within available evidence/budget, explicitly record insufficient_evidence and why. Do not claim exhaustive research beyond the saved coverage.
 Every number is a whole-number at-least milestone, not a mean forecast: 7 assists means 7 or more.
 Before including a pick, call evaluate_player_target for that player's stat with direction OVER and target N minus 0.5.
 Use the tool's observed last-10 and last-5 hits, sample sizes and misses, plus availability, minutes, role, volatility and matchup.
 A high average alone does not establish a reliable milestone. Do not round a mean up into a recommendation.
-Only supported or explicitly conditional selections belong in the published list; omit avoid and insufficient_evidence candidates.
+Only supported or explicitly conditional selections belong in the overview; retain avoid and insufficient_evidence candidates with their specific rejection reasons in research.
+Every overview selection must match a research evaluation's exact target and verdict; never recommend a target rejected in research.
 Give each target the same verdict you would give if it were asked about alone in chat. Include the measured target evidence and the main risk in its rationale.
 Use the supplied game ID, canonical player IDs and source timestamps. Return the required JSON without prose outside it.
 """

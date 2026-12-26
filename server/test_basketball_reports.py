@@ -106,6 +106,12 @@ class BasketballReportTests(unittest.TestCase):
             {"player_id": "1", "stat": "PTS", "value": 16, "verdict": "supported",
              "rationale": "Ten of ten and five of five observed games reached 16 points; minutes support the target.",
              "source_urls": ["https://nba.com/report"]}]}
+        final["research"] = [{"player_id": "1", "analysis": "Stable role and available recent observations.",
+                              "evaluations": [{"stat": "PTS", "projection": 19, "target": 16,
+                                               "verdict": "supported", "analysis": "Stable minutes support the measured target, with scoring variability remaining.",
+                                               "evidence": ["Ten observed games reached 16 points."],
+                                               "uncertainties": ["Game script can shorten minutes."],
+                                               "rejection_reason": None, "source_urls": ["https://nba.com/report"]}]}]
         target = {"type": "function_call", "name": "evaluate_player_target", "call_id": "target",
                   "arguments": json.dumps({"targets": [{"player_id": "1", "stat": "PTS", "target": 15.5, "direction": "OVER"}]})}
         def request(path, body):

@@ -66,13 +66,13 @@ def save_reports(reports):
     archived = {(r.get("gameID"), r.get("publishedAt")) for r in history}
     for report in reports:
         old = current.get(report["gameID"])
-        if old and old.get("predictions") and old != report and (old.get("gameID"), old.get("publishedAt")) not in archived:
+        if old and completed_report(old) and old != report and (old.get("gameID"), old.get("publishedAt")) not in archived:
             history.append(old)
         # Store the full research audit separately; app endpoint stays compact.
         audit = DATA / "report_audit" / (report["gameID"] + ".json")
         audit.parent.mkdir(parents=True, exist_ok=True)
         write_json(audit, report)
-        current[report["gameID"]] = {k: v for k, v in report.items() if k not in ("researchResponses", "supportingData")}
+        current[report["gameID"]] = {k: v for k, v in report.items() if k not in ("researchResponses", "supportingData", "fullResearch")}
     write_json(path, {"reports": list(current.values())})
     if history:
         write_json(DATA / "report_history.json", {"reports": history})
@@ -161,7 +161,7 @@ def main():
         else:
             raise RuntimeError("Report batch timed out; reservations retained")
     finally:
-        saved = {r["gameID"]: r for r in read(DATA, "game_reports", {}).get("reports", []) if r.get("predictions")}
+        saved = {r["gameID"]: r for r in read(DATA, "game_reports", {}).get("reports", []) if completed_report(r)}
         failures = {e["gameID"]: e for e in (result or {}).get("errors", [])}
         skipped = set((result or {}).get("skippedGameIDs", []))
         for c in additions:

@@ -131,7 +131,7 @@ def sync_records(value: SyncBatch, x_chat_token: Optional[str] = Header(default=
 
 
 class DataQuery(BaseModel):
-    kind: Literal["coverage", "players", "player", "history", "matchup", "team", "projections", "game_details", "play_by_play", "substitutions", "injuries", "accuracy"]
+    kind: Literal["coverage", "players", "player", "history", "matchup", "team", "projections", "game_details", "play_by_play", "substitutions", "injuries", "accuracy", "saved_research"]
     player_id: Optional[str] = Field(default=None, max_length=80)
     search: Optional[str] = Field(default=None, max_length=120)
     team: Optional[str] = Field(default=None, max_length=12)
@@ -235,6 +235,9 @@ class DataAccess:
             q = DataQuery(**q)
         if q.kind == "coverage":
             return self.coverage()
+        if q.kind == "saved_research":
+            from saved_research import query_saved_research
+            return query_saved_research(q, DATA)
         if q.kind == "accuracy":
             payload = feed("report_accuracy")
             rows = [r for r in payload.get("predictions", [])

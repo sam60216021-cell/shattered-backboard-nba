@@ -48,6 +48,10 @@ class IndependentDataAccess:
         if args.get("kind") == "projections":
             return {"error": "App model outputs are excluded from independent research. Use observations, history and team/matchup evidence instead."}
         result = self.underlying.query(query)
+        if args.get("kind") == "saved_research":
+            # Trusted server-authored assessments, explicitly labeled as opinions.
+            # Keep their projections intact for review; app model outputs remain blocked.
+            return result
         result = observations(result)
         if args.get("kind") == "matchup":
             for row in result.get("rows", []):

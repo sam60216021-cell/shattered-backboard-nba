@@ -130,7 +130,8 @@ def game_reports(game_ids: Optional[str] = Query(default=None)):
     # Empty deterministic placeholders are pending work, never completed reports.
     from basketball_reports import completed_report
     from recommendation_contract import REVISION as RECOMMENDATION_REVISION
-    reports = [dict(r) for r in payload.get("reports", []) if completed_report(r)]
+    reports = [{k: v for k, v in r.items() if k not in ("fullResearch", "supportingData", "researchResponses")}
+               for r in payload.get("reports", []) if completed_report(r)]
     for report in reports:
         if report.get("recommendationPolicy") != RECOMMENDATION_REVISION:
             report["reviewRequired"] = True
@@ -148,6 +149,19 @@ def game_reports(game_ids: Optional[str] = Query(default=None)):
     if wanted:
         statuses = {gid: state for gid, state in statuses.items() if gid in wanted}
     return {"reports": reports, "statuses": statuses, "storage": "published_bundle", "generation": "data_update_triggered"}
+
+
+@app.get("/nba/game_reports/{game_id}/research")
+def full_game_research(game_id: str):
+    """Read the saved full report. Deliberately no generation fallback or AI calls."""
+    from saved_research import read_research
+    try:
+        result = read_research(game_id, DATA)
+    except (OSError, ValueError):
+        raise HTTPException(503, "Saved research could not be read; no new research was started") from None
+    if result is None:
+        raise HTTPException(404, "No saved full research is available for this game")
+    return result
 
 
 @app.get("/nba/standings")

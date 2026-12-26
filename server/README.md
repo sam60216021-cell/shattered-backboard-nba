@@ -156,6 +156,35 @@ explicit no-pick results) and labeled earlier forecast reports, plus
 per-game status; opening a report never starts AI. `/nba/reports/status` exposes
 safe deployment/progress information and never exposes credentials.
 
+The five-player cap applies only to the compact overview. The same Chat engine
+screens the supplied pool and saves all authored player/stat assessments,
+separately reasoned projections (or null when unsupported), exact targets,
+supporting evidence, uncertainty and rejected candidates with reasons in the
+audit's `fullResearch` record. It also retains all target-tool results and the
+generation-time source observations. Unassessed coverage and source-screened
+exclusions are explicit; no quota or statistical-average substitution is allowed.
+Overview selections must agree with the exact target/verdict in full research.
+Existing per-game research budgets and tool limits still apply; removing the
+five-player cap does not promise exhaustive assessment of every possible statistic.
+
+`GET /nba/game_reports/{game_id}/research` reads this saved audit only. Missing
+records return 404 and corrupt records return 503; neither path generates or
+retries AI. Schedule keeps at most five overview rows and opens **View Full
+Research** in a separate sheet, caching successful reads locally. Older audits
+expose their original forecasts, evidence and authored research notes with an
+explicit incomplete-coverage label, without manufacturing rejection histories.
+Provider reasoning/encrypted response fields are never returned by this route.
+
+Chat's established `query_nba_data` tool accepts `kind: saved_research`, with
+player/game filters and pagination. Saved AI assessments are explicitly labeled
+as earlier opinions, not observed facts or app analytical predictions. Named
+target reviews also receive relevant saved assessments before generation.
+Chat still verifies current evidence independently and explains changed advice.
+Reading saved reports invokes no AI/search endpoint; a requested new Chat
+analysis continues to use the normal Chat allowance. New generation runs may
+spend more of their existing allowance on the broader record, without changing
+the configured budget or starting another research engine.
+
 Before starting work, the workflow commits `data/report_claims.json` reservations.
 This prevents repeated spending across free-tier restarts. It waits for matching
 server code, source-data fingerprint and deployed reservations before one POST.

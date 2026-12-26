@@ -16,6 +16,7 @@ on:
       - 'server/basketball_reports.py'
       - 'server/report_generation.py'
       - 'server/recommendation_contract.py'
+      - 'server/saved_research.py'
       - 'server/chat_api.py'
       - 'server/research_targets.py'
       - 'server/research_evidence.py'

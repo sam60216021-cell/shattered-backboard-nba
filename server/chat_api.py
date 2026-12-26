@@ -390,6 +390,7 @@ TOOLS.append(function("query_nba_data", "Batch up to four targeted queries for s
                                              "required": list(_data_properties), "additionalProperties": False}}}, ["queries"]))
 from research_targets import STAT_FIELDS, evaluate_target, TARGET_POLICY
 INSTRUCTIONS += "\n" + TARGET_POLICY
+INSTRUCTIONS += """\nWhen reviewing a player's projected numbers or a report target, use query_nba_data kind saved_research with player_id and game_id when known. These are saved AI assessments, not app-model predictions or observed facts. Read the original projection, target, evidence, uncertainties and rejection reasons before giving a review. Preserve the existing independent evaluation standard and verify current observations. Explain any correction or dated new evidence when changing a saved verdict; do not agree merely for consistency. A missing/legacy record is not new research and must not be regenerated automatically. Saved retrieval is free of AI/search charges; the user's requested chat analysis still has its normal model cost.\n"""
 _target_properties = {"player_id": {"type": "string"}, "stat": {"type": "string", "enum": list(STAT_FIELDS)},
                        "target": {"type": "number", "minimum": 0},
                        "direction": {"type": "string", "enum": ["OVER", "UNDER"]}}
@@ -470,6 +471,7 @@ def run_analysis(a, provider=None):
     data_calls = limits["NBA_CHAT_MAX_DATA_TOOL_CALLS"]
     researched_ids = set()
     evaluated_targets = []
+    tool_evidence = []
     database_queries = 0
     context_limit = MODEL_CONTEXT_LIMITS[a.model]
     research_limits = search_settings()
@@ -514,6 +516,12 @@ def run_analysis(a, provider=None):
     overview["evidenceMode"] = "explicit_model_comparison" if a.include_analytics else EVIDENCE_REVISION
     if requested_assessments:
         overview["requestedTargetAssessments"] = requested_assessments
+        saved_rows = []
+        for pid in sorted({str(v["player_id"]) for v in requested_assessments}):
+            saved = data_access.query({"kind": "saved_research", "player_id": pid, "limit": 5})
+            saved_rows.extend(saved.get("rows", []))
+        if saved_rows:
+            overview["savedResearchForReview"] = saved_rows
     overview["serverTimeUTC"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     overview["dataAccess"] = {"tool": "query_nba_data", "appRecords": len(data_access.records),
                               "scope": ("All server players and historical logs, paginated; app-only projections require sync. Ask coverage for missing feeds."
@@ -753,7 +761,9 @@ def run_analysis(a, provider=None):
                         queries = args.get("queries", [args])
                         if not isinstance(queries, list) or not 1 <= len(queries) <= 4:
                             raise ValueError("Invalid query batch")
-                        answers = [data_access.query(query) for query in queries]
+                        answers = [( {"error": "New reports use independent current evidence, not earlier AI reports."}
+                                     if a.output_mode == "game_report" and query.get("kind") == "saved_research"
+                                     else data_access.query(query)) for query in queries]
                         database_queries += len(queries)
                         researched_ids.update(str(q["player_id"]) for q, result in zip(queries, answers) if q.get("player_id") and "error" not in result and (result.get("rows") or any(result.get("server", {}).values())))
                         answer = {"results": answers} if "queries" in args else answers[0]
@@ -798,6 +808,8 @@ def run_analysis(a, provider=None):
             if tool_status == "error":
                 notes.append("Tool check unavailable: " + tool_reason + ". No verification may be claimed from this check.")
             conversation.append({"type": "function_call_output", "call_id": item["call_id"], "output": compact(answer)})
+            if a.output_mode == "game_report":
+                tool_evidence.append({"tool": item.get("name"), "arguments": item.get("arguments"), "result": answer})
     if not text:
         text = f"Analysis stopped: {stop_reason}. No final predictions were produced. No automatic retry."
     if stop_reason != "completed":
@@ -813,6 +825,7 @@ def run_analysis(a, provider=None):
           tool_calls=calls, searches=searches, successful_searches=successful_searches, estimated_spent=spent, budget=a.budget,
           remaining_budget=max(0, a.budget-spent))
     return {"text": text, "notes": notes, "model": a.model,
+            **({"tool_evidence": tool_evidence} if a.output_mode == "game_report" else {}),
             "evidence_mode": "explicit_model_comparison" if a.include_analytics else EVIDENCE_REVISION,
             "recommendation_policy": RECOMMENDATION_REVISION,
             "research_coverage": {"candidates_supplied": len(players), "player_ids_retrieved": sorted(researched_ids), "database_queries": database_queries, "successful_searches": successful_searches,

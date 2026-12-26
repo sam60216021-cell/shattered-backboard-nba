@@ -6,6 +6,7 @@ import chat_api as chat
 from basketball_reports import STATS, tipoff, validate, number
 from recommendation_contract import REPORT_SCHEMA, REPORT_TASK, REVISION as RECOMMENDATION_REVISION
 from research_evidence import observations, REVISION as EVIDENCE_REVISION
+from saved_research import build_research
 
 MODEL = "gpt-6-luna"
 BUDGET = .20
@@ -92,10 +93,21 @@ def generate(packet, progress=lambda value: None, request=post, clock=lambda: da
     if tipoff(packet["game"]) <= clock():
         raise ValueError("Game started before generation finished; report not published")
     sources = {source["url"] for source in result.get("sources", [])}
+    authored = json.loads(result["text"])
+    targets = result.get("research_coverage", {}).get("evaluated_targets", [])
+    full = build_research(authored, packet, targets, sources, clock().isoformat(), result.get("tool_evidence", []))
+    # The overview may only promote an exact assessment present in full research.
+    # This prevents a compact recommendation from contradicting its own detail.
+    for pick in authored.get("predictions", []):
+        matches = [e for p in full["players"] if p["playerID"] == str(pick.get("player_id"))
+                   for e in p["evaluations"] if e["stat"] == pick.get("stat")
+                   and e["target"] == pick.get("value") and e["verdict"] == pick.get("verdict")
+                   and e["verdict"] in ("supported", "conditional")]
+        if not matches:
+            raise ValueError("Overview target does not match the saved research assessment")
     progress("Validating chat-supported milestones and their measured target evidence")
     report = validate(
-        json.loads(result["text"]), packet, sources, clock().isoformat(),
-        evaluated_targets=result.get("research_coverage", {}).get("evaluated_targets", []),
+        authored, packet, sources, full["generatedAt"], evaluated_targets=targets,
     )
     report.update(
         model=MODEL, estimatedCost=result["estimated_cost"], evidencePolicy=EVIDENCE_REVISION,
@@ -103,5 +115,6 @@ def generate(packet, progress=lambda value: None, request=post, clock=lambda: da
         completedWebSearches=result.get("successful_searches", 0),
         researchDiagnostics=result.get("diagnostics", []), researchResponses=[],
         researchNotes=result.get("notes", []),
+        fullResearch=full, fullResearchAvailable=True, researchVersion=full["version"],
     )
     return report

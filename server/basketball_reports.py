@@ -11,7 +11,7 @@ from research_evidence import REVISION as EVIDENCE_REVISION
 from recommendation_contract import REVISION as RECOMMENDATION_REVISION
 from research_targets import strong_target_support
 
-POLICY = "nba-chat-supported-targets-v5"
+POLICY = "nba-chat-full-research-v6"
 DATA = Path(__file__).resolve().parent / "data"
 FEEDS = ("schedule", "roster", "player_logs", "lineups", "player_advanced",
          "team_advanced", "team_position_splits", "research_defense", "standings")
@@ -87,10 +87,15 @@ def build_packet(game_id, data=DATA, now=None):
         pid = str(r.get("player_id") or "")
         id_counts[pid] = id_counts.get(pid, 0) + 1
     candidates = []
+    excluded = []
     seen = set()
     for player in roster:
         pid = str(player.get("player_id") or "")
         if player.get("team") not in teams or not pid or id_counts[pid] != 1 or pid in seen or unavailable(player):
+            if player.get("team") in teams and pid and id_counts[pid] == 1 and unavailable(player):
+                excluded.append({"playerID": pid, "name": player.get("name", pid), "team": player["team"],
+                                 "reason": "Excluded from pregame recommendations: source-reported unavailability.",
+                                 "evidence": player.get("injuries", [])})
             continue
         seen.add(pid)
         key = (player.get("team"), str(player.get("name", "")).casefold())
@@ -98,6 +103,9 @@ def build_packet(game_id, data=DATA, now=None):
                     if (r.get("team"), str(r.get("name", "")).casefold()) == key]
         role = starters[0] if len(starters) == 1 and counts[key] == 1 else None
         if role and unavailable(role):
+            excluded.append({"playerID": pid, "name": player.get("name", pid), "team": player["team"],
+                             "reason": "Excluded from pregame recommendations: lineup source reports this player unavailable.",
+                             "evidence": role})
             continue
         # Season-ending year, not calendar year; latest actual games before tipoff.
         season = feeds["player_logs"].get("season")
@@ -126,6 +134,8 @@ def build_packet(game_id, data=DATA, now=None):
                 baselines[stat] = {"value": round(sum(w*v for w, v in observations)/sum(w for w, v in observations), 2),
                                    "observations": len(observations)}
         if not baselines:
+            excluded.append({"playerID": pid, "name": player.get("name", pid), "team": player["team"],
+                             "reason": "Insufficient evidence: no usable current-season recent statistical observations.", "evidence": []})
             continue
         minutes = [r["mp_seconds"]/60 for r in recent if number(r.get("mp_seconds"))]
         candidates.append({"player_id": pid, "name": player.get("name"), "team": player["team"],
@@ -141,7 +151,7 @@ def build_packet(game_id, data=DATA, now=None):
         evidence[name] = {k: [r for r in v if isinstance(r, dict) and (r.get("team") or r.get("team_abbreviation") or r.get("abbr")) in teams]
                           if isinstance(v, list) else v for k, v in feed.items()}
     return {"league": "NBA", "game": game, "as_of": now.isoformat(), "season": feeds["player_logs"].get("season"),
-            "players": candidates, "matchup_evidence": evidence, "lineups": lineup,
+            "players": candidates, "excludedCandidates": excluded, "matchup_evidence": evidence, "lineups": lineup,
             "data_fingerprint": fingerprint(data),
             "coverage": {name: {"updated_at": feeds[name].get("last_updated", feeds[name].get("as_of")),
                                  "source": feeds[name].get("source", feeds[name].get("method"))} for name in FEEDS},
@@ -156,11 +166,14 @@ def validate(result, packet, sources, generated_at, evaluated_targets=None):
     players = {p["player_id"]: p for p in packet["players"]}
     predictions = []
     seen = set()
+    overview_players = set()
     for pick in result.get("predictions", []):
         player = players.get(str(pick.get("player_id")))
         stat, value = pick.get("stat"), pick.get("value")
         key = (str(pick.get("player_id")), stat)
         if not player or stat not in player["baseline"] or key in seen or not number(value) or not 0 <= value <= 150:
+            continue
+        if "research" in result and player["player_id"] in overview_players:
             continue
         target_evidence = None
         if evaluated_targets is not None:
@@ -195,6 +208,7 @@ def validate(result, packet, sources, generated_at, evaluated_targets=None):
                                    targetEvidence=target_evidence, evidenceFingerprint=packet["data_fingerprint"],
                                    assessedAt=generated_at)
         seen.add(key)
+        overview_players.add(player["player_id"])
         if len(predictions) == 5:
             break
     if (not predictions and result.get("predictions")) or not str(result.get("analysis", "")).strip():
