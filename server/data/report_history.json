@@ -10011,6 +10011,154 @@
         "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
       ],
       "status": "completed"
+    },
+    {
+      "analysis": "Ranked by the combination of recent actual production, minutes/role evidence, and available matchup context. Values are independent point projections, not betting lines. Availability remains conditional: the supplied injury fields are empty, but the retrieved official NBA injury-report page describes reporting procedures rather than confirming either team\u2019s availability for this specific game. The NBA.com updates cited below are dated December 24 and provide recent role context, not game-day clearance. Matchup data is limited: public team summaries and the supplied positional samples do not establish individual defensive assignments. No reliable game-specific blowout assessment or confirmed December 26 starters/minute limits was available.",
+      "completedWebSearches": 4,
+      "dataFingerprint": "b8bb1e3fac90750080043675db5fa34c14ff3bbc699d364d2e5324d6ee7642c3",
+      "estimatedCost": 0.073812,
+      "evidence": [
+        "Mikel Brown Jr. \u2014 17.6 PTS. Original reasoning: Brown\u2019s supplied last five actual games average 19.0 points, with roughly 32 minutes per game; his 10-game average is 18.87. I project 17.6, trimming the recent average for the latest 12-point game despite 17 field-goal attempts and five turnovers, rather than treating the previous scoring run as a new baseline. NBA.com\u2019s December 24 update reported his return after a one-game absence and a changed starting role, supporting opportunity but not confirming his availability or minutes for this matchup. Recheck the official game-specific report; no dependable individual defender evidence was found. Recent-game reference: 18.87 from 10 observed games. Recent minutes: [36.0, 32.0, 32.0, 31.0, 31.0, 30.0, 34.0, 29.0, 29.0, 31.0]. Sources: https://www.nba.com/stats/fantasynews?Team=pelicans, https://www.nba.com/players/injury-report.",
+        "Trey Murphy III \u2014 3.1 3PM. Original reasoning: Murphy made 3.4 threes per game over the supplied last five while averaging about 34 minutes; his last-10 average is 3.42. I shade the projection to 3.1 because this category is sensitive to shot conversion and the recent five-game run is not a guarantee of continued accuracy. NBA.com\u2019s December 24 update reported multiple threes in five straight appearances and a return from a one-game rest absence. That supports recent opportunity, but neither his December 26 availability nor expected minutes are confirmed. Verify his team assignment and game status in the official report before relying on this projection. Recent-game reference: 3.42 from 10 observed games. Recent minutes: [35.0, 33.0, 35.0, 33.0, 34.0, 34.0, 30.0, 35.0, 35.0, 34.0]. Sources: https://www.nba.com/stats/fantasynews?Team=pelicans, https://www.nba.com/players/injury-report.",
+        "Julius Randle \u2014 20.1 PTS. Original reasoning: Randle\u2019s supplied last-10 scoring average is 20.49, and he averaged 19.2 over the last five. He averaged about 34 minutes in those five, but that includes a 22-minute game alongside four longer outings. I project 20.1: close to his established recent scoring level, without assuming the shorter appearance was meaningless or extrapolating his high-minute games. Public team-level matchup summaries offer only broad context and do not identify his likely defender. December 26 availability and workload remain subject to the official report. Recent-game reference: 20.49 from 10 observed games. Recent minutes: [39.0, 22.0, 38.0, 37.0, 35.0, 35.0, 32.0, 42.0, 31.0, 37.0]. Sources: https://www.nba.com/players/injury-report.",
+        "Jeremiah Fears \u2014 4.5 AST. Original reasoning: Fears averaged 4.6 assists in the supplied last five and 4.53 over the last 10, with approximately 35 minutes per game in the last five. The projection of 4.5 stays close to those actuals: his minutes and recent role support a stable opportunity estimate, but I found no reliable evidence of a matchup-specific assist boost. A December 23 lineup report listed him among New Orleans\u2019 starters; that is useful role evidence, not confirmation of the December 26 lineup or availability. Recent-game reference: 4.53 from 10 observed games. Recent minutes: [39.0, 36.0, 37.0, 34.0, 29.0, 30.0, 23.0, 24.0, 25.0, 34.0]. Sources: https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/pelicans-start-fears-green-mcgowens-mpj-missi?utm_source=openai, https://www.nba.com/players/injury-report.",
+        "Day'Ron Sharpe \u2014 8.1 REB. Original reasoning: Sharpe\u2019s supplied last-10 rebounding average is 8.73; in his last five listed appearances he averaged 8.8 rebounds in about 28 minutes. I project 8.1, modestly below those averages because his playing time has varied and Brooklyn\u2019s center rotation makes the role less certain than the raw rebound rate suggests. NBA.com\u2019s December 24 update described him as reclaiming a starting spot after a one-game absence, which supports a meaningful role but does not establish December 26 clearance or minutes. The available New Orleans rebounding and position summaries are broad, not individual matchup evidence, so I do not add a matchup premium. Recent-game reference: 8.73 from 10 observed games. Recent minutes: [24.0, 27.0, 27.0, 34.0, 27.0, 27.0, 34.0, 28.0, 28.0, 28.0]. Sources: https://www.nba.com/stats/fantasynews?Team=pelicans, https://statchasers.com/nba/brooklyn-nets-vs-new-orleans-pelicans/2026-12-26/, https://www.nba.com/players/injury-report.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_01_00PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_15PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_30PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_00PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_30PM.pdf#page=4",
+        "https://linesmart.app/nba/games/new-orleans-pelicans-at-brooklyn-nets-2026-12-26/",
+        "https://nbaeast.co/games/2026-12-26-pelicans-at-nets",
+        "https://onlybasketballtickets.com/game/pelicans-nets-12-26-2026",
+        "https://sportsbadger.com/nba/games/20261226-nop-bkn/",
+        "https://statchasers.com/nba/brooklyn-nets-vs-new-orleans-pelicans/2026-12-26/",
+        "https://www.actionnetwork.com/nba-game/new-orleans-pelicans-brooklyn-nets/295642",
+        "https://www.covers.com/sport/basketball/nba/matchup/388927",
+        "https://www.nba.com/pelicans/news/december-games-added-to-pelicans-schedule-are-vs-warriors-at-brooklyn",
+        "https://www.nba.com/pelicans/news/pelicans-shootaround-update-multiple-key-names-sidelined-as-new-orleans-hosts-okc",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nba.com/stats/fantasynews?Team=pelicans",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/pelicans-start-fears-green-mcgowens-mpj-missi",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/pelicans-start-fears-green-mcgowens-mpj-missi?utm_source=openai",
+        "https://www.reddit.com/r/nba/comments/1ysbhcc/mikel_brown_jr_in_loss_to_spurs_1225_on_417/",
+        "https://www.teamrankings.com/nba/matchup/pelicans-nets-2026-12-26/stats"
+      ],
+      "gameID": "401910190",
+      "generatedAt": "2026-12-25T00:24:54.384722+00:00",
+      "lastUpdatedAt": "2026-12-25T00:24:54.384722+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 18.87
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-25T00:24:54.384722+00:00",
+          "id": "401910190-5101761-PTS",
+          "label": "Mikel Brown Jr. \u2014 17.6 PTS",
+          "market": "PTS",
+          "playerID": "5101761",
+          "projectedValue": 17.6,
+          "rationale": "Brown\u2019s supplied last five actual games average 19.0 points, with roughly 32 minutes per game; his 10-game average is 18.87. I project 17.6, trimming the recent average for the latest 12-point game despite 17 field-goal attempts and five turnovers, rather than treating the previous scoring run as a new baseline. NBA.com\u2019s December 24 update reported his return after a one-game absence and a changed starting role, supporting opportunity but not confirming his availability or minutes for this matchup. Recheck the official game-specific report; no dependable individual defender evidence was found.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/stats/fantasynews?Team=pelicans",
+            "https://www.nba.com/players/injury-report"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 3.42
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-25T00:24:54.384722+00:00",
+          "id": "401910190-1630530-3PM",
+          "label": "Trey Murphy III \u2014 3.1 3PM",
+          "market": "3PM",
+          "playerID": "1630530",
+          "projectedValue": 3.1,
+          "rationale": "Murphy made 3.4 threes per game over the supplied last five while averaging about 34 minutes; his last-10 average is 3.42. I shade the projection to 3.1 because this category is sensitive to shot conversion and the recent five-game run is not a guarantee of continued accuracy. NBA.com\u2019s December 24 update reported multiple threes in five straight appearances and a return from a one-game rest absence. That supports recent opportunity, but neither his December 26 availability nor expected minutes are confirmed. Verify his team assignment and game status in the official report before relying on this projection.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/stats/fantasynews?Team=pelicans",
+            "https://www.nba.com/players/injury-report"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 20.49
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-25T00:24:54.384722+00:00",
+          "id": "401910190-203944-PTS",
+          "label": "Julius Randle \u2014 20.1 PTS",
+          "market": "PTS",
+          "playerID": "203944",
+          "projectedValue": 20.1,
+          "rationale": "Randle\u2019s supplied last-10 scoring average is 20.49, and he averaged 19.2 over the last five. He averaged about 34 minutes in those five, but that includes a 22-minute game alongside four longer outings. I project 20.1: close to his established recent scoring level, without assuming the shorter appearance was meaningless or extrapolating his high-minute games. Public team-level matchup summaries offer only broad context and do not identify his likely defender. December 26 availability and workload remain subject to the official report.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 4.53
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-25T00:24:54.384722+00:00",
+          "id": "401910190-1642847-AST",
+          "label": "Jeremiah Fears \u2014 4.5 AST",
+          "market": "AST",
+          "playerID": "1642847",
+          "projectedValue": 4.5,
+          "rationale": "Fears averaged 4.6 assists in the supplied last five and 4.53 over the last 10, with approximately 35 minutes per game in the last five. The projection of 4.5 stays close to those actuals: his minutes and recent role support a stable opportunity estimate, but I found no reliable evidence of a matchup-specific assist boost. A December 23 lineup report listed him among New Orleans\u2019 starters; that is useful role evidence, not confirmation of the December 26 lineup or availability.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/pelicans-start-fears-green-mcgowens-mpj-missi?utm_source=openai",
+            "https://www.nba.com/players/injury-report"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 8.73
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-25T00:24:54.384722+00:00",
+          "id": "401910190-1630549-REB",
+          "label": "Day'Ron Sharpe \u2014 8.1 REB",
+          "market": "REB",
+          "playerID": "1630549",
+          "projectedValue": 8.1,
+          "rationale": "Sharpe\u2019s supplied last-10 rebounding average is 8.73; in his last five listed appearances he averaged 8.8 rebounds in about 28 minutes. I project 8.1, modestly below those averages because his playing time has varied and Brooklyn\u2019s center rotation makes the role less certain than the raw rebound rate suggests. NBA.com\u2019s December 24 update described him as reclaiming a starting spot after a one-game absence, which supports a meaningful role but does not establish December 26 clearance or minutes. The available New Orleans rebounding and position summaries are broad, not individual matchup evidence, so I do not add a matchup premium.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/stats/fantasynews?Team=pelicans",
+            "https://statchasers.com/nba/brooklyn-nets-vs-new-orleans-pelicans/2026-12-26/",
+            "https://www.nba.com/players/injury-report"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-25T00:24:54.384722+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Position defense observations are descriptive per-player game samples, not total positional allowance.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     }
   ]
 }
