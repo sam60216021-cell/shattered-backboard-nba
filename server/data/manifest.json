@@ -9,8 +9,8 @@
       "sha256": "254df6227b94be9f872dfc6f6ba2abedafde7c0e54587a0c389b1f57c49c3493"
     },
     "game_reports": {
-      "bytes": 200024,
-      "sha256": "301f608391a8ff39acf18c8de0317b6062d8d544066e119856c474559cf40402"
+      "bytes": 234956,
+      "sha256": "d178ad2692996b3a758a31cb9614ab0922caa9f77dffab74d3966e94c98ce4c6"
     },
     "history_backfill": {
       "bytes": 4211,
@@ -33,16 +33,16 @@
       "sha256": "56a094538f7f87f07c3d2d06ea8ec57b3ee8b878e2a5b4cab3c78f46f0c2faaf"
     },
     "report_accuracy": {
-      "bytes": 179526,
-      "sha256": "ca93824b0fa084441e84581b910b965d13548f544c5dd59f7d1b4c18bf5d5f8a"
+      "bytes": 181568,
+      "sha256": "cf9283ead3a6b0c8805dcde314660c8c1b6272f77a358df35bb23ebaae85f4e4"
     },
     "report_claims": {
-      "bytes": 36117,
-      "sha256": "72fa3cb9e027871df256d9627d81bce47d347ae66064622a199533c5eac95a17"
+      "bytes": 36403,
+      "sha256": "2004fc617cb5eba41739aca0fabea14c74081c61f7911c5d5ee6fb38ec35b476"
     },
     "report_history": {
-      "bytes": 1224842,
-      "sha256": "f7f94136dd3c5148def8297ad8ad467eeea423bcd5269084ca4ea4391e171bd8"
+      "bytes": 1260217,
+      "sha256": "e74ee98d5edd46e35341015c731b48ddc890bf9fe2801ce208e2060c8a2d5a69"
     },
     "research_defense": {
       "bytes": 46231,
@@ -73,7 +73,7 @@
       "sha256": "fdd6bdfd0cbb62f6cf24984ea2aa2d20d9b41d2a0b4f0535a51ee8b546969071"
     }
   },
-  "generated_at": "2026-12-27T07:05:36.410227+00:00",
+  "generated_at": "2026-12-27T07:11:14.560605+00:00",
   "schema_version": 3,
   "season": 2027,
   "source": "desktop-nba-updater"

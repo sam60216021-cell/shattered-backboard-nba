@@ -12426,6 +12426,942 @@
         "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
       ],
       "status": "completed"
+    },
+    {
+      "analysis": "NOP at TOR, game 401910207, is scheduled for 2026-12-29T00:30Z. I screened all 32 supplied candidates by sample size, recency, and minutes; the target-specific tests below cover 11 candidates and include alternatives to the five overview selections. The candidate summary and matchup packet were supplied; in this request I also retrieved detailed logs for the evaluated players, target-specific last-10/last-5 hit counts, team defense and injury-feed records. The latest retrieved database snapshot is timestamped 2026-12-27T07:04:45Z. No usable independent live-web results or lineup confirmation were obtained, so these are conditional research targets, not confirmed availability or guarantees. The supplied TOR injury feed lists Scottie Barnes and Kawhi Leonard as out; the NOP injury query returned no records, which does not establish that players are healthy. Team defensive splits are limited, locally derived observations, not measured individual assignments.",
+      "completedWebSearches": 1,
+      "dataFingerprint": "d587fe7ab83b265057207f07d74cd243dcb653c06d015592ae5d36a7b28907ee",
+      "estimatedCost": 0.049854,
+      "evidence": [
+        "Zion Williamson \u2014 15 PTS. Original reasoning: Zion Williamson \u2014 NOP at TOR, 15+ points: cleared this milestone in 9/10 recent games and 4/5 last five, with 35.5 minutes in the supplied summary. Conditional on playing and receiving his usual workload; availability was not independently confirmed. Recent-game reference: 21.58 from 10 observed games. Recent minutes: [39.0, 29.0, 40.0, 36.0, 36.0, 34.0, 35.0, 39.0, 32.0, 35.0]. Sources: not independently verified.",
+        "Michael Porter Jr. \u2014 5 REB. Original reasoning: Michael Porter Jr. \u2014 NOP at TOR, 5+ rebounds: cleared in 9/10 games and all 5/5 last five; the supplied summary shows 32.4 minutes. Conditional on playing; Toronto's big-position rebound allowance is a limited team-level indicator, not a player-specific matchup. Recent-game reference: 8.18 from 10 observed games. Recent minutes: [32.0, 28.0, 31.0, 30.0, 31.0, 31.0, 33.0, 34.0, 42.0, 32.0]. Sources: not independently verified.",
+        "Collin Murray-Boyles \u2014 5 REB. Original reasoning: Collin Murray-Boyles \u2014 NOP at TOR, 5+ rebounds: cleared in 9/10 games and 5/5 last five, averaging 26.2 minutes in the supplied summary. Conditional on playing and maintaining his role; the supplied injury feed lists Barnes out, but that status was not independently reverified. Recent-game reference: 7.33 from 10 observed games. Recent minutes: [27.0, 25.0, 35.0, 31.0, 28.0, 25.0, 14.0, 25.0, 27.0, 25.0]. Sources: not independently verified.",
+        "Immanuel Quickley \u2014 5 AST. Original reasoning: Immanuel Quickley \u2014 NOP at TOR, 5+ assists: cleared in 8/10 games and 4/5 last five, with 31.8 minutes in the supplied summary. Conditional on playing and normal minutes; recent assist production has varied. Recent-game reference: 6.04 from 10 observed games. Recent minutes: [35.0, 21.0, 35.0, 29.0, 38.0, 28.0, 32.0, 33.0, 35.0, 32.0]. Sources: not independently verified.",
+        "Jeremiah Fears \u2014 3 AST. Original reasoning: Jeremiah Fears \u2014 NOP at TOR, 3+ assists: cleared in 8/10 games and 4/5 last five, with 30.9 minutes in the supplied summary. Conditional on playing and retaining that substantial role; availability is not confirmed. Recent-game reference: 4.4 from 10 observed games. Recent minutes: [32.0, 39.0, 36.0, 37.0, 34.0, 29.0, 30.0, 23.0, 24.0, 25.0]. Sources: not independently verified.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_30PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_00PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_45AM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_45PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_09_30AM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_11_00AM.pdf#page=3",
+        "https://nba.statz.ai/nba/teams/new-orleans-pelicans/injuries",
+        "https://repicom.com/nba/new-orleans-pelicans-at-toronto-raptors-2026-12-28",
+        "https://sharksnip.com/picks/nba/0022600458",
+        "https://sportsbadger.com/nba/games/20261228-nop-tor/",
+        "https://wheresmyteam.com/games/new-orleans-pelicans-vs-toronto-raptors/",
+        "https://www.betswithboost.com/picks/nba/2026-12-28/pelicans-vs-raptors",
+        "https://www.nba.com/stats/fantasynews?Team=pelicans",
+        "https://www.statiqsports.com/games/nba/nop-at-tor-2026-12-28"
+      ],
+      "evidencePolicy": "independent-observations-v1",
+      "fullResearchAvailable": true,
+      "gameID": "401910207",
+      "generatedAt": "2026-12-27T07:08:44.813106+00:00",
+      "lastUpdatedAt": "2026-12-27T07:08:44.813106+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-chat-full-research-v6",
+      "predictions": [
+        {
+          "assessedAt": "2026-12-27T07:08:44.813106+00:00",
+          "baseline": {
+            "observations": 10,
+            "value": 21.58
+          },
+          "comparisonLine": null,
+          "evidenceFingerprint": "d587fe7ab83b265057207f07d74cd243dcb653c06d015592ae5d36a7b28907ee",
+          "generatedAt": "2026-12-27T07:08:44.813106+00:00",
+          "id": "401910207-1629627-PTS",
+          "label": "Zion Williamson \u2014 15 PTS",
+          "market": "PTS",
+          "playerID": "1629627",
+          "projectedValue": 15,
+          "rationale": "Zion Williamson \u2014 NOP at TOR, 15+ points: cleared this milestone in 9/10 recent games and 4/5 last five, with 35.5 minutes in the supplied summary. Conditional on playing and receiving his usual workload; availability was not independently confirmed.",
+          "recommendationRank": 1,
+          "recommendationType": "at_least",
+          "researchStatus": "preliminary",
+          "sourceURLs": [],
+          "target": 15,
+          "targetEvidence": {
+            "direction": "OVER",
+            "last_10": {
+              "complete_window": true,
+              "games_available": 10,
+              "hit_rate": 0.9,
+              "hits": 9,
+              "missing_observations": 0,
+              "observations": 10,
+              "pushes": 0
+            },
+            "last_5": {
+              "complete_window": true,
+              "games_available": 5,
+              "hit_rate": 0.8,
+              "hits": 4,
+              "missing_observations": 0,
+              "observations": 5,
+              "pushes": 0
+            },
+            "player_id": "1629627",
+            "stat": "PTS",
+            "target": 14.5
+          },
+          "verdict": "conditional"
+        },
+        {
+          "assessedAt": "2026-12-27T07:08:44.813106+00:00",
+          "baseline": {
+            "observations": 10,
+            "value": 8.18
+          },
+          "comparisonLine": null,
+          "evidenceFingerprint": "d587fe7ab83b265057207f07d74cd243dcb653c06d015592ae5d36a7b28907ee",
+          "generatedAt": "2026-12-27T07:08:44.813106+00:00",
+          "id": "401910207-1629008-REB",
+          "label": "Michael Porter Jr. \u2014 5 REB",
+          "market": "REB",
+          "playerID": "1629008",
+          "projectedValue": 5,
+          "rationale": "Michael Porter Jr. \u2014 NOP at TOR, 5+ rebounds: cleared in 9/10 games and all 5/5 last five; the supplied summary shows 32.4 minutes. Conditional on playing; Toronto's big-position rebound allowance is a limited team-level indicator, not a player-specific matchup.",
+          "recommendationRank": 2,
+          "recommendationType": "at_least",
+          "researchStatus": "preliminary",
+          "sourceURLs": [],
+          "target": 5,
+          "targetEvidence": {
+            "direction": "OVER",
+            "last_10": {
+              "complete_window": true,
+              "games_available": 10,
+              "hit_rate": 0.9,
+              "hits": 9,
+              "missing_observations": 0,
+              "observations": 10,
+              "pushes": 0
+            },
+            "last_5": {
+              "complete_window": true,
+              "games_available": 5,
+              "hit_rate": 1.0,
+              "hits": 5,
+              "missing_observations": 0,
+              "observations": 5,
+              "pushes": 0
+            },
+            "player_id": "1629008",
+            "stat": "REB",
+            "target": 4.5
+          },
+          "verdict": "conditional"
+        },
+        {
+          "assessedAt": "2026-12-27T07:08:44.813106+00:00",
+          "baseline": {
+            "observations": 10,
+            "value": 7.33
+          },
+          "comparisonLine": null,
+          "evidenceFingerprint": "d587fe7ab83b265057207f07d74cd243dcb653c06d015592ae5d36a7b28907ee",
+          "generatedAt": "2026-12-27T07:08:44.813106+00:00",
+          "id": "401910207-1642867-REB",
+          "label": "Collin Murray-Boyles \u2014 5 REB",
+          "market": "REB",
+          "playerID": "1642867",
+          "projectedValue": 5,
+          "rationale": "Collin Murray-Boyles \u2014 NOP at TOR, 5+ rebounds: cleared in 9/10 games and 5/5 last five, averaging 26.2 minutes in the supplied summary. Conditional on playing and maintaining his role; the supplied injury feed lists Barnes out, but that status was not independently reverified.",
+          "recommendationRank": 3,
+          "recommendationType": "at_least",
+          "researchStatus": "preliminary",
+          "sourceURLs": [],
+          "target": 5,
+          "targetEvidence": {
+            "direction": "OVER",
+            "last_10": {
+              "complete_window": true,
+              "games_available": 10,
+              "hit_rate": 0.9,
+              "hits": 9,
+              "missing_observations": 0,
+              "observations": 10,
+              "pushes": 0
+            },
+            "last_5": {
+              "complete_window": true,
+              "games_available": 5,
+              "hit_rate": 1.0,
+              "hits": 5,
+              "missing_observations": 0,
+              "observations": 5,
+              "pushes": 0
+            },
+            "player_id": "1642867",
+            "stat": "REB",
+            "target": 4.5
+          },
+          "verdict": "conditional"
+        },
+        {
+          "assessedAt": "2026-12-27T07:08:44.813106+00:00",
+          "baseline": {
+            "observations": 10,
+            "value": 6.04
+          },
+          "comparisonLine": null,
+          "evidenceFingerprint": "d587fe7ab83b265057207f07d74cd243dcb653c06d015592ae5d36a7b28907ee",
+          "generatedAt": "2026-12-27T07:08:44.813106+00:00",
+          "id": "401910207-1630193-AST",
+          "label": "Immanuel Quickley \u2014 5 AST",
+          "market": "AST",
+          "playerID": "1630193",
+          "projectedValue": 5,
+          "rationale": "Immanuel Quickley \u2014 NOP at TOR, 5+ assists: cleared in 8/10 games and 4/5 last five, with 31.8 minutes in the supplied summary. Conditional on playing and normal minutes; recent assist production has varied.",
+          "recommendationRank": 4,
+          "recommendationType": "at_least",
+          "researchStatus": "preliminary",
+          "sourceURLs": [],
+          "target": 5,
+          "targetEvidence": {
+            "direction": "OVER",
+            "last_10": {
+              "complete_window": true,
+              "games_available": 10,
+              "hit_rate": 0.8,
+              "hits": 8,
+              "missing_observations": 0,
+              "observations": 10,
+              "pushes": 0
+            },
+            "last_5": {
+              "complete_window": true,
+              "games_available": 5,
+              "hit_rate": 0.8,
+              "hits": 4,
+              "missing_observations": 0,
+              "observations": 5,
+              "pushes": 0
+            },
+            "player_id": "1630193",
+            "stat": "AST",
+            "target": 4.5
+          },
+          "verdict": "conditional"
+        },
+        {
+          "assessedAt": "2026-12-27T07:08:44.813106+00:00",
+          "baseline": {
+            "observations": 10,
+            "value": 4.4
+          },
+          "comparisonLine": null,
+          "evidenceFingerprint": "d587fe7ab83b265057207f07d74cd243dcb653c06d015592ae5d36a7b28907ee",
+          "generatedAt": "2026-12-27T07:08:44.813106+00:00",
+          "id": "401910207-1642847-AST",
+          "label": "Jeremiah Fears \u2014 3 AST",
+          "market": "AST",
+          "playerID": "1642847",
+          "projectedValue": 3,
+          "rationale": "Jeremiah Fears \u2014 NOP at TOR, 3+ assists: cleared in 8/10 games and 4/5 last five, with 30.9 minutes in the supplied summary. Conditional on playing and retaining that substantial role; availability is not confirmed.",
+          "recommendationRank": 5,
+          "recommendationType": "at_least",
+          "researchStatus": "preliminary",
+          "sourceURLs": [],
+          "target": 3,
+          "targetEvidence": {
+            "direction": "OVER",
+            "last_10": {
+              "complete_window": true,
+              "games_available": 10,
+              "hit_rate": 0.8,
+              "hits": 8,
+              "missing_observations": 0,
+              "observations": 10,
+              "pushes": 0
+            },
+            "last_5": {
+              "complete_window": true,
+              "games_available": 5,
+              "hit_rate": 0.8,
+              "hits": 4,
+              "missing_observations": 0,
+              "observations": 5,
+              "pushes": 0
+            },
+            "player_id": "1642847",
+            "stat": "AST",
+            "target": 2.5
+          },
+          "verdict": "conditional"
+        }
+      ],
+      "publishedAt": "2026-12-27T07:08:44.813106+00:00",
+      "recommendationFormat": "chat_supported_milestones",
+      "recommendationPolicy": "chat-milestones-v1",
+      "researchDiagnostics": [
+        {
+          "budget": 0.2,
+          "elapsed_ms": 0,
+          "max_searches": 2,
+          "model": "gpt-6-luna",
+          "model_context_tokens": 1050000,
+          "native_search_available": "not_tested",
+          "output_allowance": 12000,
+          "research_configured": true,
+          "stage": "start",
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893",
+          "web_enabled": true
+        },
+        {
+          "comparison_rows": 32,
+          "elapsed_ms": 193,
+          "max_data_tool_calls": 16,
+          "max_model_calls": 12,
+          "stage": "candidate_screen",
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893",
+          "uploaded_candidates": 32
+        },
+        {
+          "duration_ms": 813,
+          "elapsed_ms": 1007,
+          "stage": "preflight_timing",
+          "step": 1,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "budget": 0.2,
+          "elapsed_ms": 1007,
+          "estimated_spent": 0.0,
+          "input_consumed": 0,
+          "input_tokens": 28599,
+          "output_allowance": 12000,
+          "remaining_budget": 0.2,
+          "remaining_context": 1009401,
+          "search_input_reserve": 6000,
+          "stage": "admission",
+          "step": 1,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 1007,
+          "output_allowance": 12000,
+          "reservation": 0.027114725,
+          "stage": "generation_start",
+          "step": 1,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 6896,
+          "elapsed_ms": 7904,
+          "stage": "generation_timing",
+          "step": 1,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "action": "search",
+          "elapsed_ms": 7904,
+          "stage": "native_search",
+          "status": "completed",
+          "step": 1,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 7904,
+          "incomplete_reason": "none",
+          "input_tokens": 32944,
+          "model_matches": true,
+          "output_tokens": 652,
+          "output_types": [
+            "reasoning",
+            "web_search_call",
+            "reasoning",
+            "function_call"
+          ],
+          "reasoning_tokens": 408,
+          "response_id": "resp_08caec67854ceb25016b30b9173ed487d1bf965b76393ef9e6",
+          "response_model": "gpt-6-luna",
+          "stage": "provider_response",
+          "status": "completed",
+          "step": 1,
+          "tool_count": 1,
+          "tool_types": [
+            "query_nba_data"
+          ],
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 7905,
+          "estimated_cost": 0.013620400000000001,
+          "estimated_model_cost": 0.0036204,
+          "estimated_spent": 0.013620400000000001,
+          "estimated_web_search_cost": 0.01,
+          "input_tokens": 32944,
+          "output_tokens": 652,
+          "reasoning_tokens": 408,
+          "remaining_budget": 0.1863796,
+          "stage": "usage",
+          "step": 1,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 894,
+          "elapsed_ms": 8800,
+          "reason": "data_retrieved",
+          "returned_players": 0,
+          "returned_sources": 0,
+          "searches": 1,
+          "stage": "tool_result",
+          "status": "completed",
+          "step": 1,
+          "successful_searches": 1,
+          "tool": "query_nba_data",
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 422,
+          "elapsed_ms": 9222,
+          "stage": "preflight_timing",
+          "step": 2,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "budget": 0.2,
+          "elapsed_ms": 9222,
+          "estimated_spent": 0.013620400000000001,
+          "input_consumed": 32944,
+          "input_tokens": 31615,
+          "output_allowance": 12000,
+          "remaining_budget": 0.1863796,
+          "remaining_context": 1006385,
+          "search_input_reserve": 6000,
+          "stage": "admission",
+          "step": 2,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 9222,
+          "output_allowance": 12000,
+          "reservation": 0.027944125000000004,
+          "stage": "generation_start",
+          "step": 2,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 6417,
+          "elapsed_ms": 15639,
+          "stage": "generation_timing",
+          "step": 2,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 15640,
+          "incomplete_reason": "none",
+          "input_tokens": 32019,
+          "model_matches": true,
+          "output_tokens": 622,
+          "output_types": [
+            "reasoning",
+            "reasoning",
+            "function_call"
+          ],
+          "reasoning_tokens": 587,
+          "response_id": "resp_08caec67854ceb25016b30b91fe15887d1877bf9cc2e6e243d",
+          "response_model": "gpt-6-luna",
+          "stage": "provider_response",
+          "status": "completed",
+          "step": 2,
+          "tool_count": 1,
+          "tool_types": [
+            "get_players"
+          ],
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 15640,
+          "estimated_cost": 0.0035129000000000002,
+          "estimated_model_cost": 0.0035129000000000002,
+          "estimated_spent": 0.0171333,
+          "estimated_web_search_cost": 0.0,
+          "input_tokens": 32019,
+          "output_tokens": 622,
+          "reasoning_tokens": 587,
+          "remaining_budget": 0.18286670000000002,
+          "stage": "usage",
+          "step": 2,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 0,
+          "elapsed_ms": 15640,
+          "reason": "records_returned",
+          "returned_players": 4,
+          "returned_sources": 0,
+          "searches": 1,
+          "stage": "tool_result",
+          "status": "completed",
+          "step": 2,
+          "successful_searches": 1,
+          "tool": "get_players",
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 429,
+          "elapsed_ms": 16070,
+          "stage": "preflight_timing",
+          "step": 3,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "budget": 0.2,
+          "elapsed_ms": 16070,
+          "estimated_spent": 0.0171333,
+          "input_consumed": 64963,
+          "input_tokens": 40190,
+          "output_allowance": 12000,
+          "remaining_budget": 0.18286670000000002,
+          "remaining_context": 997810,
+          "search_input_reserve": 6000,
+          "stage": "admission",
+          "step": 3,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 16070,
+          "output_allowance": 12000,
+          "reservation": 0.030302250000000006,
+          "stage": "generation_start",
+          "step": 3,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 4149,
+          "elapsed_ms": 20220,
+          "stage": "generation_timing",
+          "step": 3,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 20220,
+          "incomplete_reason": "none",
+          "input_tokens": 40594,
+          "model_matches": true,
+          "output_tokens": 285,
+          "output_types": [
+            "reasoning",
+            "function_call"
+          ],
+          "reasoning_tokens": 250,
+          "response_id": "resp_08caec67854ceb25016b30b9264ff087d185e6042ab4c7c49c",
+          "response_model": "gpt-6-luna",
+          "stage": "provider_response",
+          "status": "completed",
+          "step": 3,
+          "tool_count": 1,
+          "tool_types": [
+            "get_players"
+          ],
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 20220,
+          "estimated_cost": 0.0042019,
+          "estimated_model_cost": 0.0042019,
+          "estimated_spent": 0.0213352,
+          "estimated_web_search_cost": 0.0,
+          "input_tokens": 40594,
+          "output_tokens": 285,
+          "reasoning_tokens": 250,
+          "remaining_budget": 0.1786648,
+          "stage": "usage",
+          "step": 3,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 0,
+          "elapsed_ms": 20220,
+          "reason": "records_returned",
+          "returned_players": 4,
+          "returned_sources": 0,
+          "searches": 1,
+          "stage": "tool_result",
+          "status": "completed",
+          "step": 3,
+          "successful_searches": 1,
+          "tool": "get_players",
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 337,
+          "elapsed_ms": 20558,
+          "stage": "preflight_timing",
+          "step": 4,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "budget": 0.2,
+          "elapsed_ms": 20558,
+          "estimated_spent": 0.0213352,
+          "input_consumed": 105557,
+          "input_tokens": 48454,
+          "output_allowance": 12000,
+          "remaining_budget": 0.1786648,
+          "remaining_context": 989546,
+          "search_input_reserve": 6000,
+          "stage": "admission",
+          "step": 4,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 20558,
+          "output_allowance": 12000,
+          "reservation": 0.03257485,
+          "stage": "generation_start",
+          "step": 4,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 1829,
+          "elapsed_ms": 22388,
+          "stage": "generation_timing",
+          "step": 4,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 22388,
+          "incomplete_reason": "none",
+          "input_tokens": 48858,
+          "model_matches": true,
+          "output_tokens": 72,
+          "output_types": [
+            "reasoning",
+            "function_call"
+          ],
+          "reasoning_tokens": 37,
+          "response_id": "resp_08caec67854ceb25016b30b92ac9b087d1894c93fec050540e",
+          "response_model": "gpt-6-luna",
+          "stage": "provider_response",
+          "status": "completed",
+          "step": 4,
+          "tool_count": 1,
+          "tool_types": [
+            "get_players"
+          ],
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 22388,
+          "estimated_cost": 0.0049218000000000005,
+          "estimated_model_cost": 0.0049218000000000005,
+          "estimated_spent": 0.026257,
+          "estimated_web_search_cost": 0.0,
+          "input_tokens": 48858,
+          "output_tokens": 72,
+          "reasoning_tokens": 37,
+          "remaining_budget": 0.173743,
+          "stage": "usage",
+          "step": 4,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 0,
+          "elapsed_ms": 22389,
+          "reason": "records_returned",
+          "returned_players": 4,
+          "returned_sources": 0,
+          "searches": 1,
+          "stage": "tool_result",
+          "status": "completed",
+          "step": 4,
+          "successful_searches": 1,
+          "tool": "get_players",
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 278,
+          "elapsed_ms": 22667,
+          "stage": "preflight_timing",
+          "step": 5,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "budget": 0.2,
+          "elapsed_ms": 22667,
+          "estimated_spent": 0.026257,
+          "input_consumed": 154415,
+          "input_tokens": 56453,
+          "output_allowance": 12000,
+          "remaining_budget": 0.173743,
+          "remaining_context": 981547,
+          "search_input_reserve": 6000,
+          "stage": "admission",
+          "step": 5,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 22667,
+          "output_allowance": 12000,
+          "reservation": 0.03477457500000001,
+          "stage": "generation_start",
+          "step": 5,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 11547,
+          "elapsed_ms": 34215,
+          "stage": "generation_timing",
+          "step": 5,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 34215,
+          "incomplete_reason": "none",
+          "input_tokens": 56857,
+          "model_matches": true,
+          "output_tokens": 1362,
+          "output_types": [
+            "reasoning",
+            "reasoning",
+            "reasoning",
+            "function_call"
+          ],
+          "reasoning_tokens": 1026,
+          "response_id": "resp_08caec67854ceb25016b30b92ce57087d19095619084397057",
+          "response_model": "gpt-6-luna",
+          "stage": "provider_response",
+          "status": "completed",
+          "step": 5,
+          "tool_count": 1,
+          "tool_types": [
+            "evaluate_player_target"
+          ],
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 34215,
+          "estimated_cost": 0.0063667,
+          "estimated_model_cost": 0.0063667,
+          "estimated_spent": 0.0326237,
+          "estimated_web_search_cost": 0.0,
+          "input_tokens": 56857,
+          "output_tokens": 1362,
+          "reasoning_tokens": 1026,
+          "remaining_budget": 0.1673763,
+          "stage": "usage",
+          "step": 5,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 76,
+          "elapsed_ms": 34292,
+          "reason": "target_evaluated",
+          "returned_players": 0,
+          "returned_sources": 0,
+          "searches": 1,
+          "stage": "tool_result",
+          "status": "completed",
+          "step": 5,
+          "successful_searches": 1,
+          "tool": "evaluate_player_target",
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 286,
+          "elapsed_ms": 34579,
+          "stage": "preflight_timing",
+          "step": 6,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "budget": 0.2,
+          "elapsed_ms": 34579,
+          "estimated_spent": 0.0326237,
+          "input_consumed": 211272,
+          "input_tokens": 60295,
+          "output_allowance": 12000,
+          "remaining_budget": 0.1673763,
+          "remaining_context": 977705,
+          "search_input_reserve": 6000,
+          "stage": "admission",
+          "step": 6,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 34579,
+          "output_allowance": 12000,
+          "reservation": 0.035831125,
+          "stage": "generation_start",
+          "step": 6,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 15798,
+          "elapsed_ms": 50378,
+          "stage": "generation_timing",
+          "step": 6,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 50378,
+          "incomplete_reason": "none",
+          "input_tokens": 60699,
+          "model_matches": true,
+          "output_tokens": 1954,
+          "output_types": [
+            "reasoning",
+            "reasoning",
+            "reasoning",
+            "reasoning",
+            "function_call"
+          ],
+          "reasoning_tokens": 1690,
+          "response_id": "resp_08caec67854ceb25016b30b938d11c87d19ffc01cf8a2bc33c",
+          "response_model": "gpt-6-luna",
+          "stage": "provider_response",
+          "status": "completed",
+          "step": 6,
+          "tool_count": 1,
+          "tool_types": [
+            "query_nba_data"
+          ],
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 50378,
+          "estimated_cost": 0.007046900000000001,
+          "estimated_model_cost": 0.007046900000000001,
+          "estimated_spent": 0.0396706,
+          "estimated_web_search_cost": 0.0,
+          "input_tokens": 60699,
+          "output_tokens": 1954,
+          "reasoning_tokens": 1690,
+          "remaining_budget": 0.1603294,
+          "stage": "usage",
+          "step": 6,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 3,
+          "elapsed_ms": 50382,
+          "reason": "data_retrieved",
+          "returned_players": 0,
+          "returned_sources": 0,
+          "searches": 1,
+          "stage": "tool_result",
+          "status": "completed",
+          "step": 6,
+          "successful_searches": 1,
+          "tool": "query_nba_data",
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 341,
+          "elapsed_ms": 50723,
+          "stage": "preflight_timing",
+          "step": 7,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "budget": 0.2,
+          "elapsed_ms": 50724,
+          "estimated_spent": 0.0396706,
+          "input_consumed": 271971,
+          "input_tokens": 64537,
+          "output_allowance": 12000,
+          "remaining_budget": 0.1603294,
+          "remaining_context": 973463,
+          "search_input_reserve": 6000,
+          "stage": "admission",
+          "step": 7,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 50724,
+          "output_allowance": 12000,
+          "reservation": 0.036997675,
+          "stage": "generation_start",
+          "step": 7,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "duration_ms": 51979,
+          "elapsed_ms": 102703,
+          "stage": "generation_timing",
+          "step": 7,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 102703,
+          "incomplete_reason": "none",
+          "input_tokens": 64941,
+          "model_matches": true,
+          "output_tokens": 7379,
+          "output_types": [
+            "reasoning",
+            "reasoning",
+            "reasoning",
+            "reasoning",
+            "message"
+          ],
+          "reasoning_tokens": 2070,
+          "response_id": "resp_08caec67854ceb25016b30b948f7e487d18a166eaf58b34284",
+          "response_model": "gpt-6-luna",
+          "stage": "provider_response",
+          "status": "completed",
+          "step": 7,
+          "tool_count": 0,
+          "tool_types": [],
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "elapsed_ms": 102703,
+          "estimated_cost": 0.010183600000000001,
+          "estimated_model_cost": 0.010183600000000001,
+          "estimated_spent": 0.0498542,
+          "estimated_web_search_cost": 0.0,
+          "input_tokens": 64941,
+          "output_tokens": 7379,
+          "reasoning_tokens": 2070,
+          "remaining_budget": 0.1501458,
+          "stage": "usage",
+          "step": 7,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "candidates_supplied": 32,
+          "database_queries": 23,
+          "elapsed_ms": 102703,
+          "player_records_retrieved": 12,
+          "stage": "research_coverage",
+          "successful_searches": 1,
+          "target_players_evaluated": 11,
+          "targets_evaluated": 15,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893"
+        },
+        {
+          "budget": 0.2,
+          "elapsed_ms": 102703,
+          "estimated_model_cost": 0.039854200000000006,
+          "estimated_spent": 0.0498542,
+          "estimated_web_search_cost": 0.01,
+          "input_tokens": 336912,
+          "native_search_available": "confirmed_by_execution",
+          "output_tokens": 12326,
+          "remaining_budget": 0.1501458,
+          "searches": 1,
+          "stage": "finish",
+          "stop_reason": "completed",
+          "successful_searches": 1,
+          "tool_calls": 6,
+          "trace_id": "e4fa6f8f67a6415f98fc9ddf5f944893",
+          "uncertain_cost_reservation": 0.0
+        }
+      ],
+      "researchEngine": "ai_chat",
+      "researchLimitations": [
+        "Derived position splits use complete opponent team-game totals; research_defense position observations use per-player game samples. Neither measures individual defensive assignments.",
+        "Potential assists, rebound chances, touches and measured tracking matchups are not in the stored feeds; disclose any gaps rather than infer measurements.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "researchNotes": [],
+      "researchVersion": "full-research-v1",
+      "status": "completed"
     }
   ]
 }
