@@ -12141,6 +12141,291 @@
         "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
       ],
       "status": "completed"
+    },
+    {
+      "analysis": "Ranked by role/minutes stability and recent actual support, not by supplied averages alone. The supplied logs are the player-level statistical evidence; they have no public URL, so the cited URLs document the schedule and retrieved official availability evidence rather than independently linking every log entry. Important limitation: the official injury reports retrieved are dated Dec. 26 and cover that date\u2019s games, not POR\u2013DET on Dec. 27. Both teams played Dec. 26 and are scheduled again Dec. 27, so I account for a second-night workload concern for both. I found no game-specific confirmed starters, Dec. 27 injury report, individual defensive assignments, or measured matchup data; I do not assume those are known. Detroit\u2019s Dec. 26 report lists Cunningham and Duren out, which informs the role assessment only conditionally for the next game. Projections are conditional on each listed candidate being active and receiving a normal rotation role; Ja Morant is omitted because his retrieved 'available' designation is only for Dec. 26 and his next-game status is unverified.",
+      "completedWebSearches": 3,
+      "dataFingerprint": "c538dd6c8fc6e2e6998c171016eb594addcc0e812c24632bdc01512ca61ce27b",
+      "estimatedCost": 0.059021,
+      "evidence": [
+        "Deni Avdija \u2014 6.4 AST. Original reasoning: Best combination of established workload and playmaking evidence among the candidates. In the supplied last five logs Avdija averaged 7.0 assists and about 37 minutes; the last-ten assist average is 6.91. I project 6.4 rather than copying either average: the last-five sample includes a 44-minute game, the teams are on the second night of a back-to-back, and Morant\u2019s Portland availability/role for this game is not confirmed. No individual Detroit matchup assignment was verified, so I apply no invented defender adjustment. Portland\u2019s Dec. 26 report confirms only that Avdija was not listed among the cited out players for that date; it is not Dec. 27 clearance. Recent-game reference: 6.91 from 10 observed games. Recent minutes: [34.0, 44.0, 32.0, 40.0, 36.0, 37.0, 35.0, 33.0, 39.0, 33.0]. Sources: https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details.",
+        "Daniss Jenkins \u2014 15.5 PTS. Original reasoning: Jenkins averaged 16.6 points in the supplied last five, with about 31 minutes per game, and scored at least 14 in four of those five. His ten-game scoring average is higher, but that is not a reason to project the same output automatically: recent high shooting efficiency and a second consecutive game make a modest haircut appropriate. Cunningham was listed out on Detroit\u2019s Dec. 26 injury report, supporting the possibility of continued lead-guard opportunity, but that report does not confirm his status for POR\u2013DET. Huerter is a credible role alternative; Jenkins ranks ahead here on recent shot volume and scoring workload. No direct defender or matchup assignment was verified. Recent-game reference: 17.95 from 10 observed games. Recent minutes: [21.0, 36.0, 31.0, 36.0, 31.0, 35.0, 33.0, 28.0, 37.0, 35.0]. Sources: https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details.",
+        "Ausar Thompson \u2014 8.2 REB. Original reasoning: Thompson averaged 9.0 rebounds over the supplied last five, but his minutes in that stretch were about 29 per game and his ten-game rebound average is 8.84. I set the projection below both recent averages to reflect back-to-back workload and the volatility in his recent rebound totals (including a 13-rebound game). His role and minutes have been more consistent than the Detroit frontcourt alternatives, making this preferable to guessing which backup big gains time with Duren out. No opponent-specific rebounding matchup or individual assignment was verified; the local positional aggregates are too coarse to justify an uplift. Recent-game reference: 8.84 from 10 observed games. Recent minutes: [23.0, 31.0, 30.0, 31.0, 28.0, 32.0, 30.0, 29.0, 35.0, 33.0]. Sources: https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details.",
+        "Donovan Clingan \u2014 8.4 REB. Original reasoning: Clingan\u2019s supplied last-five results average 9.4 rebounds in about 27 minutes; the ten-game average is 9.56. I project 8.4, discounting the observed rate for the second-night schedule and Portland\u2019s center-minute competition: Robert Williams III also has a recent rebounding role, and neither player\u2019s Dec. 27 allocation is confirmed. This remains a viable projection because Clingan\u2019s minutes have repeatedly been in the low-to-low-30s and his rebound production is less dependent on shooting conversion than points or threes. I found no verified Detroit individual defensive assignment or game-specific rebounding matchup, so the projection does not claim a matchup boost. Recent-game reference: 9.56 from 10 observed games. Recent minutes: [24.0, 31.0, 21.0, 31.0, 30.0, 27.0, 31.0, 27.0, 28.0, 31.0]. Sources: https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details.",
+        "John Collins \u2014 13.8 PTS. Original reasoning: Collins averaged 14.4 points in the supplied last five while playing about 28 minutes; his last-ten average is 14.15. The 13.8 projection is close to that stable recent level but slightly reduced for a second consecutive game and uncertainty about Detroit\u2019s frontcourt rotation. Duren was listed out on Detroit\u2019s Dec. 26 report, which makes Collins\u2019s role relevant, but I do not treat that as confirmed Dec. 27 availability or assume a fixed minutes increase. Reed and Smith are real rotation alternatives; that competition is why Collins does not receive an upward adjustment based solely on Duren\u2019s listed absence. No individual Portland matchup assignment was verified. Recent-game reference: 14.15 from 10 observed games. Recent minutes: [21.0, 31.0, 30.0, 30.0, 30.0, 18.0, 33.0, 24.0, 28.0, 23.0]. Sources: https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_08_00PM.pdf#page=2",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_07_15PM.pdf#page=3",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_01_00AM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_01_45PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_00PM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_30AM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_30PM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_45AM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_45PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_07_15AM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_00AM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_45AM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_09_30AM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_00PM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_00PM.pdf?utm_source=openai#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_45PM.pdf#page=4",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_45PM.pdf?utm_source=openai#page=4",
+        "https://cdn-uat.nba.com/player/1629630/ja-morant",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=blazers",
+        "https://craftednba.com/nba-picks/2026-12-27/trail-blazers-vs-pistons",
+        "https://formcalls.com/nba/portland-trail-blazers-vs-detroit-pistons-2026-12-27/",
+        "https://statchasers.com/nba/teams/detroit-pistons/",
+        "https://wheresmyteam.com/games/detroit-pistons-vs-portland-trail-blazers/",
+        "https://www-ng.nba.com/stats/fantasynews?Team=blazers",
+        "https://www-ng.nba.com/stats/fantasynews?Team=nets",
+        "https://www.nba.com/blazers/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details",
+        "https://www.nba.com/blazers/schedule",
+        "https://www.nba.com/game/0022600438?watchLive=",
+        "https://www.nba.com/game/0022600438?watchLive=&utm_source=openai",
+        "https://www.nba.com/game/0022600452?cp1=web&cp2=schedule&cp3=%7Bcp_3%7D&cp4=%7Bcp_4%7D&howToWatch=false&partnerRef=TrailBlazers",
+        "https://www.nba.com/game/por-vs-was-0022600438",
+        "https://www.nba.com/news/pistons-share-updates-on-cunningham-and-duren",
+        "https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details",
+        "https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details?utm_source=openai",
+        "https://www.nba.com/pistons/news/detroit-pistons-to-host-wwe-night-on-december-27",
+        "https://www.nba.com/pistons/schedule?vm=r",
+        "https://www.nba.com/player/1629630/shai_gilgeous-alexander",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nba.com/players/injury-report?utm_source=openai",
+        "https://www.nba.com/schedule/2026",
+        "https://www.nba.com/schedule/blazers?bc=NBA+TV&cal=all&pd=false",
+        "https://www.nba.com/schedule/blazers?cal=10",
+        "https://www.nba.com/stats/fantasynews?Team=blazers",
+        "https://www.nba.com/stats/fantasynews?Team=pacers",
+        "https://www.nba.com/team/1610612757",
+        "https://www.nba.com/team/1610612757/trail-blazers/schedule",
+        "https://www.nba.com/team/1610612765/onoffcourt-scoring",
+        "https://www.nba.com/team/1610612765/onoffcourt-scoring?utm_source=openai",
+        "https://www.pinoyball.com/predictions/portland-trail-blazers-vs-detroit-pistons-2026-12-28-prediction/",
+        "https://www.rotowire.com/basketball/nba-lineups.php?hl=en_US",
+        "https://www.rotowire.com/basketball/news.php?team=POR",
+        "https://www.statiqsports.com/games/nba/por-at-det-2026-12-27"
+      ],
+      "evidencePolicy": "independent-observations-v1",
+      "gameID": "401910201",
+      "generatedAt": "2026-12-26T21:28:12.122635+00:00",
+      "lastUpdatedAt": "2026-12-26T21:28:12.122635+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 6.91
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-26T21:28:12.122635+00:00",
+          "id": "401910201-1630166-AST",
+          "label": "Deni Avdija \u2014 6.4 AST",
+          "market": "AST",
+          "playerID": "1630166",
+          "projectedValue": 6.4,
+          "rationale": "Best combination of established workload and playmaking evidence among the candidates. In the supplied last five logs Avdija averaged 7.0 assists and about 37 minutes; the last-ten assist average is 6.91. I project 6.4 rather than copying either average: the last-five sample includes a 44-minute game, the teams are on the second night of a back-to-back, and Morant\u2019s Portland availability/role for this game is not confirmed. No individual Detroit matchup assignment was verified, so I apply no invented defender adjustment. Portland\u2019s Dec. 26 report confirms only that Avdija was not listed among the cited out players for that date; it is not Dec. 27 clearance.",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 17.95
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-26T21:28:12.122635+00:00",
+          "id": "401910201-1642450-PTS",
+          "label": "Daniss Jenkins \u2014 15.5 PTS",
+          "market": "PTS",
+          "playerID": "1642450",
+          "projectedValue": 15.5,
+          "rationale": "Jenkins averaged 16.6 points in the supplied last five, with about 31 minutes per game, and scored at least 14 in four of those five. His ten-game scoring average is higher, but that is not a reason to project the same output automatically: recent high shooting efficiency and a second consecutive game make a modest haircut appropriate. Cunningham was listed out on Detroit\u2019s Dec. 26 injury report, supporting the possibility of continued lead-guard opportunity, but that report does not confirm his status for POR\u2013DET. Huerter is a credible role alternative; Jenkins ranks ahead here on recent shot volume and scoring workload. No direct defender or matchup assignment was verified.",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 8.84
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-26T21:28:12.122635+00:00",
+          "id": "401910201-1641709-REB",
+          "label": "Ausar Thompson \u2014 8.2 REB",
+          "market": "REB",
+          "playerID": "1641709",
+          "projectedValue": 8.2,
+          "rationale": "Thompson averaged 9.0 rebounds over the supplied last five, but his minutes in that stretch were about 29 per game and his ten-game rebound average is 8.84. I set the projection below both recent averages to reflect back-to-back workload and the volatility in his recent rebound totals (including a 13-rebound game). His role and minutes have been more consistent than the Detroit frontcourt alternatives, making this preferable to guessing which backup big gains time with Duren out. No opponent-specific rebounding matchup or individual assignment was verified; the local positional aggregates are too coarse to justify an uplift.",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 9.56
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-26T21:28:12.122635+00:00",
+          "id": "401910201-1642270-REB",
+          "label": "Donovan Clingan \u2014 8.4 REB",
+          "market": "REB",
+          "playerID": "1642270",
+          "projectedValue": 8.4,
+          "rationale": "Clingan\u2019s supplied last-five results average 9.4 rebounds in about 27 minutes; the ten-game average is 9.56. I project 8.4, discounting the observed rate for the second-night schedule and Portland\u2019s center-minute competition: Robert Williams III also has a recent rebounding role, and neither player\u2019s Dec. 27 allocation is confirmed. This remains a viable projection because Clingan\u2019s minutes have repeatedly been in the low-to-low-30s and his rebound production is less dependent on shooting conversion than points or threes. I found no verified Detroit individual defensive assignment or game-specific rebounding matchup, so the projection does not claim a matchup boost.",
+          "recommendationRank": 4,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 14.15
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-26T21:28:12.122635+00:00",
+          "id": "401910201-1628381-PTS",
+          "label": "John Collins \u2014 13.8 PTS",
+          "market": "PTS",
+          "playerID": "1628381",
+          "projectedValue": 13.8,
+          "rationale": "Collins averaged 14.4 points in the supplied last five while playing about 28 minutes; his last-ten average is 14.15. The 13.8 projection is close to that stable recent level but slightly reduced for a second consecutive game and uncertainty about Detroit\u2019s frontcourt rotation. Duren was listed out on Detroit\u2019s Dec. 26 report, which makes Collins\u2019s role relevant, but I do not treat that as confirmed Dec. 27 availability or assume a fixed minutes increase. Reed and Smith are real rotation alternatives; that competition is why Collins does not receive an upward adjustment based solely on Duren\u2019s listed absence. No individual Portland matchup assignment was verified.",
+          "recommendationRank": 5,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/pistons/game/0022600452-blazers-vs-pistons-detroit-mi-12-27-2026/event-details"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-26T21:28:12.122635+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Derived position splits use complete opponent team-game totals; research_defense position observations use per-player game samples. Neither measures individual defensive assignments.",
+        "Potential assists, rebound chances, touches and measured tracking matchups are not in the stored feeds; disclose any gaps rather than infer measurements.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
+    },
+    {
+      "analysis": "Three plays are supported; I am not padding the card to five. The projections use the supplied recent actual-game logs and minutes, with independent adjustments for matchup evidence and uncertainty. Public checks found the NBA\u2019s injury-report guidance and Lakers injury page, but not a game-specific final report for this matchup or a current Memphis team report. Doncic\u2019s latest Lakers-page update was for the Dec. 25 game, not confirmation for Memphis; Grimes being listed available on Dec. 25 likewise does not confirm his Dec. 27 status or starting role. I therefore avoid making a Lakers perimeter play that depends on that unresolved situation. Official Lakers game notes provide the prior Nov. 29 matchup context; no verified individual defensive assignment or tracking-based opportunity data was available. Sources: https://www.nba.com/players/injury-report ; https://www.nba.com/lakers/lakers-injury-report ; https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_01_15AM.pdf ; https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4",
+      "completedWebSearches": 2,
+      "dataFingerprint": "c538dd6c8fc6e2e6998c171016eb594addcc0e812c24632bdc01512ca61ce27b",
+      "estimatedCost": 0.045973,
+      "evidence": [
+        "Walker Kessler \u2014 11.6 REB. Original reasoning: Kessler is the best-supported combination of recent role and direct matchup evidence. The supplied logs show 30.4 minutes and 12.0 rebounds per game over his last five, close to his 11.87 ten-game average, so I make only a small downward adjustment rather than extrapolating the recent high. The Lakers\u2019 official game notes record 16 rebounds for him against Memphis on Nov. 29, useful but only one-game evidence. Memphis\u2019s locally derived team rebounding profile is a counterweight, so the projection stays below that head-to-head result. Availability: no Kessler injury is listed in the supplied data; a game-specific official Lakers report was not verified. Sources: https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4 ; https://www.nba.com/players/injury-report Recent-game reference: 11.87 from 10 observed games. Recent minutes: [28.0, 25.0, 34.0, 35.0, 30.0, 34.0, 34.0, 35.0, 33.0, 32.0]. Sources: https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4, https://www.nba.com/players/injury-report.",
+        "Cam Spencer \u2014 7.2 AST. Original reasoning: Spencer\u2019s supplied last-five average is 7.8 assists in 32.2 minutes, while his ten-game average is 7.55. I project slightly below both: the recent high includes an 11-assist game, and the available evidence does not confirm Memphis\u2019s exact active lineup or Spencer\u2019s next-game minutes. The supplied local team pace estimates are about 100 possessions, not a clear reason to boost counting stats. The Lakers\u2019 position-group assist figures are derived and are not measured assignments, so I do not use them as a strong matchup uplift. Availability: no Spencer injury is listed in the supplied data; a current, game-specific Memphis report was not independently verified. Sources: https://www.nba.com/players/injury-report ; https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4 Recent-game reference: 7.55 from 10 observed games. Recent minutes: [32.0, 34.0, 36.0, 27.0, 32.0, 35.0, 29.0, 37.0, 32.0, 28.0]. Sources: https://www.nba.com/players/injury-report, https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4.",
+        "Cedric Coward \u2014 20.5 PTS. Original reasoning: Coward\u2019s supplied recent workload is substantial: 29.8 minutes and 22.2 points per game over his last five, against a ten-game average of 23.45. I lower the projection for shooting variability and the specific prior meeting: official Lakers notes record 16 points on 4-for-14 shooting, including 1-for-7 from three, against the Lakers on Nov. 29. That single game is not enough to assume the same result, but it argues against simply carrying forward the recent scoring rate. Availability: no Coward injury is listed in the supplied data; current Memphis availability and rotation were not confirmed by a game-specific official report in this research. Sources: https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4 ; https://www.nba.com/players/injury-report Recent-game reference: 23.45 from 10 observed games. Recent minutes: [25.0, 31.0, 36.0, 24.0, 33.0, 36.0, 30.0, 34.0, 28.0, 32.0]. Sources: https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4, https://www.nba.com/players/injury-report.",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_45PM.pdf#page=7",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_01_15AM.pdf#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_01_15AM.pdf?utm_source=openai#page=1",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_07_45AM.pdf#page=1",
+        "https://as.com/us/baloncesto/rob-pelinka-un-genio-incomprendido-f202612-n/",
+        "https://cdn-uat.nba.com/player/1629029",
+        "https://cdn-uat.nba.com/stats/fantasynews?Team=lakers",
+        "https://craftednba.com/nba-picks/2026-12-27/grizzlies-vs-lakers",
+        "https://fcp.news/teams/LAL?player=1629656",
+        "https://seamfantasy.com/nba/teams/lakers",
+        "https://sports.yahoo.com/nba/articles/news-coward-wells-grizzlies-face-001859405.html",
+        "https://sportsbadger.com/nba/games/20261227-mem-lal/",
+        "https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4",
+        "https://www.nba.com/gamenotes/lakers.pdf?tid=1737551647148#page=4",
+        "https://www.nba.com/gamenotes/lakers.pdf?tid=1740909963168#page=4",
+        "https://www.nba.com/lakers/lakers-injury-report",
+        "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
+        "https://www.nba.com/players/injury-report",
+        "https://www.nba.com/sixers/news/sixers-at-lakers-christmas-game-preview-injury-report-and-how-to-watch-12-25-2026",
+        "https://www.reddit.com/r/lakers/comments/1yu2b2m/lakers_daily_discussion_saturday_december_26/",
+        "https://www.reddit.com/r/memphisgrizzlies/comments/1yrxo4j/raptors_vs_grizzlies_injury_reports_and_gameday/",
+        "https://www.statiqsports.com/nba/teams/lal/lineup"
+      ],
+      "evidencePolicy": "independent-observations-v1",
+      "gameID": "401910206",
+      "generatedAt": "2026-12-26T21:38:23.533023+00:00",
+      "lastUpdatedAt": "2026-12-26T21:38:23.533023+00:00",
+      "model": "gpt-6-luna",
+      "policyVersion": "nba-researched-five-v4",
+      "predictions": [
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 11.87
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-26T21:38:23.533023+00:00",
+          "id": "401910206-1631117-REB",
+          "label": "Walker Kessler \u2014 11.6 REB",
+          "market": "REB",
+          "playerID": "1631117",
+          "projectedValue": 11.6,
+          "rationale": "Kessler is the best-supported combination of recent role and direct matchup evidence. The supplied logs show 30.4 minutes and 12.0 rebounds per game over his last five, close to his 11.87 ten-game average, so I make only a small downward adjustment rather than extrapolating the recent high. The Lakers\u2019 official game notes record 16 rebounds for him against Memphis on Nov. 29, useful but only one-game evidence. Memphis\u2019s locally derived team rebounding profile is a counterweight, so the projection stays below that head-to-head result. Availability: no Kessler injury is listed in the supplied data; a game-specific official Lakers report was not verified. Sources: https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4 ; https://www.nba.com/players/injury-report",
+          "recommendationRank": 1,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4",
+            "https://www.nba.com/players/injury-report"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 7.55
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-26T21:38:23.533023+00:00",
+          "id": "401910206-1642285-AST",
+          "label": "Cam Spencer \u2014 7.2 AST",
+          "market": "AST",
+          "playerID": "1642285",
+          "projectedValue": 7.2,
+          "rationale": "Spencer\u2019s supplied last-five average is 7.8 assists in 32.2 minutes, while his ten-game average is 7.55. I project slightly below both: the recent high includes an 11-assist game, and the available evidence does not confirm Memphis\u2019s exact active lineup or Spencer\u2019s next-game minutes. The supplied local team pace estimates are about 100 possessions, not a clear reason to boost counting stats. The Lakers\u2019 position-group assist figures are derived and are not measured assignments, so I do not use them as a strong matchup uplift. Availability: no Spencer injury is listed in the supplied data; a current, game-specific Memphis report was not independently verified. Sources: https://www.nba.com/players/injury-report ; https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4",
+          "recommendationRank": 2,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/players/injury-report",
+            "https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4"
+          ]
+        },
+        {
+          "baseline": {
+            "observations": 10,
+            "value": 23.45
+          },
+          "comparisonLine": null,
+          "generatedAt": "2026-12-26T21:38:23.533023+00:00",
+          "id": "401910206-1642907-PTS",
+          "label": "Cedric Coward \u2014 20.5 PTS",
+          "market": "PTS",
+          "playerID": "1642907",
+          "projectedValue": 20.5,
+          "rationale": "Coward\u2019s supplied recent workload is substantial: 29.8 minutes and 22.2 points per game over his last five, against a ten-game average of 23.45. I lower the projection for shooting variability and the specific prior meeting: official Lakers notes record 16 points on 4-for-14 shooting, including 1-for-7 from three, against the Lakers on Nov. 29. That single game is not enough to assume the same result, but it argues against simply carrying forward the recent scoring rate. Availability: no Coward injury is listed in the supplied data; current Memphis availability and rotation were not confirmed by a game-specific official report in this research. Sources: https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4 ; https://www.nba.com/players/injury-report",
+          "recommendationRank": 3,
+          "researchStatus": "public_sources_cited",
+          "sourceURLs": [
+            "https://www.nba.com/gamenotes/lakers.pdf?tid=1735367425289#page=4",
+            "https://www.nba.com/players/injury-report"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-26T21:38:23.533023+00:00",
+      "recommendationFormat": "five_ranked_numerical_plays",
+      "researchLimitations": [
+        "Derived position splits use complete opponent team-game totals; research_defense position observations use per-player game samples. Neither measures individual defensive assignments.",
+        "Potential assists, rebound chances, touches and measured tracking matchups are not in the stored feeds; disclose any gaps rather than infer measurements.",
+        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
+      ],
+      "status": "completed"
     }
   ]
 }

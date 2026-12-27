@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T21:09:41.362761+00:00",
+  "last_updated": "2026-12-27T07:04:45.786587+00:00",
   "method": "Minutes-adjusted estimated usage: 100 * player used actions * (team minutes / 5) / (player minutes * team used actions); complete team box scores only",
   "players": [
     {
@@ -39,30 +39,30 @@
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 23.73,
-      "games": 23,
-      "minutes_per_game": 16.61,
+      "estimated_usage_pct": 23.58,
+      "games": 24,
+      "minutes_per_game": 16.67,
       "name": "Corey Kispert",
       "player_id": "1630557",
-      "possessions_used_per_36": 18.23,
+      "possessions_used_per_36": 18.13,
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 12.06,
-      "games": 8,
-      "minutes_per_game": 4.0,
+      "estimated_usage_pct": 11.35,
+      "games": 9,
+      "minutes_per_game": 4.44,
       "name": "Dorian Finney-Smith",
       "player_id": "1627827",
-      "possessions_used_per_36": 11.25,
+      "possessions_used_per_36": 9.9,
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 13.38,
-      "games": 30,
-      "minutes_per_game": 32.13,
+      "estimated_usage_pct": 13.67,
+      "games": 31,
+      "minutes_per_game": 32.23,
       "name": "Dyson Daniels",
       "player_id": "1630700",
-      "possessions_used_per_36": 11.46,
+      "possessions_used_per_36": 11.68,
       "team": "ATL"
     },
     {
@@ -84,48 +84,48 @@
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 16.69,
-      "games": 17,
-      "minutes_per_game": 16.0,
+      "estimated_usage_pct": 16.49,
+      "games": 18,
+      "minutes_per_game": 15.94,
       "name": "Jock Landale",
       "player_id": "1629111",
-      "possessions_used_per_36": 15.63,
+      "possessions_used_per_36": 15.37,
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 16.42,
-      "games": 26,
-      "minutes_per_game": 25.62,
+      "estimated_usage_pct": 16.44,
+      "games": 27,
+      "minutes_per_game": 25.96,
       "name": "Kingston Flemings",
       "player_id": "5149077",
-      "possessions_used_per_36": 14.31,
+      "possessions_used_per_36": 14.26,
       "team": "ATL"
     },
     {
       "estimated_usage_pct": 16.92,
-      "games": 28,
-      "minutes_per_game": 25.54,
+      "games": 29,
+      "minutes_per_game": 25.79,
       "name": "Luguentz Dort",
       "player_id": "1629652",
-      "possessions_used_per_36": 14.73,
+      "possessions_used_per_36": 14.68,
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 27.07,
-      "games": 30,
-      "minutes_per_game": 31.7,
+      "estimated_usage_pct": 26.99,
+      "games": 31,
+      "minutes_per_game": 31.68,
       "name": "Nickeil Alexander-Walker",
       "player_id": "1629638",
-      "possessions_used_per_36": 23.5,
+      "possessions_used_per_36": 23.37,
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 18.56,
-      "games": 30,
-      "minutes_per_game": 30.17,
+      "estimated_usage_pct": 18.89,
+      "games": 31,
+      "minutes_per_game": 30.26,
       "name": "Onyeka Okongwu",
       "player_id": "1630168",
-      "possessions_used_per_36": 16.36,
+      "possessions_used_per_36": 16.58,
       "team": "ATL"
     },
     {
@@ -138,21 +138,21 @@
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 23.32,
-      "games": 10,
-      "minutes_per_game": 9.7,
+      "estimated_usage_pct": 23.1,
+      "games": 11,
+      "minutes_per_game": 10.0,
       "name": "RayJ Dennis",
       "player_id": "1642484",
-      "possessions_used_per_36": 19.61,
+      "possessions_used_per_36": 19.26,
       "team": "ATL"
     },
     {
-      "estimated_usage_pct": 14.87,
-      "games": 24,
-      "minutes_per_game": 15.08,
+      "estimated_usage_pct": 14.91,
+      "games": 25,
+      "minutes_per_game": 15.28,
       "name": "Zuby Ejiofor",
       "player_id": "5106262",
-      "possessions_used_per_36": 13.45,
+      "possessions_used_per_36": 13.41,
       "team": "ATL"
     },
     {
@@ -174,21 +174,21 @@
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 16.85,
-      "games": 25,
-      "minutes_per_game": 23.92,
+      "estimated_usage_pct": 16.49,
+      "games": 26,
+      "minutes_per_game": 24.12,
       "name": "Danny Wolf",
       "player_id": "1642874",
-      "possessions_used_per_36": 13.84,
+      "possessions_used_per_36": 13.49,
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 15.39,
-      "games": 29,
-      "minutes_per_game": 25.76,
+      "estimated_usage_pct": 15.12,
+      "games": 30,
+      "minutes_per_game": 25.87,
       "name": "Day'Ron Sharpe",
       "player_id": "1630549",
-      "possessions_used_per_36": 12.57,
+      "possessions_used_per_36": 12.33,
       "team": "BKN"
     },
     {
@@ -201,30 +201,30 @@
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 25.31,
-      "games": 23,
-      "minutes_per_game": 22.61,
+      "estimated_usage_pct": 25.28,
+      "games": 24,
+      "minutes_per_game": 22.38,
       "name": "Egor Demin",
       "player_id": "5175643",
-      "possessions_used_per_36": 21.16,
+      "possessions_used_per_36": 21.13,
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 8.2,
-      "games": 14,
-      "minutes_per_game": 15.64,
+      "estimated_usage_pct": 8.4,
+      "games": 15,
+      "minutes_per_game": 15.6,
       "name": "Grant Nelson",
       "player_id": "1641761",
-      "possessions_used_per_36": 6.81,
+      "possessions_used_per_36": 6.97,
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 21.85,
-      "games": 27,
-      "minutes_per_game": 20.3,
+      "estimated_usage_pct": 22.19,
+      "games": 28,
+      "minutes_per_game": 19.71,
       "name": "Jordan Poole",
       "player_id": "1629673",
-      "possessions_used_per_36": 18.57,
+      "possessions_used_per_36": 18.62,
       "team": "BKN"
     },
     {
@@ -237,21 +237,21 @@
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 20.56,
-      "games": 3,
-      "minutes_per_game": 12.67,
+      "estimated_usage_pct": 19.76,
+      "games": 4,
+      "minutes_per_game": 10.75,
       "name": "Joshua Jefferson",
       "player_id": "4870564",
-      "possessions_used_per_36": 11.25,
+      "possessions_used_per_36": 11.62,
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 28.51,
-      "games": 30,
-      "minutes_per_game": 33.9,
+      "estimated_usage_pct": 28.64,
+      "games": 31,
+      "minutes_per_game": 34.06,
       "name": "Julius Randle",
       "player_id": "203944",
-      "possessions_used_per_36": 23.51,
+      "possessions_used_per_36": 23.64,
       "team": "BKN"
     },
     {
@@ -264,30 +264,30 @@
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 25.4,
-      "games": 25,
-      "minutes_per_game": 26.8,
+      "estimated_usage_pct": 25.62,
+      "games": 26,
+      "minutes_per_game": 26.96,
       "name": "Mikel Brown Jr.",
       "player_id": "5101761",
-      "possessions_used_per_36": 21.15,
+      "possessions_used_per_36": 21.35,
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 21.28,
-      "games": 21,
-      "minutes_per_game": 16.05,
+      "estimated_usage_pct": 20.81,
+      "games": 22,
+      "minutes_per_game": 15.5,
       "name": "Moritz Wagner",
       "player_id": "1629021",
-      "possessions_used_per_36": 17.1,
+      "possessions_used_per_36": 17.01,
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 14.81,
-      "games": 30,
-      "minutes_per_game": 22.33,
+      "estimated_usage_pct": 14.65,
+      "games": 31,
+      "minutes_per_game": 21.9,
       "name": "Noah Clowney",
       "player_id": "1641730",
-      "possessions_used_per_36": 12.26,
+      "possessions_used_per_36": 12.21,
       "team": "BKN"
     },
     {
@@ -300,21 +300,21 @@
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 19.29,
-      "games": 22,
-      "minutes_per_game": 32.64,
+      "estimated_usage_pct": 19.43,
+      "games": 23,
+      "minutes_per_game": 32.74,
       "name": "Trey Murphy III",
       "player_id": "1630530",
-      "possessions_used_per_36": 16.56,
+      "possessions_used_per_36": 16.65,
       "team": "BKN"
     },
     {
-      "estimated_usage_pct": 14.23,
-      "games": 5,
-      "minutes_per_game": 12.0,
+      "estimated_usage_pct": 14.97,
+      "games": 6,
+      "minutes_per_game": 13.83,
       "name": "Tyler Bilodeau",
       "player_id": "5105626",
-      "possessions_used_per_36": 11.52,
+      "possessions_used_per_36": 12.61,
       "team": "BKN"
     },
     {
@@ -525,21 +525,21 @@
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 30.55,
-      "games": 28,
-      "minutes_per_game": 31.43,
+      "estimated_usage_pct": 30.36,
+      "games": 29,
+      "minutes_per_game": 31.59,
       "name": "Brandon Miller",
       "player_id": "1641706",
-      "possessions_used_per_36": 25.15,
+      "possessions_used_per_36": 24.92,
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 20.47,
-      "games": 29,
-      "minutes_per_game": 16.69,
+      "estimated_usage_pct": 20.26,
+      "games": 30,
+      "minutes_per_game": 17.0,
       "name": "Christian Anderson",
       "player_id": "5060701",
-      "possessions_used_per_36": 16.31,
+      "possessions_used_per_36": 16.04,
       "team": "CHA"
     },
     {
@@ -552,21 +552,21 @@
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 18.93,
-      "games": 19,
-      "minutes_per_game": 24.05,
+      "estimated_usage_pct": 19.09,
+      "games": 20,
+      "minutes_per_game": 24.5,
       "name": "Dennis Schroder",
       "player_id": "3032979",
-      "possessions_used_per_36": 15.94,
+      "possessions_used_per_36": 15.99,
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 16.1,
-      "games": 16,
-      "minutes_per_game": 20.44,
+      "estimated_usage_pct": 16.34,
+      "games": 17,
+      "minutes_per_game": 20.65,
       "name": "Grant Williams",
       "player_id": "1629684",
-      "possessions_used_per_36": 13.07,
+      "possessions_used_per_36": 13.2,
       "team": "CHA"
     },
     {
@@ -579,12 +579,12 @@
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 16.86,
-      "games": 10,
-      "minutes_per_game": 13.4,
+      "estimated_usage_pct": 16.63,
+      "games": 11,
+      "minutes_per_game": 13.64,
       "name": "Hannes Steinbach",
       "player_id": "5281370",
-      "possessions_used_per_36": 12.94,
+      "possessions_used_per_36": 12.73,
       "team": "CHA"
     },
     {
@@ -624,12 +624,12 @@
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 27.11,
-      "games": 30,
-      "minutes_per_game": 32.93,
+      "estimated_usage_pct": 27.33,
+      "games": 31,
+      "minutes_per_game": 32.97,
       "name": "Naz Reid",
       "player_id": "1629675",
-      "possessions_used_per_36": 22.05,
+      "possessions_used_per_36": 22.16,
       "team": "CHA"
     },
     {
@@ -642,39 +642,39 @@
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 11.35,
-      "games": 19,
-      "minutes_per_game": 19.37,
+      "estimated_usage_pct": 11.63,
+      "games": 20,
+      "minutes_per_game": 19.1,
       "name": "Royce O'Neale",
       "player_id": "1626220",
-      "possessions_used_per_36": 9.74,
+      "possessions_used_per_36": 9.85,
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 10.39,
-      "games": 29,
-      "minutes_per_game": 18.38,
+      "estimated_usage_pct": 10.21,
+      "games": 30,
+      "minutes_per_game": 18.63,
       "name": "Ryan Kalkbrenner",
       "player_id": "1641750",
-      "possessions_used_per_36": 8.82,
+      "possessions_used_per_36": 8.6,
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 12.83,
-      "games": 28,
-      "minutes_per_game": 21.68,
+      "estimated_usage_pct": 13.03,
+      "games": 29,
+      "minutes_per_game": 21.62,
       "name": "Sion James",
       "player_id": "1642883",
-      "possessions_used_per_36": 10.22,
+      "possessions_used_per_36": 10.34,
       "team": "CHA"
     },
     {
-      "estimated_usage_pct": 13.41,
-      "games": 26,
-      "minutes_per_game": 13.5,
+      "estimated_usage_pct": 13.65,
+      "games": 27,
+      "minutes_per_game": 13.44,
       "name": "Tidjane Salaun",
       "player_id": "5211176",
-      "possessions_used_per_36": 11.98,
+      "possessions_used_per_36": 12.08,
       "team": "CHA"
     },
     {
@@ -714,21 +714,21 @@
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 19.65,
-      "games": 29,
-      "minutes_per_game": 18.9,
+      "estimated_usage_pct": 19.96,
+      "games": 30,
+      "minutes_per_game": 18.83,
       "name": "Buddy Hield",
       "player_id": "1627741",
-      "possessions_used_per_36": 16.86,
+      "possessions_used_per_36": 17.05,
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 27.3,
-      "games": 11,
-      "minutes_per_game": 30.0,
+      "estimated_usage_pct": 26.69,
+      "games": 12,
+      "minutes_per_game": 29.33,
       "name": "Caleb Wilson",
       "player_id": "5095151",
-      "possessions_used_per_36": 24.44,
+      "possessions_used_per_36": 24.0,
       "team": "CHI"
     },
     {
@@ -750,12 +750,12 @@
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 12.92,
-      "games": 30,
-      "minutes_per_game": 25.23,
+      "estimated_usage_pct": 12.58,
+      "games": 31,
+      "minutes_per_game": 25.29,
       "name": "Isaac Okoro",
       "player_id": "1630171",
-      "possessions_used_per_36": 10.89,
+      "possessions_used_per_36": 10.6,
       "team": "CHI"
     },
     {
@@ -786,12 +786,12 @@
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 20.04,
-      "games": 29,
-      "minutes_per_game": 28.24,
+      "estimated_usage_pct": 20.2,
+      "games": 30,
+      "minutes_per_game": 28.37,
       "name": "Josh Giddey",
       "player_id": "1630581",
-      "possessions_used_per_36": 17.31,
+      "possessions_used_per_36": 17.41,
       "team": "CHI"
     },
     {
@@ -804,39 +804,39 @@
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 22.82,
-      "games": 31,
-      "minutes_per_game": 27.74,
+      "estimated_usage_pct": 22.83,
+      "games": 32,
+      "minutes_per_game": 27.72,
       "name": "Matas Buzelis",
       "player_id": "1641824",
-      "possessions_used_per_36": 19.33,
+      "possessions_used_per_36": 19.32,
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 13.71,
-      "games": 20,
-      "minutes_per_game": 21.55,
+      "estimated_usage_pct": 13.81,
+      "games": 21,
+      "minutes_per_game": 22.19,
       "name": "Nic Claxton",
       "player_id": "1629651",
-      "possessions_used_per_36": 12.01,
+      "possessions_used_per_36": 12.07,
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 19.17,
-      "games": 27,
-      "minutes_per_game": 13.59,
+      "estimated_usage_pct": 19.35,
+      "games": 28,
+      "minutes_per_game": 13.54,
       "name": "Noa Essengue",
       "player_id": "1642855",
-      "possessions_used_per_36": 16.6,
+      "possessions_used_per_36": 16.69,
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 27.68,
-      "games": 21,
-      "minutes_per_game": 28.57,
+      "estimated_usage_pct": 27.67,
+      "games": 22,
+      "minutes_per_game": 28.68,
       "name": "Norman Powell",
       "player_id": "1626181",
-      "possessions_used_per_36": 24.83,
+      "possessions_used_per_36": 24.71,
       "team": "CHI"
     },
     {
@@ -858,21 +858,21 @@
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 25.14,
-      "games": 31,
-      "minutes_per_game": 20.13,
+      "estimated_usage_pct": 25.05,
+      "games": 32,
+      "minutes_per_game": 20.25,
       "name": "Tre Jones",
       "player_id": "1630200",
-      "possessions_used_per_36": 20.98,
+      "possessions_used_per_36": 20.88,
       "team": "CHI"
     },
     {
-      "estimated_usage_pct": 18.85,
-      "games": 18,
-      "minutes_per_game": 11.56,
+      "estimated_usage_pct": 18.36,
+      "games": 19,
+      "minutes_per_game": 11.58,
       "name": "Zach Collins",
       "player_id": "1628380",
-      "possessions_used_per_36": 13.38,
+      "possessions_used_per_36": 13.14,
       "team": "CHI"
     },
     {
@@ -1101,30 +1101,30 @@
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 13.15,
-      "games": 23,
-      "minutes_per_game": 23.17,
+      "estimated_usage_pct": 13.14,
+      "games": 24,
+      "minutes_per_game": 23.62,
       "name": "Caleb Martin",
       "player_id": "1628997",
-      "possessions_used_per_36": 11.16,
+      "possessions_used_per_36": 11.09,
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 31.37,
-      "games": 29,
-      "minutes_per_game": 34.93,
+      "estimated_usage_pct": 31.72,
+      "games": 30,
+      "minutes_per_game": 35.1,
       "name": "Cooper Flagg",
       "player_id": "1642843",
-      "possessions_used_per_36": 26.54,
+      "possessions_used_per_36": 26.76,
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 15.0,
-      "games": 30,
-      "minutes_per_game": 24.37,
+      "estimated_usage_pct": 15.04,
+      "games": 31,
+      "minutes_per_game": 24.68,
       "name": "Daniel Gafford",
       "player_id": "1629655",
-      "possessions_used_per_36": 12.86,
+      "possessions_used_per_36": 12.85,
       "team": "DAL"
     },
     {
@@ -1155,39 +1155,39 @@
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 15.69,
-      "games": 26,
-      "minutes_per_game": 16.88,
+      "estimated_usage_pct": 15.58,
+      "games": 27,
+      "minutes_per_game": 17.07,
       "name": "Max Christie",
       "player_id": "1631108",
-      "possessions_used_per_36": 13.63,
+      "possessions_used_per_36": 13.44,
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 18.87,
-      "games": 29,
-      "minutes_per_game": 19.48,
+      "estimated_usage_pct": 18.65,
+      "games": 30,
+      "minutes_per_game": 19.83,
       "name": "Morez Johnson Jr.",
       "player_id": "4873153",
-      "possessions_used_per_36": 15.07,
+      "possessions_used_per_36": 14.79,
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 16.76,
-      "games": 19,
-      "minutes_per_game": 4.74,
+      "estimated_usage_pct": 17.1,
+      "games": 20,
+      "minutes_per_game": 4.6,
       "name": "Moussa Cisse",
       "player_id": "1630619",
-      "possessions_used_per_36": 11.09,
+      "possessions_used_per_36": 11.24,
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 20.17,
-      "games": 26,
-      "minutes_per_game": 22.46,
+      "estimated_usage_pct": 20.37,
+      "games": 27,
+      "minutes_per_game": 22.19,
       "name": "Naji Marshall",
       "player_id": "1630230",
-      "possessions_used_per_36": 17.47,
+      "possessions_used_per_36": 17.53,
       "team": "DAL"
     },
     {
@@ -1200,21 +1200,21 @@
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 16.94,
-      "games": 20,
-      "minutes_per_game": 17.0,
+      "estimated_usage_pct": 17.19,
+      "games": 21,
+      "minutes_per_game": 17.43,
       "name": "Santi Aldama",
       "player_id": "1630583",
-      "possessions_used_per_36": 14.67,
+      "possessions_used_per_36": 14.84,
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 17.3,
-      "games": 6,
-      "minutes_per_game": 13.5,
+      "estimated_usage_pct": 17.06,
+      "games": 7,
+      "minutes_per_game": 12.86,
       "name": "Sergio de Larrea",
       "player_id": "5279129",
-      "possessions_used_per_36": 14.17,
+      "possessions_used_per_36": 13.95,
       "team": "DAL"
     },
     {
@@ -1227,21 +1227,21 @@
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 19.14,
-      "games": 29,
-      "minutes_per_game": 16.07,
+      "estimated_usage_pct": 18.89,
+      "games": 30,
+      "minutes_per_game": 15.8,
       "name": "Walter Clayton Jr.",
       "player_id": "1642383",
-      "possessions_used_per_36": 16.38,
+      "possessions_used_per_36": 16.26,
       "team": "DAL"
     },
     {
-      "estimated_usage_pct": 16.77,
-      "games": 30,
-      "minutes_per_game": 24.83,
+      "estimated_usage_pct": 16.61,
+      "games": 31,
+      "minutes_per_game": 24.68,
       "name": "Zaccharie Risacher",
       "player_id": "1642258",
-      "possessions_used_per_36": 14.27,
+      "possessions_used_per_36": 14.14,
       "team": "DAL"
     },
     {
@@ -1416,12 +1416,12 @@
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 17.9,
-      "games": 30,
-      "minutes_per_game": 29.4,
+      "estimated_usage_pct": 18.0,
+      "games": 31,
+      "minutes_per_game": 29.23,
       "name": "Ausar Thompson",
       "player_id": "1641709",
-      "possessions_used_per_36": 14.46,
+      "possessions_used_per_36": 14.51,
       "team": "DET"
     },
     {
@@ -1443,30 +1443,30 @@
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 20.83,
-      "games": 31,
-      "minutes_per_game": 30.87,
+      "estimated_usage_pct": 20.7,
+      "games": 32,
+      "minutes_per_game": 31.06,
       "name": "Daniss Jenkins",
       "player_id": "1642450",
-      "possessions_used_per_36": 17.1,
+      "possessions_used_per_36": 16.94,
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 19.74,
-      "games": 24,
-      "minutes_per_game": 29.46,
+      "estimated_usage_pct": 19.77,
+      "games": 25,
+      "minutes_per_game": 29.52,
       "name": "Duncan Robinson",
       "player_id": "1629130",
       "possessions_used_per_36": 16.08,
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 28.3,
-      "games": 14,
-      "minutes_per_game": 11.36,
+      "estimated_usage_pct": 27.61,
+      "games": 15,
+      "minutes_per_game": 11.47,
       "name": "Ebuka Okorie",
       "player_id": "5258459",
-      "possessions_used_per_36": 22.51,
+      "possessions_used_per_36": 21.85,
       "team": "DET"
     },
     {
@@ -1488,12 +1488,12 @@
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 21.94,
-      "games": 20,
-      "minutes_per_game": 25.55,
+      "estimated_usage_pct": 22.17,
+      "games": 21,
+      "minutes_per_game": 25.86,
       "name": "Isaiah Joe",
       "player_id": "1630198",
-      "possessions_used_per_36": 17.55,
+      "possessions_used_per_36": 17.74,
       "team": "DET"
     },
     {
@@ -1506,48 +1506,48 @@
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 16.04,
-      "games": 26,
-      "minutes_per_game": 17.38,
+      "estimated_usage_pct": 16.29,
+      "games": 27,
+      "minutes_per_game": 17.0,
       "name": "Javonte Green",
       "player_id": "1629750",
-      "possessions_used_per_36": 12.56,
+      "possessions_used_per_36": 12.63,
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 19.87,
-      "games": 31,
-      "minutes_per_game": 25.97,
+      "estimated_usage_pct": 20.71,
+      "games": 32,
+      "minutes_per_game": 25.19,
       "name": "John Collins",
       "player_id": "1628381",
-      "possessions_used_per_36": 16.24,
+      "possessions_used_per_36": 16.27,
       "team": "DET"
     },
     {
       "estimated_usage_pct": 17.41,
-      "games": 30,
-      "minutes_per_game": 26.27,
+      "games": 31,
+      "minutes_per_game": 26.35,
       "name": "Kevin Huerter",
       "player_id": "1628989",
-      "possessions_used_per_36": 14.62,
+      "possessions_used_per_36": 14.58,
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 19.29,
-      "games": 25,
-      "minutes_per_game": 24.04,
+      "estimated_usage_pct": 19.3,
+      "games": 26,
+      "minutes_per_game": 23.92,
       "name": "Paul Reed",
       "player_id": "1630194",
-      "possessions_used_per_36": 15.62,
+      "possessions_used_per_36": 15.6,
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 19.41,
-      "games": 28,
-      "minutes_per_game": 16.46,
+      "estimated_usage_pct": 19.49,
+      "games": 29,
+      "minutes_per_game": 16.69,
       "name": "Ronald Holland II",
       "player_id": "1641842",
-      "possessions_used_per_36": 15.67,
+      "possessions_used_per_36": 15.72,
       "team": "DET"
     },
     {
@@ -1560,12 +1560,12 @@
       "team": "DET"
     },
     {
-      "estimated_usage_pct": 20.29,
-      "games": 19,
-      "minutes_per_game": 9.74,
+      "estimated_usage_pct": 20.01,
+      "games": 20,
+      "minutes_per_game": 10.45,
       "name": "Tolu Smith",
       "player_id": "1642449",
-      "possessions_used_per_36": 11.69,
+      "possessions_used_per_36": 11.66,
       "team": "DET"
     },
     {
@@ -1902,21 +1902,21 @@
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 20.43,
-      "games": 27,
-      "minutes_per_game": 28.81,
+      "estimated_usage_pct": 20.24,
+      "games": 28,
+      "minutes_per_game": 29.0,
       "name": "Aaron Nesmith",
       "player_id": "1630174",
-      "possessions_used_per_36": 16.33,
+      "possessions_used_per_36": 16.18,
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 19.91,
-      "games": 27,
-      "minutes_per_game": 32.04,
+      "estimated_usage_pct": 20.1,
+      "games": 28,
+      "minutes_per_game": 32.0,
       "name": "Andrew Nembhard",
       "player_id": "1629614",
-      "possessions_used_per_36": 16.58,
+      "possessions_used_per_36": 16.72,
       "team": "IND"
     },
     {
@@ -1929,12 +1929,12 @@
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 10.75,
-      "games": 5,
-      "minutes_per_game": 14.2,
+      "estimated_usage_pct": 10.38,
+      "games": 6,
+      "minutes_per_game": 14.17,
       "name": "Blake Wesley",
       "player_id": "4683935",
-      "possessions_used_per_36": 10.47,
+      "possessions_used_per_36": 9.96,
       "team": "IND"
     },
     {
@@ -1947,18 +1947,18 @@
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 18.14,
-      "games": 26,
-      "minutes_per_game": 25.77,
+      "estimated_usage_pct": 18.11,
+      "games": 27,
+      "minutes_per_game": 26.07,
       "name": "Ivica Zubac",
       "player_id": "1627826",
-      "possessions_used_per_36": 15.68,
+      "possessions_used_per_36": 15.63,
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 12.71,
-      "games": 28,
-      "minutes_per_game": 14.54,
+      "estimated_usage_pct": 12.7,
+      "games": 29,
+      "minutes_per_game": 14.28,
       "name": "Jalen Slawson",
       "player_id": "1641771",
       "possessions_used_per_36": 10.53,
@@ -1983,21 +1983,21 @@
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 16.55,
-      "games": 3,
-      "minutes_per_game": 9.0,
+      "estimated_usage_pct": 19.91,
+      "games": 4,
+      "minutes_per_game": 9.75,
       "name": "Johnny Furphy",
       "player_id": "1642277",
-      "possessions_used_per_36": 14.35,
+      "possessions_used_per_36": 17.61,
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 19.26,
-      "games": 29,
-      "minutes_per_game": 25.93,
+      "estimated_usage_pct": 19.17,
+      "games": 30,
+      "minutes_per_game": 26.07,
       "name": "Kelly Oubre Jr.",
       "player_id": "1626162",
-      "possessions_used_per_36": 15.93,
+      "possessions_used_per_36": 15.85,
       "team": "IND"
     },
     {
@@ -2010,30 +2010,30 @@
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 14.05,
-      "games": 28,
+      "estimated_usage_pct": 14.07,
+      "games": 29,
       "minutes_per_game": 12.0,
       "name": "Larry Nance Jr.",
       "player_id": "1626204",
-      "possessions_used_per_36": 11.82,
+      "possessions_used_per_36": 11.83,
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 20.94,
-      "games": 28,
-      "minutes_per_game": 20.21,
+      "estimated_usage_pct": 20.8,
+      "games": 29,
+      "minutes_per_game": 20.1,
       "name": "Obi Toppin",
       "player_id": "1630167",
-      "possessions_used_per_36": 17.85,
+      "possessions_used_per_36": 17.75,
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 27.8,
-      "games": 30,
-      "minutes_per_game": 31.1,
+      "estimated_usage_pct": 27.83,
+      "games": 31,
+      "minutes_per_game": 31.19,
       "name": "Pascal Siakam",
       "player_id": "1627783",
-      "possessions_used_per_36": 23.17,
+      "possessions_used_per_36": 23.19,
       "team": "IND"
     },
     {
@@ -2046,12 +2046,12 @@
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 26.65,
-      "games": 16,
-      "minutes_per_game": 15.31,
+      "estimated_usage_pct": 26.57,
+      "games": 17,
+      "minutes_per_game": 15.41,
       "name": "T.J. McConnell",
       "player_id": "204456",
-      "possessions_used_per_36": 20.92,
+      "possessions_used_per_36": 20.94,
       "team": "IND"
     },
     {
@@ -2064,48 +2064,48 @@
       "team": "IND"
     },
     {
-      "estimated_usage_pct": 16.93,
-      "games": 25,
-      "minutes_per_game": 28.12,
+      "estimated_usage_pct": 17.22,
+      "games": 26,
+      "minutes_per_game": 27.88,
       "name": "Aaron Gordon",
       "player_id": "203932",
-      "possessions_used_per_36": 14.08,
+      "possessions_used_per_36": 14.29,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 19.39,
-      "games": 23,
-      "minutes_per_game": 12.13,
+      "estimated_usage_pct": 19.26,
+      "games": 24,
+      "minutes_per_game": 12.88,
       "name": "Baba Miller",
       "player_id": "5075626",
-      "possessions_used_per_36": 15.33,
+      "possessions_used_per_36": 15.22,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 27.54,
-      "games": 13,
-      "minutes_per_game": 29.77,
+      "estimated_usage_pct": 27.47,
+      "games": 14,
+      "minutes_per_game": 29.71,
       "name": "Brandon Ingram",
       "player_id": "1627742",
-      "possessions_used_per_36": 22.26,
+      "possessions_used_per_36": 22.31,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 20.78,
-      "games": 29,
-      "minutes_per_game": 23.93,
+      "estimated_usage_pct": 20.95,
+      "games": 30,
+      "minutes_per_game": 23.87,
       "name": "Brook Lopez",
       "player_id": "201572",
-      "possessions_used_per_36": 17.3,
+      "possessions_used_per_36": 17.45,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 13.99,
-      "games": 12,
-      "minutes_per_game": 6.0,
+      "estimated_usage_pct": 14.37,
+      "games": 13,
+      "minutes_per_game": 6.23,
       "name": "Cam Christie",
       "player_id": "1642353",
-      "possessions_used_per_36": 17.16,
+      "possessions_used_per_36": 17.03,
       "team": "LAC"
     },
     {
@@ -2118,12 +2118,12 @@
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 19.12,
-      "games": 22,
-      "minutes_per_game": 15.05,
+      "estimated_usage_pct": 19.05,
+      "games": 23,
+      "minutes_per_game": 15.26,
       "name": "Gradey Dick",
       "player_id": "1641711",
-      "possessions_used_per_36": 14.73,
+      "possessions_used_per_36": 14.76,
       "team": "LAC"
     },
     {
@@ -2136,66 +2136,66 @@
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 17.33,
-      "games": 9,
-      "minutes_per_game": 8.78,
+      "estimated_usage_pct": 16.74,
+      "games": 10,
+      "minutes_per_game": 10.4,
       "name": "Jalen Pickett",
       "player_id": "1629618",
-      "possessions_used_per_36": 17.01,
+      "possessions_used_per_36": 15.3,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 24.62,
-      "games": 28,
-      "minutes_per_game": 21.64,
+      "estimated_usage_pct": 24.4,
+      "games": 29,
+      "minutes_per_game": 21.48,
       "name": "Keaton Wagler",
       "player_id": "5254165",
-      "possessions_used_per_36": 20.76,
+      "possessions_used_per_36": 20.64,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 16.27,
-      "games": 28,
-      "minutes_per_game": 19.43,
+      "estimated_usage_pct": 16.26,
+      "games": 29,
+      "minutes_per_game": 19.38,
       "name": "Kobe Sanders",
       "player_id": "1642920",
-      "possessions_used_per_36": 13.33,
+      "possessions_used_per_36": 13.34,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 15.87,
-      "games": 23,
-      "minutes_per_game": 25.13,
+      "estimated_usage_pct": 16.03,
+      "games": 24,
+      "minutes_per_game": 24.92,
       "name": "Max Strus",
       "player_id": "1629622",
-      "possessions_used_per_36": 13.27,
+      "possessions_used_per_36": 13.39,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 20.93,
-      "games": 9,
-      "minutes_per_game": 5.33,
+      "estimated_usage_pct": 22.2,
+      "games": 10,
+      "minutes_per_game": 5.5,
       "name": "Nick Martinelli",
       "player_id": "5105832",
-      "possessions_used_per_36": 18.33,
+      "possessions_used_per_36": 19.56,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 18.43,
-      "games": 8,
-      "minutes_per_game": 14.75,
+      "estimated_usage_pct": 18.58,
+      "games": 9,
+      "minutes_per_game": 14.67,
       "name": "Yanic Konan Niederhauser",
       "player_id": "5108024",
-      "possessions_used_per_36": 15.38,
+      "possessions_used_per_36": 15.56,
       "team": "LAC"
     },
     {
-      "estimated_usage_pct": 21.78,
-      "games": 7,
-      "minutes_per_game": 3.57,
+      "estimated_usage_pct": 21.29,
+      "games": 8,
+      "minutes_per_game": 4.0,
       "name": "Zeke Nnaji",
       "player_id": "1630192",
-      "possessions_used_per_36": 17.68,
+      "possessions_used_per_36": 17.19,
       "team": "LAC"
     },
     {
@@ -2361,30 +2361,30 @@
       "team": "LAL"
     },
     {
-      "estimated_usage_pct": 20.22,
-      "games": 33,
-      "minutes_per_game": 25.97,
+      "estimated_usage_pct": 20.26,
+      "games": 34,
+      "minutes_per_game": 26.12,
       "name": "Cam Spencer",
       "player_id": "1642285",
-      "possessions_used_per_36": 17.17,
+      "possessions_used_per_36": 17.19,
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 25.54,
-      "games": 19,
-      "minutes_per_game": 29.58,
+      "estimated_usage_pct": 25.69,
+      "games": 20,
+      "minutes_per_game": 29.1,
       "name": "Cameron Boozer",
       "player_id": "5041935",
-      "possessions_used_per_36": 21.53,
+      "possessions_used_per_36": 21.61,
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 24.37,
-      "games": 32,
-      "minutes_per_game": 29.38,
+      "estimated_usage_pct": 24.44,
+      "games": 33,
+      "minutes_per_game": 29.33,
       "name": "Cedric Coward",
       "player_id": "1642907",
-      "possessions_used_per_36": 20.8,
+      "possessions_used_per_36": 20.84,
       "team": "MEM"
     },
     {
@@ -2397,12 +2397,12 @@
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 21.85,
-      "games": 26,
-      "minutes_per_game": 18.88,
+      "estimated_usage_pct": 21.56,
+      "games": 27,
+      "minutes_per_game": 18.63,
       "name": "Isaiah Stewart",
       "player_id": "1630191",
-      "possessions_used_per_36": 18.16,
+      "possessions_used_per_36": 18.01,
       "team": "MEM"
     },
     {
@@ -2415,30 +2415,30 @@
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 21.13,
-      "games": 25,
-      "minutes_per_game": 17.52,
+      "estimated_usage_pct": 20.62,
+      "games": 26,
+      "minutes_per_game": 17.58,
       "name": "Javon Small",
       "player_id": "1642914",
-      "possessions_used_per_36": 17.97,
+      "possessions_used_per_36": 17.54,
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 15.11,
-      "games": 33,
+      "estimated_usage_pct": 14.91,
+      "games": 34,
       "minutes_per_game": 25.12,
       "name": "Jaylen Wells",
       "player_id": "1642377",
-      "possessions_used_per_36": 12.74,
+      "possessions_used_per_36": 12.58,
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 19.28,
-      "games": 22,
-      "minutes_per_game": 21.91,
+      "estimated_usage_pct": 18.94,
+      "games": 23,
+      "minutes_per_game": 21.78,
       "name": "Jerami Grant",
       "player_id": "203924",
-      "possessions_used_per_36": 16.17,
+      "possessions_used_per_36": 15.92,
       "team": "MEM"
     },
     {
@@ -2451,12 +2451,12 @@
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 9.83,
-      "games": 29,
-      "minutes_per_game": 19.83,
+      "estimated_usage_pct": 9.93,
+      "games": 30,
+      "minutes_per_game": 19.97,
       "name": "Kris Murray",
       "player_id": "1631200",
-      "possessions_used_per_36": 8.32,
+      "possessions_used_per_36": 8.4,
       "team": "MEM"
     },
     {
@@ -2469,12 +2469,12 @@
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 20.62,
-      "games": 23,
-      "minutes_per_game": 11.39,
+      "estimated_usage_pct": 20.6,
+      "games": 24,
+      "minutes_per_game": 11.08,
       "name": "Olivier-Maxence Prosper",
       "player_id": "1641765",
-      "possessions_used_per_36": 15.4,
+      "possessions_used_per_36": 15.42,
       "team": "MEM"
     },
     {
@@ -2487,21 +2487,21 @@
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 21.87,
-      "games": 14,
-      "minutes_per_game": 16.0,
+      "estimated_usage_pct": 22.16,
+      "games": 15,
+      "minutes_per_game": 16.47,
       "name": "Scotty Pippen Jr.",
       "player_id": "1630590",
-      "possessions_used_per_36": 18.68,
+      "possessions_used_per_36": 18.98,
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 18.01,
-      "games": 28,
-      "minutes_per_game": 17.07,
+      "estimated_usage_pct": 18.75,
+      "games": 29,
+      "minutes_per_game": 17.14,
       "name": "Taylor Hendricks",
       "player_id": "1641707",
-      "possessions_used_per_36": 15.27,
+      "possessions_used_per_36": 15.9,
       "team": "MEM"
     },
     {
@@ -2514,12 +2514,12 @@
       "team": "MEM"
     },
     {
-      "estimated_usage_pct": 17.07,
-      "games": 27,
-      "minutes_per_game": 20.63,
+      "estimated_usage_pct": 17.22,
+      "games": 28,
+      "minutes_per_game": 20.5,
       "name": "Zach Edey",
       "player_id": "1641744",
-      "possessions_used_per_36": 13.88,
+      "possessions_used_per_36": 13.98,
       "team": "MEM"
     },
     {
@@ -3081,48 +3081,48 @@
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 15.33,
-      "games": 19,
-      "minutes_per_game": 15.11,
+      "estimated_usage_pct": 15.27,
+      "games": 20,
+      "minutes_per_game": 15.25,
       "name": "Bryce McGowens",
       "player_id": "1631121",
-      "possessions_used_per_36": 13.79,
+      "possessions_used_per_36": 13.69,
       "team": "NOP"
     },
     {
       "estimated_usage_pct": 7.25,
-      "games": 9,
-      "minutes_per_game": 12.11,
+      "games": 10,
+      "minutes_per_game": 12.6,
       "name": "DeAndre Jordan",
       "player_id": "201599",
-      "possessions_used_per_36": 7.09,
+      "possessions_used_per_36": 6.96,
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 22.8,
-      "games": 33,
-      "minutes_per_game": 21.64,
+      "estimated_usage_pct": 22.68,
+      "games": 34,
+      "minutes_per_game": 21.44,
       "name": "Derik Queen",
       "player_id": "1642852",
-      "possessions_used_per_36": 19.44,
+      "possessions_used_per_36": 19.37,
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 13.95,
-      "games": 31,
-      "minutes_per_game": 23.61,
+      "estimated_usage_pct": 13.78,
+      "games": 32,
+      "minutes_per_game": 23.47,
       "name": "Herbert Jones",
       "player_id": "1630529",
-      "possessions_used_per_36": 12.03,
+      "possessions_used_per_36": 11.91,
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 24.52,
-      "games": 30,
-      "minutes_per_game": 28.3,
+      "estimated_usage_pct": 24.51,
+      "games": 31,
+      "minutes_per_game": 28.0,
       "name": "Jalen Green",
       "player_id": "1630224",
-      "possessions_used_per_36": 20.6,
+      "possessions_used_per_36": 20.59,
       "team": "NOP"
     },
     {
@@ -3135,12 +3135,12 @@
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 24.54,
-      "games": 33,
-      "minutes_per_game": 30.91,
+      "estimated_usage_pct": 24.42,
+      "games": 34,
+      "minutes_per_game": 30.94,
       "name": "Jeremiah Fears",
       "player_id": "1642847",
-      "possessions_used_per_36": 20.77,
+      "possessions_used_per_36": 20.67,
       "team": "NOP"
     },
     {
@@ -3171,18 +3171,18 @@
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 24.17,
-      "games": 29,
-      "minutes_per_game": 33.21,
+      "estimated_usage_pct": 24.33,
+      "games": 30,
+      "minutes_per_game": 33.17,
       "name": "Michael Porter Jr.",
       "player_id": "1629008",
-      "possessions_used_per_36": 19.79,
+      "possessions_used_per_36": 19.94,
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 20.58,
-      "games": 33,
-      "minutes_per_game": 28.33,
+      "estimated_usage_pct": 20.59,
+      "games": 34,
+      "minutes_per_game": 28.24,
       "name": "Saddiq Bey",
       "player_id": "1630180",
       "possessions_used_per_36": 17.48,
@@ -3198,30 +3198,30 @@
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 12.6,
-      "games": 19,
-      "minutes_per_game": 17.21,
+      "estimated_usage_pct": 12.26,
+      "games": 20,
+      "minutes_per_game": 16.7,
       "name": "Trendon Watford",
       "player_id": "1630570",
-      "possessions_used_per_36": 10.84,
+      "possessions_used_per_36": 10.72,
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 14.35,
-      "games": 21,
-      "minutes_per_game": 20.43,
+      "estimated_usage_pct": 14.26,
+      "games": 22,
+      "minutes_per_game": 20.27,
       "name": "Yves Missi",
       "player_id": "1642274",
-      "possessions_used_per_36": 11.55,
+      "possessions_used_per_36": 11.51,
       "team": "NOP"
     },
     {
-      "estimated_usage_pct": 24.73,
-      "games": 29,
-      "minutes_per_game": 33.31,
+      "estimated_usage_pct": 24.9,
+      "games": 30,
+      "minutes_per_game": 33.5,
       "name": "Zion Williamson",
       "player_id": "1629627",
-      "possessions_used_per_36": 21.23,
+      "possessions_used_per_36": 21.38,
       "team": "NOP"
     },
     {
@@ -3594,12 +3594,12 @@
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 20.29,
-      "games": 25,
-      "minutes_per_game": 31.16,
+      "estimated_usage_pct": 20.68,
+      "games": 26,
+      "minutes_per_game": 31.38,
       "name": "Anthony Black",
       "player_id": "1641710",
-      "possessions_used_per_36": 16.89,
+      "possessions_used_per_36": 17.32,
       "team": "ORL"
     },
     {
@@ -3612,12 +3612,12 @@
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 22.83,
-      "games": 29,
-      "minutes_per_game": 33.83,
+      "estimated_usage_pct": 22.85,
+      "games": 30,
+      "minutes_per_game": 33.97,
       "name": "Desmond Bane",
       "player_id": "1630217",
-      "possessions_used_per_36": 18.59,
+      "possessions_used_per_36": 18.65,
       "team": "ORL"
     },
     {
@@ -3639,21 +3639,21 @@
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 23.12,
-      "games": 22,
-      "minutes_per_game": 28.5,
+      "estimated_usage_pct": 23.28,
+      "games": 23,
+      "minutes_per_game": 28.7,
       "name": "Jalen Suggs",
       "player_id": "1630591",
-      "possessions_used_per_36": 19.17,
+      "possessions_used_per_36": 19.38,
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 14.71,
-      "games": 23,
-      "minutes_per_game": 11.78,
+      "estimated_usage_pct": 14.57,
+      "games": 24,
+      "minutes_per_game": 11.75,
       "name": "Jamal Cain",
       "player_id": "1631288",
-      "possessions_used_per_36": 13.52,
+      "possessions_used_per_36": 13.38,
       "team": "ORL"
     },
     {
@@ -3666,30 +3666,30 @@
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 12.7,
-      "games": 24,
-      "minutes_per_game": 13.25,
+      "estimated_usage_pct": 12.49,
+      "games": 25,
+      "minutes_per_game": 13.4,
       "name": "Jevon Carter",
       "player_id": "1628975",
-      "possessions_used_per_36": 11.33,
+      "possessions_used_per_36": 11.08,
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 27.22,
-      "games": 11,
-      "minutes_per_game": 18.0,
+      "estimated_usage_pct": 27.72,
+      "games": 12,
+      "minutes_per_game": 16.92,
       "name": "Kevin Porter Jr.",
       "player_id": "4397140",
-      "possessions_used_per_36": 23.28,
+      "possessions_used_per_36": 23.42,
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 16.13,
-      "games": 27,
-      "minutes_per_game": 15.26,
+      "estimated_usage_pct": 16.03,
+      "games": 28,
+      "minutes_per_game": 15.71,
       "name": "Nikola Vucevic",
       "player_id": "6478",
-      "possessions_used_per_36": 14.07,
+      "possessions_used_per_36": 13.91,
       "team": "ORL"
     },
     {
@@ -3711,21 +3711,21 @@
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 17.86,
-      "games": 28,
-      "minutes_per_game": 29.96,
+      "estimated_usage_pct": 17.98,
+      "games": 29,
+      "minutes_per_game": 30.14,
       "name": "Tristan da Silva",
       "player_id": "1641783",
-      "possessions_used_per_36": 14.74,
+      "possessions_used_per_36": 14.89,
       "team": "ORL"
     },
     {
-      "estimated_usage_pct": 15.02,
-      "games": 29,
-      "minutes_per_game": 30.97,
+      "estimated_usage_pct": 14.87,
+      "games": 30,
+      "minutes_per_game": 31.13,
       "name": "Wendell Carter Jr.",
       "player_id": "1628976",
-      "possessions_used_per_36": 12.34,
+      "possessions_used_per_36": 12.22,
       "team": "ORL"
     },
     {
@@ -3918,30 +3918,30 @@
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 18.02,
-      "games": 26,
-      "minutes_per_game": 25.46,
+      "estimated_usage_pct": 18.18,
+      "games": 27,
+      "minutes_per_game": 25.52,
       "name": "Collin Gillespie",
       "player_id": "1631221",
-      "possessions_used_per_36": 15.03,
+      "possessions_used_per_36": 15.12,
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 23.09,
-      "games": 17,
-      "minutes_per_game": 27.71,
+      "estimated_usage_pct": 23.32,
+      "games": 18,
+      "minutes_per_game": 27.39,
       "name": "Dejounte Murray",
       "player_id": "1627749",
-      "possessions_used_per_36": 18.64,
+      "possessions_used_per_36": 18.76,
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 31.53,
-      "games": 31,
-      "minutes_per_game": 34.71,
+      "estimated_usage_pct": 31.47,
+      "games": 32,
+      "minutes_per_game": 34.81,
       "name": "Devin Booker",
       "player_id": "1626164",
-      "possessions_used_per_36": 26.06,
+      "possessions_used_per_36": 25.96,
       "team": "PHX"
     },
     {
@@ -3981,21 +3981,21 @@
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 15.81,
-      "games": 27,
-      "minutes_per_game": 21.07,
+      "estimated_usage_pct": 15.94,
+      "games": 28,
+      "minutes_per_game": 21.25,
       "name": "Jordan Goodwin",
       "player_id": "1630692",
-      "possessions_used_per_36": 13.22,
+      "possessions_used_per_36": 13.3,
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 14.82,
-      "games": 31,
-      "minutes_per_game": 20.26,
+      "estimated_usage_pct": 15.06,
+      "games": 32,
+      "minutes_per_game": 20.19,
       "name": "Khaman Maluach",
       "player_id": "1642863",
-      "possessions_used_per_36": 12.3,
+      "possessions_used_per_36": 12.45,
       "team": "PHX"
     },
     {
@@ -4008,27 +4008,27 @@
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 16.08,
-      "games": 24,
-      "minutes_per_game": 16.92,
+      "estimated_usage_pct": 16.18,
+      "games": 25,
+      "minutes_per_game": 16.84,
       "name": "Luke Kennard",
       "player_id": "1628379",
-      "possessions_used_per_36": 13.29,
+      "possessions_used_per_36": 13.33,
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 20.14,
-      "games": 31,
-      "minutes_per_game": 29.45,
+      "estimated_usage_pct": 20.0,
+      "games": 32,
+      "minutes_per_game": 29.72,
       "name": "Miles Bridges",
       "player_id": "1628970",
-      "possessions_used_per_36": 16.63,
+      "possessions_used_per_36": 16.46,
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 12.27,
-      "games": 28,
-      "minutes_per_game": 22.96,
+      "estimated_usage_pct": 12.28,
+      "games": 29,
+      "minutes_per_game": 23.17,
       "name": "Oso Ighodaro",
       "player_id": "1642345",
       "possessions_used_per_36": 9.78,
@@ -4044,21 +4044,21 @@
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 15.18,
-      "games": 16,
-      "minutes_per_game": 8.25,
+      "estimated_usage_pct": 14.96,
+      "games": 17,
+      "minutes_per_game": 8.0,
       "name": "Rasheer Fleming",
       "player_id": "1642853",
-      "possessions_used_per_36": 11.75,
+      "possessions_used_per_36": 11.67,
       "team": "PHX"
     },
     {
-      "estimated_usage_pct": 10.3,
-      "games": 31,
-      "minutes_per_game": 16.42,
+      "estimated_usage_pct": 10.36,
+      "games": 32,
+      "minutes_per_game": 16.62,
       "name": "Ryan Dunn",
       "player_id": "1642346",
-      "possessions_used_per_36": 8.65,
+      "possessions_used_per_36": 8.68,
       "team": "PHX"
     },
     {
@@ -4584,48 +4584,48 @@
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 15.0,
-      "games": 29,
-      "minutes_per_game": 13.97,
+      "estimated_usage_pct": 14.58,
+      "games": 30,
+      "minutes_per_game": 14.0,
       "name": "Alijah Martin",
       "player_id": "1642918",
-      "possessions_used_per_36": 13.55,
+      "possessions_used_per_36": 13.15,
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 13.19,
-      "games": 31,
-      "minutes_per_game": 20.58,
+      "estimated_usage_pct": 13.33,
+      "games": 32,
+      "minutes_per_game": 20.84,
       "name": "Allen Graves",
       "player_id": "5149115",
-      "possessions_used_per_36": 11.56,
+      "possessions_used_per_36": 11.7,
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 20.16,
-      "games": 24,
-      "minutes_per_game": 24.54,
+      "estimated_usage_pct": 20.07,
+      "games": 25,
+      "minutes_per_game": 24.64,
       "name": "Collin Murray-Boyles",
       "player_id": "1642867",
-      "possessions_used_per_36": 17.06,
+      "possessions_used_per_36": 16.98,
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 23.34,
-      "games": 27,
-      "minutes_per_game": 32.15,
+      "estimated_usage_pct": 23.76,
+      "games": 28,
+      "minutes_per_game": 32.25,
       "name": "Immanuel Quickley",
       "player_id": "1630193",
-      "possessions_used_per_36": 19.67,
+      "possessions_used_per_36": 20.05,
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 15.56,
-      "games": 30,
-      "minutes_per_game": 31.07,
+      "estimated_usage_pct": 15.53,
+      "games": 31,
+      "minutes_per_game": 31.26,
       "name": "Ja'Kobe Walter",
       "player_id": "1642266",
-      "possessions_used_per_36": 12.96,
+      "possessions_used_per_36": 12.94,
       "team": "TOR"
     },
     {
@@ -4638,21 +4638,21 @@
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 16.49,
-      "games": 25,
-      "minutes_per_game": 25.88,
+      "estimated_usage_pct": 16.45,
+      "games": 26,
+      "minutes_per_game": 25.81,
       "name": "Jakob Poeltl",
       "player_id": "1627751",
-      "possessions_used_per_36": 13.95,
+      "possessions_used_per_36": 13.92,
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 17.61,
-      "games": 30,
-      "minutes_per_game": 23.7,
+      "estimated_usage_pct": 17.52,
+      "games": 31,
+      "minutes_per_game": 23.48,
       "name": "Jamal Shead",
       "player_id": "1642347",
-      "possessions_used_per_36": 14.84,
+      "possessions_used_per_36": 14.79,
       "team": "TOR"
     },
     {
@@ -4683,30 +4683,30 @@
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 13.61,
-      "games": 12,
-      "minutes_per_game": 10.5,
+      "estimated_usage_pct": 13.75,
+      "games": 13,
+      "minutes_per_game": 10.54,
       "name": "Malachi Smith",
       "player_id": "1641869",
-      "possessions_used_per_36": 14.81,
+      "possessions_used_per_36": 14.67,
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 19.55,
-      "games": 7,
-      "minutes_per_game": 10.71,
+      "estimated_usage_pct": 19.37,
+      "games": 8,
+      "minutes_per_game": 10.25,
       "name": "Nate Bittle",
       "player_id": "4432586",
-      "possessions_used_per_36": 15.84,
+      "possessions_used_per_36": 15.8,
       "team": "TOR"
     },
     {
-      "estimated_usage_pct": 26.57,
-      "games": 21,
-      "minutes_per_game": 33.29,
+      "estimated_usage_pct": 26.66,
+      "games": 22,
+      "minutes_per_game": 33.5,
       "name": "RJ Barrett",
       "player_id": "1629628",
-      "possessions_used_per_36": 22.55,
+      "possessions_used_per_36": 22.64,
       "team": "TOR"
     },
     {
@@ -4746,30 +4746,30 @@
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 20.29,
-      "games": 32,
-      "minutes_per_game": 30.38,
+      "estimated_usage_pct": 20.43,
+      "games": 33,
+      "minutes_per_game": 30.45,
       "name": "Ace Bailey",
       "player_id": "1642846",
-      "possessions_used_per_36": 16.72,
+      "possessions_used_per_36": 16.85,
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 23.91,
-      "games": 32,
+      "estimated_usage_pct": 23.48,
+      "games": 33,
       "minutes_per_game": 20.91,
       "name": "Brice Sensabaugh",
       "player_id": "1641729",
-      "possessions_used_per_36": 19.8,
+      "possessions_used_per_36": 19.46,
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 24.44,
-      "games": 10,
-      "minutes_per_game": 15.2,
+      "estimated_usage_pct": 24.94,
+      "games": 11,
+      "minutes_per_game": 16.0,
       "name": "Cam Thomas",
       "player_id": "4432174",
-      "possessions_used_per_36": 20.5,
+      "possessions_used_per_36": 21.13,
       "team": "UTA"
     },
     {
@@ -4791,30 +4791,30 @@
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 19.15,
-      "games": 21,
-      "minutes_per_game": 15.76,
+      "estimated_usage_pct": 19.26,
+      "games": 22,
+      "minutes_per_game": 15.32,
       "name": "Isaiah Collier",
       "player_id": "1642268",
-      "possessions_used_per_36": 16.68,
+      "possessions_used_per_36": 16.7,
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 29.36,
-      "games": 10,
-      "minutes_per_game": 21.5,
+      "estimated_usage_pct": 28.81,
+      "games": 11,
+      "minutes_per_game": 21.55,
       "name": "Jaren Jackson Jr.",
       "player_id": "1628991",
-      "possessions_used_per_36": 24.36,
+      "possessions_used_per_36": 23.95,
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 15.96,
-      "games": 28,
-      "minutes_per_game": 23.11,
+      "estimated_usage_pct": 15.85,
+      "games": 29,
+      "minutes_per_game": 23.21,
       "name": "Jaxson Hayes",
       "player_id": "1629637",
-      "possessions_used_per_36": 13.03,
+      "possessions_used_per_36": 12.95,
       "team": "UTA"
     },
     {
@@ -4836,12 +4836,12 @@
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 13.84,
-      "games": 31,
-      "minutes_per_game": 16.29,
+      "estimated_usage_pct": 13.86,
+      "games": 32,
+      "minutes_per_game": 16.25,
       "name": "Josh Okogie",
       "player_id": "1629006",
-      "possessions_used_per_36": 10.97,
+      "possessions_used_per_36": 11.0,
       "team": "UTA"
     },
     {
@@ -4854,12 +4854,12 @@
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 26.48,
-      "games": 31,
-      "minutes_per_game": 33.71,
+      "estimated_usage_pct": 26.47,
+      "games": 32,
+      "minutes_per_game": 33.75,
       "name": "Keyonte George",
       "player_id": "1641718",
-      "possessions_used_per_36": 22.37,
+      "possessions_used_per_36": 22.35,
       "team": "UTA"
     },
     {
@@ -4881,12 +4881,12 @@
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 23.3,
-      "games": 16,
-      "minutes_per_game": 30.56,
+      "estimated_usage_pct": 22.84,
+      "games": 17,
+      "minutes_per_game": 30.94,
       "name": "Lauri Markkanen",
       "player_id": "1628374",
-      "possessions_used_per_36": 19.95,
+      "possessions_used_per_36": 19.48,
       "team": "UTA"
     },
     {
@@ -4899,12 +4899,12 @@
       "team": "UTA"
     },
     {
-      "estimated_usage_pct": 14.16,
-      "games": 27,
-      "minutes_per_game": 20.11,
+      "estimated_usage_pct": 14.24,
+      "games": 28,
+      "minutes_per_game": 20.14,
       "name": "Svi Mykhailiuk",
       "player_id": "1629004",
-      "possessions_used_per_36": 12.62,
+      "possessions_used_per_36": 12.66,
       "team": "UTA"
     },
     {

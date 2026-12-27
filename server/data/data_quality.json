@@ -1,15 +1,15 @@
 {
   "counts": {
-    "archived_games": 459,
-    "current_season_logs": 10482,
-    "events": 226574,
+    "archived_games": 466,
+    "current_season_logs": 10633,
+    "events": 229983,
     "games_without_events": 0,
     "games_without_ten_starters": 0,
-    "logs": 29863,
+    "logs": 30014,
     "roster": 530
   },
   "issues": [],
-  "last_updated": "2026-12-26T21:10:01.624051+00:00",
+  "last_updated": "2026-12-27T07:05:06.520802+00:00",
   "limitations": [
     "No direct history may mean no appearances or unresolved provider IDs; do not invent or fuzzy-match records.",
     "Non-null legacy stats do not prove original source completeness; older imports may contain default zeros.",
@@ -85,6 +85,6 @@
     }
   ],
   "source": "Local published-feed audit",
-  "source_updated_at": "2026-12-26T21:09:41.362761+00:00",
+  "source_updated_at": "2026-12-27T07:04:45.786587+00:00",
   "unavailable_feeds": []
 }
