@@ -1,40 +1,40 @@
 {
   "feeds": {
     "data_quality": {
-      "bytes": 2059,
-      "sha256": "203ad03c4394b59a37ea6f4fb3dafb3f4e10c4bbc54d7f9592772f955ea93b3e"
+      "bytes": 2133,
+      "sha256": "0d820e860ae4e71eab2fa3e851e9a51d14dc8132abf4b553ea3337b0b740b324"
     },
     "game_details": {
-      "bytes": 75355220,
-      "sha256": "254df6227b94be9f872dfc6f6ba2abedafde7c0e54587a0c389b1f57c49c3493"
+      "bytes": 78837953,
+      "sha256": "08949f77efd5de054926a667e59913b1840b904645b0889922d7f3dbaf3228bd"
     },
     "game_reports": {
-      "bytes": 234956,
-      "sha256": "d178ad2692996b3a758a31cb9614ab0922caa9f77dffab74d3966e94c98ce4c6"
+      "bytes": 17742,
+      "sha256": "a23553ddc9a1cd06bed7da20f0301aa9020814af843959955e414945ce6104c9"
     },
     "history_backfill": {
       "bytes": 4211,
       "sha256": "c142133f9485935f27b89e19f81867b9fdda4c441969ae7bc776e2a8697f25d0"
     },
     "lineups": {
-      "bytes": 230,
-      "sha256": "5278b78e8c8d363422064599bede4968818c8e4506c911688cbdd2821d94166a"
+      "bytes": 23063,
+      "sha256": "331af66a2e0ac4a967a4506aae392e64e25d1b23f272b22d7ddc3804c83a2ada"
     },
     "player_advanced": {
-      "bytes": 125264,
-      "sha256": "49cc582f10092db63d7ccf7ecb72e95516e0dae43ef39ec31240fdb03e4ec593"
+      "bytes": 125252,
+      "sha256": "0423b12cfd8a4793fed00ab95350f1e23883bc44dbd27aa6fc66688606ed947a"
     },
     "player_logs": {
-      "bytes": 15449229,
-      "sha256": "41f6ea3325df491310be23ca625220bb13a1c50b25e626132517935f9e4bfcd1"
+      "bytes": 15724243,
+      "sha256": "7233a52e49f9f1de04ddb569c6cf0308c0dc1432ae1e64cfacbfcf30ebceb5e4"
     },
     "quarantined_logs": {
       "bytes": 1260,
       "sha256": "56a094538f7f87f07c3d2d06ea8ec57b3ee8b878e2a5b4cab3c78f46f0c2faaf"
     },
     "report_accuracy": {
-      "bytes": 181568,
-      "sha256": "cf9283ead3a6b0c8805dcde314660c8c1b6272f77a358df35bb23ebaae85f4e4"
+      "bytes": 186636,
+      "sha256": "1028f9f074be2572e13397bd65c1f7c3f3e7be88af500850874b534c7024aac0"
     },
     "report_claims": {
       "bytes": 36403,
@@ -45,35 +45,35 @@
       "sha256": "e74ee98d5edd46e35341015c731b48ddc890bf9fe2801ce208e2060c8a2d5a69"
     },
     "research_defense": {
-      "bytes": 46231,
-      "sha256": "7a3511c7f155a7f8b7e371e6fb87c658916ad1da94b1b6b540eb54a08ad52a37"
+      "bytes": 47090,
+      "sha256": "2f2507ffd38713c48464923943238ffee088293fc575e56ff3ed411bf7305056"
     },
     "roster": {
-      "bytes": 226107,
-      "sha256": "1b7e16bb21e2b879e95e678220516701de9b2cd7e9510cb0c081756218e159c9"
+      "bytes": 216494,
+      "sha256": "c91545c9d6c450f07eb1b8e06566b6d0fdaf1562ccf0868d509616beeebc016c"
     },
     "schedule": {
-      "bytes": 139370,
-      "sha256": "35226fe89740ff3803ffdd95d1c27e2a88016fb9c5ece7649702739466955007"
+      "bytes": 124871,
+      "sha256": "c6d9eda20e92af76f60efa1ee2e31d23d56bc8a76eef9cfcc65f23a67f0a5ae2"
     },
     "standings": {
-      "bytes": 14578,
-      "sha256": "981bb28651f7cd2d4ed199661713e4bcf4b8e775ccbf5282564b8c5df8c0d6e2"
+      "bytes": 14558,
+      "sha256": "b1ec6ac6b79faf1b4d39ff6347b1b55bde181351b0ceacef80d5259e713c01f7"
     },
     "stats": {
-      "bytes": 367968,
-      "sha256": "d18be21d5fe7670f3cb9bb9fc1e70a85a3d0edb483e60657889e0c2304d70cf3"
+      "bytes": 368055,
+      "sha256": "04497d9d6f7e48eec8ae311c1bae8a6a1bbbfd2673989e058ed922deae32cd74"
     },
     "team_advanced": {
-      "bytes": 14974,
-      "sha256": "1b9ee39846625e39f77709d18dfff26bb50973e0e934dd87b0dc96158bc79cf2"
+      "bytes": 14986,
+      "sha256": "19444a34a6f34846f991e4ff7d3efa29ec37fc80fe03a74b741ecf9e030b0dd7"
     },
     "team_position_splits": {
-      "bytes": 39969,
-      "sha256": "fdd6bdfd0cbb62f6cf24984ea2aa2d20d9b41d2a0b4f0535a51ee8b546969071"
+      "bytes": 40154,
+      "sha256": "f32de3c3531dac8e18bac08f1766b9169047e22d64a73a247c8ac599c09ac2b1"
     }
   },
-  "generated_at": "2026-12-27T07:11:14.560605+00:00",
+  "generated_at": "2026-12-30T05:00:49.875629+00:00",
   "schema_version": 3,
   "season": 2027,
   "source": "desktop-nba-updater"

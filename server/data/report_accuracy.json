@@ -1,6 +1,6 @@
 {
-  "graded": 302,
-  "last_updated": "2026-12-27T07:11:14.534360+00:00",
+  "graded": 357,
+  "last_updated": "2026-12-30T05:01:19.109114+00:00",
   "limitations": "Selected published picks only, not the entire slate. Unmatched results are unknown. Errors measure forecasts, not betting returns or calibrated success probabilities.",
   "predictions": [
     {
@@ -5040,6 +5040,10 @@
       "status": "unresolved"
     },
     {
+      "absoluteError": 3.0,
+      "actualValue": 4.0,
+      "baselineAbsoluteError": 3.6500000000000004,
+      "baselineValue": 7.65,
       "gameID": "401910195",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5047,9 +5051,9 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 7.0,
       "publishedAt": "2026-12-26T21:18:41.695373+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.0,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
       "gameID": "401910195",
@@ -5064,6 +5068,10 @@
       "status": "unresolved"
     },
     {
+      "absoluteError": 4.0,
+      "actualValue": 18.0,
+      "baselineAbsoluteError": 4.800000000000001,
+      "baselineValue": 22.8,
       "gameID": "401910195",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5071,11 +5079,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 22.0,
       "publishedAt": "2026-12-26T21:18:41.695373+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 4.0,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 8.5,
+      "actualValue": 29.0,
+      "baselineAbsoluteError": 7.129999999999999,
+      "baselineValue": 21.87,
       "gameID": "401910195",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5083,11 +5095,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 20.5,
       "publishedAt": "2026-12-26T21:18:41.695373+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -8.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.0999999999999996,
+      "actualValue": 7.0,
+      "baselineAbsoluteError": 1.0,
+      "baselineValue": 8.0,
       "gameID": "401910196",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5095,11 +5111,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 8.1,
       "publishedAt": "2026-12-26T21:20:00.864460+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 1.0999999999999996,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 4.300000000000001,
+      "actualValue": 13.0,
+      "baselineAbsoluteError": 3.960000000000001,
+      "baselineValue": 9.04,
       "gameID": "401910196",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5107,11 +5127,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 8.7,
       "publishedAt": "2026-12-26T21:20:00.864460+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -4.300000000000001,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 3.3000000000000007,
+      "actualValue": 6.0,
+      "baselineAbsoluteError": 3.16,
+      "baselineValue": 9.16,
       "gameID": "401910196",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5119,11 +5143,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 9.3,
       "publishedAt": "2026-12-26T21:20:00.864460+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.3000000000000007,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 11.2,
+      "actualValue": 34.0,
+      "baselineAbsoluteError": 10.420000000000002,
+      "baselineValue": 23.58,
       "gameID": "401910196",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5131,11 +5159,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 22.8,
       "publishedAt": "2026-12-26T21:20:00.864460+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -11.2,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 5.699999999999999,
+      "actualValue": 12.0,
+      "baselineAbsoluteError": 6.530000000000001,
+      "baselineValue": 18.53,
       "gameID": "401910196",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5143,11 +5175,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 17.7,
       "publishedAt": "2026-12-26T21:20:00.864460+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 5.699999999999999,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.2000000000000002,
+      "actualValue": 6.0,
+      "baselineAbsoluteError": 1.9500000000000002,
+      "baselineValue": 7.95,
       "gameID": "401910197",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5155,11 +5191,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 7.2,
       "publishedAt": "2026-12-26T21:21:29.651843+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 1.2000000000000002,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.0,
+      "actualValue": 27.0,
+      "baselineAbsoluteError": 1.9600000000000009,
+      "baselineValue": 25.04,
       "gameID": "401910197",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5167,11 +5207,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 26.0,
       "publishedAt": "2026-12-26T21:21:29.651843+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -1.0,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.6999999999999993,
+      "actualValue": 10.0,
+      "baselineAbsoluteError": 1.4399999999999995,
+      "baselineValue": 8.56,
       "gameID": "401910197",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5179,11 +5223,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 8.3,
       "publishedAt": "2026-12-26T21:21:29.651843+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -1.6999999999999993,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 3.8,
+      "actualValue": 4.0,
+      "baselineAbsoluteError": 3.24,
+      "baselineValue": 7.24,
       "gameID": "401910197",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5191,11 +5239,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 7.8,
       "publishedAt": "2026-12-26T21:21:29.651843+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.8,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 14.0,
+      "actualValue": 33.0,
+      "baselineAbsoluteError": 12.95,
+      "baselineValue": 20.05,
       "gameID": "401910197",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5203,11 +5255,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 19.0,
       "publishedAt": "2026-12-26T21:21:29.651843+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -14.0,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 0.5,
+      "actualValue": 27.0,
+      "baselineAbsoluteError": 0.5599999999999987,
+      "baselineValue": 26.44,
       "gameID": "401910198",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5215,11 +5271,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 26.5,
       "publishedAt": "2026-12-26T21:23:00.980247+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -0.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 0.5,
+      "actualValue": 13.0,
+      "baselineAbsoluteError": 0.8499999999999996,
+      "baselineValue": 13.85,
       "gameID": "401910198",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5227,11 +5287,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 12.5,
       "publishedAt": "2026-12-26T21:23:00.980247+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -0.5,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.2999999999999998,
+      "actualValue": 6.0,
+      "baselineAbsoluteError": 0.7999999999999998,
+      "baselineValue": 5.2,
       "gameID": "401910198",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5239,11 +5303,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 4.7,
       "publishedAt": "2026-12-26T21:23:00.980247+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -1.2999999999999998,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 0.5,
+      "actualValue": 3.0,
+      "baselineAbsoluteError": 0.04999999999999982,
+      "baselineValue": 3.05,
       "gameID": "401910198",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5251,11 +5319,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 2.5,
       "publishedAt": "2026-12-26T21:23:00.980247+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -0.5,
       "stat": "3PM",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 4.5,
+      "actualValue": 23.0,
+      "baselineAbsoluteError": 2.5100000000000016,
+      "baselineValue": 20.49,
       "gameID": "401910198",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5263,11 +5335,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 18.5,
       "publishedAt": "2026-12-26T21:23:00.980247+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -4.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 2.5,
+      "actualValue": 19.0,
+      "baselineAbsoluteError": 3.379999999999999,
+      "baselineValue": 22.38,
       "gameID": "401910199",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5275,11 +5351,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 21.5,
       "publishedAt": "2026-12-26T21:24:37.762523+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 2.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 0.09999999999999964,
+      "actualValue": 5.0,
+      "baselineAbsoluteError": 0.21999999999999975,
+      "baselineValue": 4.78,
       "gameID": "401910199",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5287,11 +5367,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 5.1,
       "publishedAt": "2026-12-26T21:24:37.762523+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 0.09999999999999964,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.5,
+      "actualValue": 11.0,
+      "baselineAbsoluteError": 0.5500000000000007,
+      "baselineValue": 10.45,
       "gameID": "401910199",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5299,11 +5383,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 9.5,
       "publishedAt": "2026-12-26T21:24:37.762523+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -1.5,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 3.4000000000000004,
+      "actualValue": 3.0,
+      "baselineAbsoluteError": 3.7300000000000004,
+      "baselineValue": 6.73,
       "gameID": "401910199",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5311,11 +5399,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 6.4,
       "publishedAt": "2026-12-26T21:24:37.762523+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.4000000000000004,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 4.6,
+      "actualValue": 16.0,
+      "baselineAbsoluteError": 3.4499999999999993,
+      "baselineValue": 12.55,
       "gameID": "401910199",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5323,11 +5415,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 11.4,
       "publishedAt": "2026-12-26T21:24:37.762523+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -4.6,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 3.4000000000000004,
+      "actualValue": 5.0,
+      "baselineAbsoluteError": 3.4000000000000004,
+      "baselineValue": 8.4,
       "gameID": "401910200",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5335,11 +5431,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 8.4,
       "publishedAt": "2026-12-26T21:26:16.834163+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.4000000000000004,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.5,
+      "actualValue": 12.0,
+      "baselineAbsoluteError": 0.75,
+      "baselineValue": 11.25,
       "gameID": "401910200",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5347,11 +5447,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 10.5,
       "publishedAt": "2026-12-26T21:26:16.834163+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -1.5,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 0.3999999999999986,
+      "actualValue": 19.0,
+      "baselineAbsoluteError": 0.870000000000001,
+      "baselineValue": 18.13,
       "gameID": "401910200",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5359,11 +5463,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 18.6,
       "publishedAt": "2026-12-26T21:26:16.834163+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -0.3999999999999986,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 6.8,
+      "actualValue": 14.0,
+      "baselineAbsoluteError": 4.84,
+      "baselineValue": 9.16,
       "gameID": "401910200",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5371,11 +5479,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 7.2,
       "publishedAt": "2026-12-26T21:26:16.834163+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -6.8,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.5,
+      "actualValue": 19.0,
+      "baselineAbsoluteError": 1.1099999999999994,
+      "baselineValue": 17.89,
       "gameID": "401910200",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5383,9 +5495,9 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 17.5,
       "publishedAt": "2026-12-26T21:26:16.834163+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -1.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
       "gameID": "401910202",
@@ -5400,6 +5512,10 @@
       "status": "unresolved"
     },
     {
+      "absoluteError": 3.3,
+      "actualValue": 4.0,
+      "baselineAbsoluteError": 3.8499999999999996,
+      "baselineValue": 7.85,
       "gameID": "401910202",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5407,11 +5523,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 7.3,
       "publishedAt": "2026-12-26T21:32:24.285848+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.3,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 3.7,
+      "actualValue": 3.0,
+      "baselineAbsoluteError": 3.51,
+      "baselineValue": 6.51,
       "gameID": "401910202",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5419,11 +5539,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 6.7,
       "publishedAt": "2026-12-26T21:32:24.285848+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.7,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 13.3,
+      "actualValue": 7.0,
+      "baselineAbsoluteError": 14.670000000000002,
+      "baselineValue": 21.67,
       "gameID": "401910202",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5431,11 +5555,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 20.3,
       "publishedAt": "2026-12-26T21:32:24.285848+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 13.3,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 0.7999999999999998,
+      "actualValue": 3.0,
+      "baselineAbsoluteError": 0.75,
+      "baselineValue": 2.25,
       "gameID": "401910202",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5443,11 +5571,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 2.2,
       "publishedAt": "2026-12-26T21:32:24.285848+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -0.7999999999999998,
       "stat": "3PM",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 2.1999999999999993,
+      "actualValue": 12.0,
+      "baselineAbsoluteError": 1.9800000000000004,
+      "baselineValue": 10.02,
       "gameID": "401910203",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5455,11 +5587,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 9.8,
       "publishedAt": "2026-12-26T21:33:35.219306+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -2.1999999999999993,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.0,
+      "actualValue": 7.0,
+      "baselineAbsoluteError": 1.42,
+      "baselineValue": 8.42,
       "gameID": "401910203",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5467,11 +5603,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 8.0,
       "publishedAt": "2026-12-26T21:33:35.219306+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 1.0,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 12.0,
+      "actualValue": 38.0,
+      "baselineAbsoluteError": 10.98,
+      "baselineValue": 27.02,
       "gameID": "401910203",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5479,9 +5619,9 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 26.0,
       "publishedAt": "2026-12-26T21:33:35.219306+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -12.0,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
       "gameID": "401910203",
@@ -5508,6 +5648,10 @@
       "status": "unresolved"
     },
     {
+      "absoluteError": 2.5,
+      "actualValue": 14.0,
+      "baselineAbsoluteError": 1.9100000000000001,
+      "baselineValue": 12.09,
       "gameID": "401910204",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5515,11 +5659,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 11.5,
       "publishedAt": "2026-12-26T21:35:21.545529+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -2.5,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.5,
+      "actualValue": 6.0,
+      "baselineAbsoluteError": 1.71,
+      "baselineValue": 7.71,
       "gameID": "401910204",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5527,11 +5675,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 7.5,
       "publishedAt": "2026-12-26T21:35:21.545529+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 1.5,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 7.5,
+      "actualValue": 8.0,
+      "baselineAbsoluteError": 8.670000000000002,
+      "baselineValue": 16.67,
       "gameID": "401910204",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5539,11 +5691,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 15.5,
       "publishedAt": "2026-12-26T21:35:21.545529+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 7.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 6.0,
+      "actualValue": 12.0,
+      "baselineAbsoluteError": 7.510000000000002,
+      "baselineValue": 19.51,
       "gameID": "401910204",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5551,11 +5707,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 18.0,
       "publishedAt": "2026-12-26T21:35:21.545529+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 6.0,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 3.0,
+      "actualValue": 23.0,
+      "baselineAbsoluteError": 4.690000000000001,
+      "baselineValue": 27.69,
       "gameID": "401910204",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5563,11 +5723,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 26.0,
       "publishedAt": "2026-12-26T21:35:21.545529+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.0,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 15.5,
+      "actualValue": 39.0,
+      "baselineAbsoluteError": 16.44,
+      "baselineValue": 22.56,
       "gameID": "401910205",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5575,11 +5739,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 23.5,
       "publishedAt": "2026-12-26T21:37:09.575812+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -15.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 0.20000000000000018,
+      "actualValue": 4.0,
+      "baselineAbsoluteError": 0.2400000000000002,
+      "baselineValue": 4.24,
       "gameID": "401910205",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5587,11 +5755,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 4.2,
       "publishedAt": "2026-12-26T21:37:09.575812+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 0.20000000000000018,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 8.5,
+      "actualValue": 21.0,
+      "baselineAbsoluteError": 9.18,
+      "baselineValue": 11.82,
       "gameID": "401910205",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5599,9 +5771,9 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 12.5,
       "publishedAt": "2026-12-26T21:37:09.575812+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -8.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
       "gameID": "401910205",
@@ -5628,6 +5800,10 @@
       "status": "unresolved"
     },
     {
+      "absoluteError": 1.4000000000000004,
+      "actualValue": 5.0,
+      "baselineAbsoluteError": 1.9100000000000001,
+      "baselineValue": 6.91,
       "gameID": "401910201",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5635,11 +5811,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 6.4,
       "publishedAt": "2026-12-26T21:28:12.122635+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 1.4000000000000004,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 6.5,
+      "actualValue": 9.0,
+      "baselineAbsoluteError": 8.95,
+      "baselineValue": 17.95,
       "gameID": "401910201",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5647,11 +5827,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 15.5,
       "publishedAt": "2026-12-26T21:28:12.122635+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 6.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 6.800000000000001,
+      "actualValue": 15.0,
+      "baselineAbsoluteError": 6.16,
+      "baselineValue": 8.84,
       "gameID": "401910201",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5659,11 +5843,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 8.2,
       "publishedAt": "2026-12-26T21:28:12.122635+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -6.800000000000001,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 1.5999999999999996,
+      "actualValue": 10.0,
+      "baselineAbsoluteError": 0.4399999999999995,
+      "baselineValue": 9.56,
       "gameID": "401910201",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5671,9 +5859,9 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 8.4,
       "publishedAt": "2026-12-26T21:28:12.122635+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": -1.5999999999999996,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
       "gameID": "401910201",
@@ -5688,6 +5876,10 @@
       "status": "unresolved"
     },
     {
+      "absoluteError": 0.5999999999999996,
+      "actualValue": 11.0,
+      "baselineAbsoluteError": 0.8699999999999992,
+      "baselineValue": 11.87,
       "gameID": "401910206",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5695,11 +5887,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 11.6,
       "publishedAt": "2026-12-26T21:38:23.533023+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 0.5999999999999996,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 3.2,
+      "actualValue": 4.0,
+      "baselineAbsoluteError": 3.55,
+      "baselineValue": 7.55,
       "gameID": "401910206",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5707,11 +5903,15 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 7.2,
       "publishedAt": "2026-12-26T21:38:23.533023+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 3.2,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 4.5,
+      "actualValue": 16.0,
+      "baselineAbsoluteError": 7.449999999999999,
+      "baselineValue": 23.45,
       "gameID": "401910206",
       "measurementType": "forecast",
       "model": "gpt-6-luna",
@@ -5719,11 +5919,13 @@
       "policyVersion": "nba-researched-five-v4",
       "projectedValue": 20.5,
       "publishedAt": "2026-12-26T21:38:23.533023+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "signedError": 4.5,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded"
     },
     {
+      "absoluteError": 3.0,
+      "actualValue": 12.0,
       "gameID": "401910207",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -5731,11 +5933,15 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 15,
       "publishedAt": "2026-12-27T07:08:44.813106+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": false,
+      "signedError": 3.0,
       "stat": "PTS",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 15
     },
     {
+      "absoluteError": 5.0,
+      "actualValue": 0.0,
       "gameID": "401910207",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -5743,11 +5949,15 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 5,
       "publishedAt": "2026-12-27T07:08:44.813106+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": false,
+      "signedError": 5.0,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 5
     },
     {
+      "absoluteError": 8.0,
+      "actualValue": 13.0,
       "gameID": "401910207",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -5755,11 +5965,15 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 5,
       "publishedAt": "2026-12-27T07:08:44.813106+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": true,
+      "signedError": -8.0,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 5
     },
     {
+      "absoluteError": 5.0,
+      "actualValue": 10.0,
       "gameID": "401910207",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -5767,11 +5981,15 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 5,
       "publishedAt": "2026-12-27T07:08:44.813106+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": true,
+      "signedError": -5.0,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 5
     },
     {
+      "absoluteError": 3.0,
+      "actualValue": 6.0,
       "gameID": "401910207",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -5779,33 +5997,46 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 3,
       "publishedAt": "2026-12-27T07:08:44.813106+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": true,
+      "signedError": -3.0,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 3
     }
   ],
   "summaries": [
     {
-      "baselineComparisons": 19,
-      "baselineMeanAbsoluteError": 1.8057894736842106,
-      "bias": -0.5210526315789474,
-      "graded": 19,
-      "meanAbsoluteError": 1.857894736842105,
+      "baselineComparisons": 21,
+      "baselineMeanAbsoluteError": 1.6719047619047618,
+      "bias": -0.5333333333333333,
+      "graded": 21,
+      "meanAbsoluteError": 1.7428571428571427,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 1.857894736842105,
+      "pairedModelMeanAbsoluteError": 1.7428571428571427,
       "stat": "3PM",
       "targetsReached": null
     },
     {
-      "baselineComparisons": 89,
-      "baselineMeanAbsoluteError": 2.223370786516854,
-      "bias": -0.7303370786516854,
-      "graded": 89,
-      "meanAbsoluteError": 2.249438202247191,
+      "baselineComparisons": 106,
+      "baselineMeanAbsoluteError": 2.2603773584905653,
+      "bias": -0.5009433962264154,
+      "graded": 106,
+      "meanAbsoluteError": 2.276415094339622,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 2.249438202247191,
+      "pairedModelMeanAbsoluteError": 2.276415094339622,
       "stat": "AST",
       "targetsReached": null
+    },
+    {
+      "baselineComparisons": 0,
+      "baselineMeanAbsoluteError": null,
+      "bias": -4.0,
+      "graded": 2,
+      "meanAbsoluteError": 4.0,
+      "measurementType": "milestone",
+      "pairedModelMeanAbsoluteError": null,
+      "stat": "AST",
+      "targetsReached": 2
     },
     {
       "baselineComparisons": 1,
@@ -5830,26 +6061,48 @@
       "targetsReached": null
     },
     {
-      "baselineComparisons": 113,
-      "baselineMeanAbsoluteError": 5.916902654867257,
-      "bias": 0.145132743362832,
-      "graded": 113,
-      "meanAbsoluteError": 5.895575221238938,
+      "baselineComparisons": 134,
+      "baselineMeanAbsoluteError": 6.06582089552239,
+      "bias": -0.0955223880597014,
+      "graded": 134,
+      "meanAbsoluteError": 5.980597014925374,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 5.895575221238938,
+      "pairedModelMeanAbsoluteError": 5.980597014925374,
       "stat": "PTS",
       "targetsReached": null
     },
     {
-      "baselineComparisons": 79,
-      "baselineMeanAbsoluteError": 2.736455696202532,
-      "bias": 0.3126582278481013,
-      "graded": 79,
-      "meanAbsoluteError": 2.6265822784810124,
+      "baselineComparisons": 0,
+      "baselineMeanAbsoluteError": null,
+      "bias": 3.0,
+      "graded": 1,
+      "meanAbsoluteError": 3.0,
+      "measurementType": "milestone",
+      "pairedModelMeanAbsoluteError": null,
+      "stat": "PTS",
+      "targetsReached": 0
+    },
+    {
+      "baselineComparisons": 89,
+      "baselineMeanAbsoluteError": 2.6466292134831466,
+      "bias": 0.1831460674157304,
+      "graded": 89,
+      "meanAbsoluteError": 2.5988764044943826,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 2.6265822784810124,
+      "pairedModelMeanAbsoluteError": 2.5988764044943826,
       "stat": "REB",
       "targetsReached": null
+    },
+    {
+      "baselineComparisons": 0,
+      "baselineMeanAbsoluteError": null,
+      "bias": -1.5,
+      "graded": 2,
+      "meanAbsoluteError": 6.5,
+      "measurementType": "milestone",
+      "pairedModelMeanAbsoluteError": null,
+      "stat": "REB",
+      "targetsReached": 1
     }
   ],
   "total": 381

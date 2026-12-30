@@ -1,9 +1,829 @@
 {
-  "coverage": "unavailable_for_current_slate",
-  "date": "2026-12-27",
-  "game_count": 12,
-  "games_with_lineups": 0,
-  "last_updated": "2026-12-27T07:04:45.786587+00:00",
-  "rows": [],
+  "coverage": "available",
+  "date": "2026-12-29",
+  "game_count": 9,
+  "games_with_lineups": 9,
+  "last_updated": "2026-12-30T05:00:49.875629+00:00",
+  "rows": [
+    {
+      "away": "CHI",
+      "away_lineup": [
+        {
+          "name": "Josh Giddey",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Norman Powell",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Isaac Okoro",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Matas Buzelis",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Nic Claxton",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910211",
+      "home": "ATL",
+      "home_lineup": [
+        {
+          "name": "Kingston Flemings",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ATL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Nickeil Alexander-Walker",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ATL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Dyson Daniels",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ATL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Luguentz Dort",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ATL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Onyeka Okongwu",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ATL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T00:00Z"
+    },
+    {
+      "away": "LAC",
+      "away_lineup": [
+        {
+          "name": "Keaton Wagler",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Brandon Ingram",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Kobe Sanders",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Aaron Gordon",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Brook Lopez",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910213",
+      "home": "IND",
+      "home_lineup": [
+        {
+          "name": "Andrew Nembhard",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "IND",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Aaron Nesmith",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "IND",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Kelly Oubre",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "IND",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Pascal Siakam",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "IND",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Ivica Zubac",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "IND",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T00:00Z"
+    },
+    {
+      "away": "ORL",
+      "away_lineup": [
+        {
+          "name": "Jalen Suggs",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ORL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Desmond Bane",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ORL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Tristan da Silva",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ORL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Wendell Carter",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ORL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Nikola Vucevic",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "ORL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910212",
+      "home": "CHA",
+      "home_lineup": [
+        {
+          "name": "Dennis Schroder",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Grayson Allen",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Brandon Miller",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Naz Reid",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Moussa Diabate",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "CHA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T00:00Z"
+    },
+    {
+      "away": "MIA",
+      "away_lineup": [
+        {
+          "name": "Davion Mitchell",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Klay Thompson",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Pelle Larsson",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Giannis Antetokounmpo",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Bam Adebayo",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIA",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910214",
+      "home": "DAL",
+      "home_lineup": [
+        {
+          "name": "Cooper Flagg",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "DAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Caleb Martin",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "DAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Zaccharie Risacher",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "DAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Morez Johnson",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "DAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Daniel Gafford",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "DAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T01:00Z"
+    },
+    {
+      "away": "MIL",
+      "away_lineup": [
+        {
+          "name": "Brayden Burries",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Tyler Herro",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "AJ Green",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Nate Ament",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Kel'el Ware",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MIL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910216",
+      "home": "OKC",
+      "home_lineup": [
+        {
+          "name": "Shai Gilgeous-Alexander",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "OKC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Jared McCain",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "OKC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Kenrich Williams",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "OKC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Alex Caruso",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "OKC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Isaiah Hartenstein",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "OKC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T01:00Z"
+    },
+    {
+      "away": "SAS",
+      "away_lineup": [
+        {
+          "name": "Dylan Harper",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Stephon Castle",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Julian Champagnie",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Devin Vassell",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Victor Wembanyama",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAS",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910215",
+      "home": "MEM",
+      "home_lineup": [
+        {
+          "name": "Cam Spencer",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MEM",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Cedric Coward",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MEM",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Jaylen Wells",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MEM",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Cameron Boozer",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MEM",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Zach Edey",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "MEM",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T01:00Z"
+    },
+    {
+      "away": "BKN",
+      "away_lineup": [
+        {
+          "name": "Mikel Brown",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BKN",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Trey Murphy",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BKN",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Danny Wolf",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BKN",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Julius Randle",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BKN",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Day'Ron Sharpe",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "BKN",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910217",
+      "home": "POR",
+      "home_lineup": [
+        {
+          "name": "Ja Morant",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "POR",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Damian Lillard",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "POR",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Toumani Camara",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "POR",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Deni Avdija",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "POR",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Donovan Clingan",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "POR",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T03:00Z"
+    },
+    {
+      "away": "PHI",
+      "away_lineup": [
+        {
+          "name": "Tyrese Maxey",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "PHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "VJ Edgecombe",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "PHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "LeBron James",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "PHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Dominick Barlow",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "PHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Joel Embiid",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "PHI",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910218",
+      "home": "SAC",
+      "home_lineup": [
+        {
+          "name": "Darius Acuff",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Zach LaVine",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "De'Andre Hunter",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Precious Achiuwa",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Domantas Sabonis",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "SAC",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T03:00Z"
+    },
+    {
+      "away": "HOU",
+      "away_lineup": [
+        {
+          "name": "Fred VanVleet",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "HOU",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Amen Thompson",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "HOU",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Kevin Durant",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "HOU",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Jabari Smith",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "HOU",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Alperen Sengun",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "HOU",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "date": "2026-12-29",
+      "game_id": "401910219",
+      "home": "LAL",
+      "home_lineup": [
+        {
+          "name": "Luka Doncic",
+          "position": "PG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Austin Reaves",
+          "position": "SG",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Matisse Thybulle",
+          "position": "SF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Jake LaRavia",
+          "position": "PF",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        },
+        {
+          "name": "Walker Kessler",
+          "position": "C",
+          "source": "rotowire",
+          "status": "CONFIRMED",
+          "team": "LAL",
+          "updated_at": "2026-12-30T05:00:49.875629+00:00"
+        }
+      ],
+      "time": "2026-12-30T03:30Z"
+    }
+  ],
   "source": "RotoWire starting lineups"
 }
