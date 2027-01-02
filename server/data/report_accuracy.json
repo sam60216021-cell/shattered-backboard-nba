@@ -1,6 +1,6 @@
 {
-  "graded": 357,
-  "last_updated": "2026-12-30T05:08:04.843040+00:00",
+  "graded": 362,
+  "last_updated": "2027-01-02T08:50:15.648879+00:00",
   "limitations": "Selected published picks only, not the entire slate. Unmatched results are unknown. Errors measure forecasts, not betting returns or calibrated success probabilities.",
   "predictions": [
     {
@@ -6004,6 +6004,8 @@
       "target": 3
     },
     {
+      "absoluteError": 3.0,
+      "actualValue": 7.0,
       "gameID": "401910220",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -6011,11 +6013,15 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 4,
       "publishedAt": "2026-12-30T05:05:35.062705+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": true,
+      "signedError": -3.0,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 4
     },
     {
+      "absoluteError": 0.0,
+      "actualValue": 3.0,
       "gameID": "401910220",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -6023,11 +6029,15 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 3,
       "publishedAt": "2026-12-30T05:05:35.062705+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": true,
+      "signedError": 0.0,
       "stat": "3PM",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 3
     },
     {
+      "absoluteError": 5.0,
+      "actualValue": 10.0,
       "gameID": "401910220",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -6035,11 +6045,15 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 5,
       "publishedAt": "2026-12-30T05:05:35.062705+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": true,
+      "signedError": -5.0,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 5
     },
     {
+      "absoluteError": 0.0,
+      "actualValue": 5.0,
       "gameID": "401910220",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -6047,11 +6061,15 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 5,
       "publishedAt": "2026-12-30T05:05:35.062705+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": true,
+      "signedError": 0.0,
       "stat": "REB",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 5
     },
     {
+      "absoluteError": 1.0,
+      "actualValue": 3.0,
       "gameID": "401910220",
       "measurementType": "milestone",
       "model": "gpt-6-luna",
@@ -6059,44 +6077,57 @@
       "policyVersion": "nba-chat-full-research-v6",
       "projectedValue": 4,
       "publishedAt": "2026-12-30T05:05:35.062705+00:00",
-      "reason": "No unique exact player/game result; do not infer a DNP or a zero",
+      "reachedTarget": false,
+      "signedError": 1.0,
       "stat": "AST",
-      "status": "unresolved"
+      "status": "graded",
+      "target": 4
     }
   ],
   "summaries": [
     {
       "baselineComparisons": 21,
       "baselineMeanAbsoluteError": 1.6719047619047618,
-      "bias": -0.5333333333333334,
+      "bias": -0.5333333333333333,
       "graded": 21,
-      "meanAbsoluteError": 1.7428571428571429,
+      "meanAbsoluteError": 1.7428571428571427,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 1.7428571428571429,
+      "pairedModelMeanAbsoluteError": 1.7428571428571427,
       "stat": "3PM",
       "targetsReached": null
     },
     {
+      "baselineComparisons": 0,
+      "baselineMeanAbsoluteError": null,
+      "bias": 0.0,
+      "graded": 1,
+      "meanAbsoluteError": 0.0,
+      "measurementType": "milestone",
+      "pairedModelMeanAbsoluteError": null,
+      "stat": "3PM",
+      "targetsReached": 1
+    },
+    {
       "baselineComparisons": 106,
-      "baselineMeanAbsoluteError": 2.260377358490566,
-      "bias": -0.5009433962264151,
+      "baselineMeanAbsoluteError": 2.2603773584905653,
+      "bias": -0.5009433962264154,
       "graded": 106,
-      "meanAbsoluteError": 2.276415094339623,
+      "meanAbsoluteError": 2.276415094339622,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 2.276415094339623,
+      "pairedModelMeanAbsoluteError": 2.276415094339622,
       "stat": "AST",
       "targetsReached": null
     },
     {
       "baselineComparisons": 0,
       "baselineMeanAbsoluteError": null,
-      "bias": -4.0,
-      "graded": 2,
-      "meanAbsoluteError": 4.0,
+      "bias": -2.5,
+      "graded": 4,
+      "meanAbsoluteError": 3.0,
       "measurementType": "milestone",
       "pairedModelMeanAbsoluteError": null,
       "stat": "AST",
-      "targetsReached": 2
+      "targetsReached": 3
     },
     {
       "baselineComparisons": 1,
@@ -6122,12 +6153,12 @@
     },
     {
       "baselineComparisons": 134,
-      "baselineMeanAbsoluteError": 6.065820895522388,
-      "bias": -0.09552238805970135,
+      "baselineMeanAbsoluteError": 6.06582089552239,
+      "bias": -0.0955223880597014,
       "graded": 134,
-      "meanAbsoluteError": 5.980597014925373,
+      "meanAbsoluteError": 5.980597014925374,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 5.980597014925373,
+      "pairedModelMeanAbsoluteError": 5.980597014925374,
       "stat": "PTS",
       "targetsReached": null
     },
@@ -6144,25 +6175,25 @@
     },
     {
       "baselineComparisons": 89,
-      "baselineMeanAbsoluteError": 2.646629213483146,
+      "baselineMeanAbsoluteError": 2.6466292134831466,
       "bias": 0.1831460674157304,
       "graded": 89,
-      "meanAbsoluteError": 2.5988764044943817,
+      "meanAbsoluteError": 2.5988764044943826,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 2.5988764044943817,
+      "pairedModelMeanAbsoluteError": 2.5988764044943826,
       "stat": "REB",
       "targetsReached": null
     },
     {
       "baselineComparisons": 0,
       "baselineMeanAbsoluteError": null,
-      "bias": -1.5,
-      "graded": 2,
-      "meanAbsoluteError": 6.5,
+      "bias": -2.0,
+      "graded": 4,
+      "meanAbsoluteError": 4.5,
       "measurementType": "milestone",
       "pairedModelMeanAbsoluteError": null,
       "stat": "REB",
-      "targetsReached": 1
+      "targetsReached": 3
     }
   ],
   "total": 386

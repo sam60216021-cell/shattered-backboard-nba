@@ -1,15 +1,15 @@
 {
   "counts": {
-    "archived_games": 488,
-    "current_season_logs": 11121,
-    "events": 240604,
+    "archived_games": 512,
+    "current_season_logs": 11658,
+    "events": 252129,
     "games_without_events": 0,
     "games_without_ten_starters": 0,
-    "logs": 30502,
-    "roster": 528
+    "logs": 31039,
+    "roster": 526
   },
   "issues": [],
-  "last_updated": "2026-12-30T05:01:18.825694+00:00",
+  "last_updated": "2027-01-02T08:50:15.365105+00:00",
   "limitations": [
     "No direct history may mean no appearances or unresolved provider IDs; do not invent or fuzzy-match records.",
     "Non-null legacy stats do not prove original source completeness; older imports may contain default zeros.",
@@ -52,10 +52,6 @@
       "player_id": "4684269"
     },
     {
-      "name": "Tarik Biberovic",
-      "player_id": "5148538"
-    },
-    {
       "name": "Ugonna Onyenso",
       "player_id": "5037878"
     },
@@ -82,13 +78,9 @@
     {
       "name": "Jayden Quaintance",
       "player_id": "5101845"
-    },
-    {
-      "name": "Chucky Hepburn",
-      "player_id": "4590360"
     }
   ],
   "source": "Local published-feed audit",
-  "source_updated_at": "2026-12-30T05:00:49.875629+00:00",
+  "source_updated_at": "2027-01-02T08:49:51.240855+00:00",
   "unavailable_feeds": []
 }

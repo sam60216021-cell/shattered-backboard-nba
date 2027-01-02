@@ -1,1180 +1,6 @@
 {
   "reports": [
     {
-      "analysis": "Pre-game NBA report for CHI at ATL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: CHI at ATL on 2026-12-29"
-      ],
-      "gameID": "401910211",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676368+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for ORL at CHA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: ORL at CHA on 2026-12-29"
-      ],
-      "gameID": "401910212",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676379+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for LAC at IND. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: LAC at IND on 2026-12-29"
-      ],
-      "gameID": "401910213",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676382+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for MIA at DAL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: MIA at DAL on 2026-12-29"
-      ],
-      "gameID": "401910214",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676383+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for SAS at MEM. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: SAS at MEM on 2026-12-29"
-      ],
-      "gameID": "401910215",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676385+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for MIL at OKC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: MIL at OKC on 2026-12-29"
-      ],
-      "gameID": "401910216",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676387+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for BKN at POR. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: BKN at POR on 2026-12-29"
-      ],
-      "gameID": "401910217",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676389+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for PHI at SAC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: PHI at SAC on 2026-12-29"
-      ],
-      "gameID": "401910218",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676390+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for HOU at LAL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: HOU at LAL on 2026-12-29"
-      ],
-      "gameID": "401910219",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676392+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "NOP at DET, game 401910220; scheduled tipoff 2026-12-31T00:00Z. I screened all 31 supplied candidate summaries. This request also retrieved detailed logs for 12 candidates and evaluated 16 exact milestones; those retrieved observations extend through 2026-12-28. The remaining screened candidates have no exact milestone evaluation here and are not presented as fully researched picks. The supplied packet reports Cade Cunningham, Jalen Duren, John Collins and Taurean Prince out; Saddiq Bey and Tolu Smith questionable. For the five selected players, availability is unknown rather than confirmed, so each recommendation is conditional on being active and retaining a normal role. The database snapshot has no lineup entries; no projected or confirmed starting lineup was retrieved. The live web lookup returned no usable current report. Supplied injury notes are dated Dec. 29, while the database snapshot was checked Dec. 30 at 05:00:49Z. Matchup context is limited to collected team samples: Detroit\u2019s estimated defense was 108.5 points per 100 possessions over 32 games; New Orleans\u2019 was 114.1 over 34. Those are locally derived estimates, not official ratings. Statistical hit rates below are historical observations, not calibrated probabilities. No sportsbook lines were used.",
-      "completedWebSearches": 1,
-      "dataFingerprint": "713b63c67946d57424b42dc0a303ef2145f2323ab3da1c0d5054295d01f6dd8d",
-      "estimatedCost": 0.051173,
-      "evidence": [
-        "Daniss Jenkins \u2014 4 AST. Original reasoning: Daniss Jenkins \u2014 NOP at DET, assists: 4 or more. Retrieved logs cleared this milestone in 9/10 games and 5/5 most recent; his primary-playmaker role with Cunningham out supports opportunity. Conditional on playing and maintaining his recent minutes; this is historical support, not a guarantee. Recent-game reference: 6.05 from 10 observed games. Recent minutes: [29.0, 37.0, 21.0, 36.0, 31.0, 36.0, 31.0, 35.0, 33.0, 28.0]. Sources: not independently verified.",
-        "Duncan Robinson \u2014 3 3PM. Original reasoning: Duncan Robinson \u2014 NOP at DET, 3-pointers made: 3 or more. He reached the milestone in 8/10 games and 4/5 most recent, with roughly 30 minutes in the supplied/retrieved recent role. Shooting variance remains the main risk; conditional on playing and normal minutes. Recent-game reference: 3.56 from 10 observed games. Recent minutes: [31.0, 31.0, 22.0, 33.0, 34.0, 29.0, 30.0, 32.0, 32.0, 30.0]. Sources: not independently verified.",
-        "Derik Queen \u2014 5 REB. Original reasoning: Derik Queen \u2014 NOP at DET, rebounds: 5 or more. Retrieved logs cleared 5 rebounds in 9/10 games and 4/5 most recent. His recent minutes have been modest and variable, so the milestone depends on his rotation role holding; conditional on playing. Recent-game reference: 6.58 from 10 observed games. Recent minutes: [20.0, 15.0, 25.0, 16.0, 24.0, 16.0, 18.0, 24.0, 28.0, 24.0]. Sources: not independently verified.",
-        "Paul Reed \u2014 5 REB. Original reasoning: Paul Reed \u2014 NOP at DET, rebounds: 5 or more. He cleared the milestone in 8/10 games and 5/5 most recent; the supplied reports list Detroit frontcourt absences that may leave room for his role. His minutes remain variable, and Tolu Smith\u2019s status is unresolved; conditional on playing and retaining the recent opportunity. Recent-game reference: 6.58 from 10 observed games. Recent minutes: [26.0, 21.0, 16.0, 21.0, 18.0, 12.0, 25.0, 28.0, 23.0, 22.0]. Sources: not independently verified.",
-        "Jeremiah Fears \u2014 4 AST. Original reasoning: Jeremiah Fears \u2014 NOP at DET, assists: 4 or more. Retrieved logs cleared 4 assists in 8/10 games and 4/5 most recent, with a recent role around 31 minutes. Turnovers and game-to-game playmaking variation are risks; conditional on playing and expected minutes. Recent-game reference: 4.75 from 10 observed games. Recent minutes: [29.0, 32.0, 39.0, 36.0, 37.0, 34.0, 29.0, 30.0, 23.0, 24.0]. Sources: not independently verified.",
-        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_06_15PM.pdf#page=6",
-        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_07_00PM.pdf#page=7",
-        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_07_15PM.pdf#page=7",
-        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_07_30PM.pdf#page=7",
-        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_09_00PM.pdf#page=7",
-        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_10_00PM.pdf#page=7",
-        "https://app.numberedge.com/matchups/nba/nop-vs-det",
-        "https://espntoday.pages.dev/nba/preview/_/gameId/401910220",
-        "https://og.com/learn/pelicans-at-pistons-prediction-december-30-2026",
-        "https://onetabsports.com/games/nba/new-orleans-pelicans-at-detroit-pistons-2026-12-30/",
-        "https://propsdna.com/nba/injuries",
-        "https://slamdex.com/officialInjuries/00/",
-        "https://sleeper.com/nba/scores/nop-pelicans-det-pistons-2026-12-30",
-        "https://statz.ai/nba/teams/new-orleans-pelicans/injuries",
-        "https://www.nba.com/pelicans/news/pelicans-vs-pistons-injury-report-game-preview-12-30-2026",
-        "https://www.talkbasket.net/237044-pelicans-provide-injury-update-on-saddiq-bey"
-      ],
-      "evidencePolicy": "independent-observations-v1",
-      "fullResearchAvailable": true,
-      "gameID": "401910220",
-      "generatedAt": "2026-12-30T05:05:35.062705+00:00",
-      "lastUpdatedAt": "2026-12-30T05:05:35.062705+00:00",
-      "model": "gpt-6-luna",
-      "policyVersion": "nba-chat-full-research-v6",
-      "predictions": [
-        {
-          "assessedAt": "2026-12-30T05:05:35.062705+00:00",
-          "baseline": {
-            "observations": 10,
-            "value": 6.05
-          },
-          "comparisonLine": null,
-          "evidenceFingerprint": "713b63c67946d57424b42dc0a303ef2145f2323ab3da1c0d5054295d01f6dd8d",
-          "generatedAt": "2026-12-30T05:05:35.062705+00:00",
-          "id": "401910220-1642450-AST",
-          "label": "Daniss Jenkins \u2014 4 AST",
-          "market": "AST",
-          "playerID": "1642450",
-          "projectedValue": 4,
-          "rationale": "Daniss Jenkins \u2014 NOP at DET, assists: 4 or more. Retrieved logs cleared this milestone in 9/10 games and 5/5 most recent; his primary-playmaker role with Cunningham out supports opportunity. Conditional on playing and maintaining his recent minutes; this is historical support, not a guarantee.",
-          "recommendationRank": 1,
-          "recommendationType": "at_least",
-          "researchStatus": "preliminary",
-          "sourceURLs": [],
-          "target": 4,
-          "targetEvidence": {
-            "direction": "OVER",
-            "last_10": {
-              "complete_window": true,
-              "games_available": 10,
-              "hit_rate": 0.9,
-              "hits": 9,
-              "missing_observations": 0,
-              "observations": 10,
-              "pushes": 0
-            },
-            "last_5": {
-              "complete_window": true,
-              "games_available": 5,
-              "hit_rate": 1.0,
-              "hits": 5,
-              "missing_observations": 0,
-              "observations": 5,
-              "pushes": 0
-            },
-            "player_id": "1642450",
-            "stat": "AST",
-            "target": 3.5
-          },
-          "verdict": "conditional"
-        },
-        {
-          "assessedAt": "2026-12-30T05:05:35.062705+00:00",
-          "baseline": {
-            "observations": 10,
-            "value": 3.56
-          },
-          "comparisonLine": null,
-          "evidenceFingerprint": "713b63c67946d57424b42dc0a303ef2145f2323ab3da1c0d5054295d01f6dd8d",
-          "generatedAt": "2026-12-30T05:05:35.062705+00:00",
-          "id": "401910220-1629130-3PM",
-          "label": "Duncan Robinson \u2014 3 3PM",
-          "market": "3PM",
-          "playerID": "1629130",
-          "projectedValue": 3,
-          "rationale": "Duncan Robinson \u2014 NOP at DET, 3-pointers made: 3 or more. He reached the milestone in 8/10 games and 4/5 most recent, with roughly 30 minutes in the supplied/retrieved recent role. Shooting variance remains the main risk; conditional on playing and normal minutes.",
-          "recommendationRank": 2,
-          "recommendationType": "at_least",
-          "researchStatus": "preliminary",
-          "sourceURLs": [],
-          "target": 3,
-          "targetEvidence": {
-            "direction": "OVER",
-            "last_10": {
-              "complete_window": true,
-              "games_available": 10,
-              "hit_rate": 0.8,
-              "hits": 8,
-              "missing_observations": 0,
-              "observations": 10,
-              "pushes": 0
-            },
-            "last_5": {
-              "complete_window": true,
-              "games_available": 5,
-              "hit_rate": 0.8,
-              "hits": 4,
-              "missing_observations": 0,
-              "observations": 5,
-              "pushes": 0
-            },
-            "player_id": "1629130",
-            "stat": "3PM",
-            "target": 2.5
-          },
-          "verdict": "conditional"
-        },
-        {
-          "assessedAt": "2026-12-30T05:05:35.062705+00:00",
-          "baseline": {
-            "observations": 10,
-            "value": 6.58
-          },
-          "comparisonLine": null,
-          "evidenceFingerprint": "713b63c67946d57424b42dc0a303ef2145f2323ab3da1c0d5054295d01f6dd8d",
-          "generatedAt": "2026-12-30T05:05:35.062705+00:00",
-          "id": "401910220-1642852-REB",
-          "label": "Derik Queen \u2014 5 REB",
-          "market": "REB",
-          "playerID": "1642852",
-          "projectedValue": 5,
-          "rationale": "Derik Queen \u2014 NOP at DET, rebounds: 5 or more. Retrieved logs cleared 5 rebounds in 9/10 games and 4/5 most recent. His recent minutes have been modest and variable, so the milestone depends on his rotation role holding; conditional on playing.",
-          "recommendationRank": 3,
-          "recommendationType": "at_least",
-          "researchStatus": "preliminary",
-          "sourceURLs": [],
-          "target": 5,
-          "targetEvidence": {
-            "direction": "OVER",
-            "last_10": {
-              "complete_window": true,
-              "games_available": 10,
-              "hit_rate": 0.9,
-              "hits": 9,
-              "missing_observations": 0,
-              "observations": 10,
-              "pushes": 0
-            },
-            "last_5": {
-              "complete_window": true,
-              "games_available": 5,
-              "hit_rate": 0.8,
-              "hits": 4,
-              "missing_observations": 0,
-              "observations": 5,
-              "pushes": 0
-            },
-            "player_id": "1642852",
-            "stat": "REB",
-            "target": 4.5
-          },
-          "verdict": "conditional"
-        },
-        {
-          "assessedAt": "2026-12-30T05:05:35.062705+00:00",
-          "baseline": {
-            "observations": 10,
-            "value": 6.58
-          },
-          "comparisonLine": null,
-          "evidenceFingerprint": "713b63c67946d57424b42dc0a303ef2145f2323ab3da1c0d5054295d01f6dd8d",
-          "generatedAt": "2026-12-30T05:05:35.062705+00:00",
-          "id": "401910220-1630194-REB",
-          "label": "Paul Reed \u2014 5 REB",
-          "market": "REB",
-          "playerID": "1630194",
-          "projectedValue": 5,
-          "rationale": "Paul Reed \u2014 NOP at DET, rebounds: 5 or more. He cleared the milestone in 8/10 games and 5/5 most recent; the supplied reports list Detroit frontcourt absences that may leave room for his role. His minutes remain variable, and Tolu Smith\u2019s status is unresolved; conditional on playing and retaining the recent opportunity.",
-          "recommendationRank": 4,
-          "recommendationType": "at_least",
-          "researchStatus": "preliminary",
-          "sourceURLs": [],
-          "target": 5,
-          "targetEvidence": {
-            "direction": "OVER",
-            "last_10": {
-              "complete_window": true,
-              "games_available": 10,
-              "hit_rate": 0.8,
-              "hits": 8,
-              "missing_observations": 0,
-              "observations": 10,
-              "pushes": 0
-            },
-            "last_5": {
-              "complete_window": true,
-              "games_available": 5,
-              "hit_rate": 1.0,
-              "hits": 5,
-              "missing_observations": 0,
-              "observations": 5,
-              "pushes": 0
-            },
-            "player_id": "1630194",
-            "stat": "REB",
-            "target": 4.5
-          },
-          "verdict": "conditional"
-        },
-        {
-          "assessedAt": "2026-12-30T05:05:35.062705+00:00",
-          "baseline": {
-            "observations": 10,
-            "value": 4.75
-          },
-          "comparisonLine": null,
-          "evidenceFingerprint": "713b63c67946d57424b42dc0a303ef2145f2323ab3da1c0d5054295d01f6dd8d",
-          "generatedAt": "2026-12-30T05:05:35.062705+00:00",
-          "id": "401910220-1642847-AST",
-          "label": "Jeremiah Fears \u2014 4 AST",
-          "market": "AST",
-          "playerID": "1642847",
-          "projectedValue": 4,
-          "rationale": "Jeremiah Fears \u2014 NOP at DET, assists: 4 or more. Retrieved logs cleared 4 assists in 8/10 games and 4/5 most recent, with a recent role around 31 minutes. Turnovers and game-to-game playmaking variation are risks; conditional on playing and expected minutes.",
-          "recommendationRank": 5,
-          "recommendationType": "at_least",
-          "researchStatus": "preliminary",
-          "sourceURLs": [],
-          "target": 4,
-          "targetEvidence": {
-            "direction": "OVER",
-            "last_10": {
-              "complete_window": true,
-              "games_available": 10,
-              "hit_rate": 0.8,
-              "hits": 8,
-              "missing_observations": 0,
-              "observations": 10,
-              "pushes": 0
-            },
-            "last_5": {
-              "complete_window": true,
-              "games_available": 5,
-              "hit_rate": 0.8,
-              "hits": 4,
-              "missing_observations": 0,
-              "observations": 5,
-              "pushes": 0
-            },
-            "player_id": "1642847",
-            "stat": "AST",
-            "target": 3.5
-          },
-          "verdict": "conditional"
-        }
-      ],
-      "publishedAt": "2026-12-30T05:05:35.062705+00:00",
-      "recommendationFormat": "chat_supported_milestones",
-      "recommendationPolicy": "chat-milestones-v1",
-      "researchDiagnostics": [
-        {
-          "budget": 0.2,
-          "elapsed_ms": 0,
-          "max_searches": 2,
-          "model": "gpt-6-luna",
-          "model_context_tokens": 1050000,
-          "native_search_available": "not_tested",
-          "output_allowance": 12000,
-          "research_configured": true,
-          "stage": "start",
-          "trace_id": "b98449673a644a948ded43c975e277a4",
-          "web_enabled": true
-        },
-        {
-          "comparison_rows": 31,
-          "elapsed_ms": 105,
-          "max_data_tool_calls": 16,
-          "max_model_calls": 12,
-          "stage": "candidate_screen",
-          "trace_id": "b98449673a644a948ded43c975e277a4",
-          "uploaded_candidates": 31
-        },
-        {
-          "duration_ms": 718,
-          "elapsed_ms": 825,
-          "stage": "preflight_timing",
-          "step": 1,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "budget": 0.2,
-          "elapsed_ms": 825,
-          "estimated_spent": 0.0,
-          "input_consumed": 0,
-          "input_tokens": 28419,
-          "output_allowance": 12000,
-          "remaining_budget": 0.2,
-          "remaining_context": 1009581,
-          "search_input_reserve": 6000,
-          "stage": "admission",
-          "step": 1,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 825,
-          "output_allowance": 12000,
-          "reservation": 0.027065225000000005,
-          "stage": "generation_start",
-          "step": 1,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 8657,
-          "elapsed_ms": 9482,
-          "stage": "generation_timing",
-          "step": 1,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "action": "search",
-          "elapsed_ms": 9482,
-          "stage": "native_search",
-          "status": "completed",
-          "step": 1,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 9483,
-          "incomplete_reason": "none",
-          "input_tokens": 33049,
-          "model_matches": true,
-          "output_tokens": 715,
-          "output_types": [
-            "reasoning",
-            "web_search_call",
-            "reasoning",
-            "function_call"
-          ],
-          "reasoning_tokens": 491,
-          "response_id": "resp_0ac8b790ecf67152016b3490a98b8487d2818eda4a5fe9c4e6",
-          "response_model": "gpt-6-luna",
-          "stage": "provider_response",
-          "status": "completed",
-          "step": 1,
-          "tool_count": 1,
-          "tool_types": [
-            "query_nba_data"
-          ],
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 9483,
-          "estimated_cost": 0.0136624,
-          "estimated_model_cost": 0.0036624,
-          "estimated_spent": 0.0136624,
-          "estimated_web_search_cost": 0.01,
-          "input_tokens": 33049,
-          "output_tokens": 715,
-          "reasoning_tokens": 491,
-          "remaining_budget": 0.18633760000000002,
-          "stage": "usage",
-          "step": 1,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 5,
-          "elapsed_ms": 9488,
-          "reason": "data_retrieved",
-          "returned_players": 0,
-          "returned_sources": 0,
-          "searches": 1,
-          "stage": "tool_result",
-          "status": "completed",
-          "step": 1,
-          "successful_searches": 1,
-          "tool": "query_nba_data",
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 347,
-          "elapsed_ms": 9836,
-          "stage": "preflight_timing",
-          "step": 2,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "budget": 0.2,
-          "elapsed_ms": 9836,
-          "estimated_spent": 0.0136624,
-          "input_consumed": 33049,
-          "input_tokens": 44998,
-          "output_allowance": 12000,
-          "remaining_budget": 0.18633760000000002,
-          "remaining_context": 993002,
-          "search_input_reserve": 6000,
-          "stage": "admission",
-          "step": 2,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 9836,
-          "output_allowance": 12000,
-          "reservation": 0.03162445,
-          "stage": "generation_start",
-          "step": 2,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 7478,
-          "elapsed_ms": 17315,
-          "stage": "generation_timing",
-          "step": 2,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 17316,
-          "incomplete_reason": "none",
-          "input_tokens": 45402,
-          "model_matches": true,
-          "output_tokens": 671,
-          "output_types": [
-            "reasoning",
-            "reasoning",
-            "function_call"
-          ],
-          "reasoning_tokens": 636,
-          "response_id": "resp_0ac8b790ecf67152016b3490b2009487d2828598b6b4b12d2f",
-          "response_model": "gpt-6-luna",
-          "stage": "provider_response",
-          "status": "completed",
-          "step": 2,
-          "tool_count": 1,
-          "tool_types": [
-            "get_players"
-          ],
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 17316,
-          "estimated_cost": 0.0048757,
-          "estimated_model_cost": 0.0048757,
-          "estimated_spent": 0.018538100000000002,
-          "estimated_web_search_cost": 0.0,
-          "input_tokens": 45402,
-          "output_tokens": 671,
-          "reasoning_tokens": 636,
-          "remaining_budget": 0.1814619,
-          "stage": "usage",
-          "step": 2,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 0,
-          "elapsed_ms": 17316,
-          "reason": "records_returned",
-          "returned_players": 4,
-          "returned_sources": 0,
-          "searches": 1,
-          "stage": "tool_result",
-          "status": "completed",
-          "step": 2,
-          "successful_searches": 1,
-          "tool": "get_players",
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 325,
-          "elapsed_ms": 17643,
-          "stage": "preflight_timing",
-          "step": 3,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "budget": 0.2,
-          "elapsed_ms": 17643,
-          "estimated_spent": 0.018538100000000002,
-          "input_consumed": 78451,
-          "input_tokens": 53544,
-          "output_allowance": 12000,
-          "remaining_budget": 0.1814619,
-          "remaining_context": 984456,
-          "search_input_reserve": 6000,
-          "stage": "admission",
-          "step": 3,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 17643,
-          "output_allowance": 12000,
-          "reservation": 0.0339746,
-          "stage": "generation_start",
-          "step": 3,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 2538,
-          "elapsed_ms": 20182,
-          "stage": "generation_timing",
-          "step": 3,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 20182,
-          "incomplete_reason": "none",
-          "input_tokens": 53948,
-          "model_matches": true,
-          "output_tokens": 124,
-          "output_types": [
-            "reasoning",
-            "function_call"
-          ],
-          "reasoning_tokens": 89,
-          "response_id": "resp_0ac8b790ecf67152016b3490b9d17c87d2a2a793128bc90b65",
-          "response_model": "gpt-6-luna",
-          "stage": "provider_response",
-          "status": "completed",
-          "step": 3,
-          "tool_count": 1,
-          "tool_types": [
-            "get_players"
-          ],
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 20182,
-          "estimated_cost": 0.0054568,
-          "estimated_model_cost": 0.0054568,
-          "estimated_spent": 0.023994900000000003,
-          "estimated_web_search_cost": 0.0,
-          "input_tokens": 53948,
-          "output_tokens": 124,
-          "reasoning_tokens": 89,
-          "remaining_budget": 0.1760051,
-          "stage": "usage",
-          "step": 3,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 0,
-          "elapsed_ms": 20182,
-          "reason": "records_returned",
-          "returned_players": 4,
-          "returned_sources": 0,
-          "searches": 1,
-          "stage": "tool_result",
-          "status": "completed",
-          "step": 3,
-          "successful_searches": 1,
-          "tool": "get_players",
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 584,
-          "elapsed_ms": 20767,
-          "stage": "preflight_timing",
-          "step": 4,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "budget": 0.2,
-          "elapsed_ms": 20768,
-          "estimated_spent": 0.023994900000000003,
-          "input_consumed": 132399,
-          "input_tokens": 61567,
-          "output_allowance": 12000,
-          "remaining_budget": 0.1760051,
-          "remaining_context": 976433,
-          "search_input_reserve": 6000,
-          "stage": "admission",
-          "step": 4,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 20768,
-          "output_allowance": 12000,
-          "reservation": 0.036180925,
-          "stage": "generation_start",
-          "step": 4,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 7679,
-          "elapsed_ms": 28447,
-          "stage": "generation_timing",
-          "step": 4,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 28447,
-          "incomplete_reason": "none",
-          "input_tokens": 61971,
-          "model_matches": true,
-          "output_tokens": 880,
-          "output_types": [
-            "reasoning",
-            "reasoning",
-            "function_call"
-          ],
-          "reasoning_tokens": 845,
-          "response_id": "resp_0ac8b790ecf67152016b3490bceac087d2a43b588ba36da045",
-          "response_model": "gpt-6-luna",
-          "stage": "provider_response",
-          "status": "completed",
-          "step": 4,
-          "tool_count": 1,
-          "tool_types": [
-            "get_players"
-          ],
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 28447,
-          "estimated_cost": 0.0066371,
-          "estimated_model_cost": 0.0066371,
-          "estimated_spent": 0.030632000000000003,
-          "estimated_web_search_cost": 0.0,
-          "input_tokens": 61971,
-          "output_tokens": 880,
-          "reasoning_tokens": 845,
-          "remaining_budget": 0.16936800000000002,
-          "stage": "usage",
-          "step": 4,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 0,
-          "elapsed_ms": 28447,
-          "reason": "records_returned",
-          "returned_players": 4,
-          "returned_sources": 0,
-          "searches": 1,
-          "stage": "tool_result",
-          "status": "completed",
-          "step": 4,
-          "successful_searches": 1,
-          "tool": "get_players",
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 445,
-          "elapsed_ms": 28893,
-          "stage": "preflight_timing",
-          "step": 5,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "budget": 0.2,
-          "elapsed_ms": 28893,
-          "estimated_spent": 0.030632000000000003,
-          "input_consumed": 194370,
-          "input_tokens": 70543,
-          "output_allowance": 12000,
-          "remaining_budget": 0.16936800000000002,
-          "remaining_context": 967457,
-          "search_input_reserve": 6000,
-          "stage": "admission",
-          "step": 5,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 28893,
-          "output_allowance": 12000,
-          "reservation": 0.038649325000000005,
-          "stage": "generation_start",
-          "step": 5,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 8183,
-          "elapsed_ms": 37077,
-          "stage": "generation_timing",
-          "step": 5,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 37077,
-          "incomplete_reason": "none",
-          "input_tokens": 70947,
-          "model_matches": true,
-          "output_tokens": 1024,
-          "output_types": [
-            "reasoning",
-            "reasoning",
-            "function_call"
-          ],
-          "reasoning_tokens": 663,
-          "response_id": "resp_0ac8b790ecf67152016b3490c50d9487d29d9fff7220be15ef",
-          "response_model": "gpt-6-luna",
-          "stage": "provider_response",
-          "status": "completed",
-          "step": 5,
-          "tool_count": 1,
-          "tool_types": [
-            "evaluate_player_target"
-          ],
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 37077,
-          "estimated_cost": 0.007606700000000001,
-          "estimated_model_cost": 0.007606700000000001,
-          "estimated_spent": 0.0382387,
-          "estimated_web_search_cost": 0.0,
-          "input_tokens": 70947,
-          "output_tokens": 1024,
-          "reasoning_tokens": 663,
-          "remaining_budget": 0.1617613,
-          "stage": "usage",
-          "step": 5,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 832,
-          "elapsed_ms": 37910,
-          "reason": "target_evaluated",
-          "returned_players": 0,
-          "returned_sources": 0,
-          "searches": 1,
-          "stage": "tool_result",
-          "status": "completed",
-          "step": 5,
-          "successful_searches": 1,
-          "tool": "evaluate_player_target",
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 445,
-          "elapsed_ms": 38356,
-          "stage": "preflight_timing",
-          "step": 6,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "budget": 0.2,
-          "elapsed_ms": 38356,
-          "estimated_spent": 0.0382387,
-          "input_consumed": 265317,
-          "input_tokens": 74224,
-          "output_allowance": 12000,
-          "remaining_budget": 0.1617613,
-          "remaining_context": 963776,
-          "search_input_reserve": 6000,
-          "stage": "admission",
-          "step": 6,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 38356,
-          "output_allowance": 12000,
-          "reservation": 0.0396616,
-          "stage": "generation_start",
-          "step": 6,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "duration_ms": 80666,
-          "elapsed_ms": 119023,
-          "stage": "generation_timing",
-          "step": 6,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 119023,
-          "incomplete_reason": "none",
-          "input_tokens": 74628,
-          "model_matches": true,
-          "output_tokens": 10943,
-          "output_types": [
-            "reasoning",
-            "reasoning",
-            "reasoning",
-            "reasoning",
-            "reasoning",
-            "reasoning",
-            "reasoning",
-            "reasoning",
-            "reasoning",
-            "reasoning",
-            "message"
-          ],
-          "reasoning_tokens": 5041,
-          "response_id": "resp_0ac8b790ecf67152016b3490ce85bc87d28fd8bd4577f56192",
-          "response_model": "gpt-6-luna",
-          "stage": "provider_response",
-          "status": "completed",
-          "step": 6,
-          "tool_count": 0,
-          "tool_types": [],
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "elapsed_ms": 119023,
-          "estimated_cost": 0.0129343,
-          "estimated_model_cost": 0.0129343,
-          "estimated_spent": 0.051172999999999996,
-          "estimated_web_search_cost": 0.0,
-          "input_tokens": 74628,
-          "output_tokens": 10943,
-          "reasoning_tokens": 5041,
-          "remaining_budget": 0.14882700000000001,
-          "stage": "usage",
-          "step": 6,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "candidates_supplied": 31,
-          "database_queries": 20,
-          "elapsed_ms": 119023,
-          "player_records_retrieved": 12,
-          "stage": "research_coverage",
-          "successful_searches": 1,
-          "target_players_evaluated": 12,
-          "targets_evaluated": 16,
-          "trace_id": "b98449673a644a948ded43c975e277a4"
-        },
-        {
-          "budget": 0.2,
-          "elapsed_ms": 119023,
-          "estimated_model_cost": 0.041173,
-          "estimated_spent": 0.051172999999999996,
-          "estimated_web_search_cost": 0.01,
-          "input_tokens": 339945,
-          "native_search_available": "confirmed_by_execution",
-          "output_tokens": 14357,
-          "remaining_budget": 0.14882700000000001,
-          "searches": 1,
-          "stage": "finish",
-          "stop_reason": "completed",
-          "successful_searches": 1,
-          "tool_calls": 5,
-          "trace_id": "b98449673a644a948ded43c975e277a4",
-          "uncertain_cost_reservation": 0.0
-        }
-      ],
-      "researchEngine": "ai_chat",
-      "researchLimitations": [
-        "Derived position splits use complete opponent team-game totals; research_defense position observations use per-player game samples. Neither measures individual defensive assignments.",
-        "Potential assists, rebound chances, touches and measured tracking matchups are not in the stored feeds; disclose any gaps rather than infer measurements.",
-        "Missing measurements are unknown, never zero. RotoWire is lineup/role evidence only."
-      ],
-      "researchNotes": [],
-      "researchVersion": "full-research-v1",
-      "status": "completed"
-    },
-    {
-      "analysis": "Pre-game NBA report for WAS at TOR. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: WAS at TOR on 2026-12-30"
-      ],
-      "gameID": "401910221",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676395+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for BOS at CHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: BOS at CHI on 2026-12-30"
-      ],
-      "gameID": "401910222",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676396+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for PHI at PHX. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: PHI at PHX on 2026-12-30"
-      ],
-      "gameID": "401910223",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676398+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for NYK at UTA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: NYK at UTA on 2026-12-30"
-      ],
-      "gameID": "401910224",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676399+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for HOU at GSW. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: HOU at GSW on 2026-12-30"
-      ],
-      "gameID": "401910225",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676401+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for SAS at CHA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: SAS at CHA on 2026-12-31"
-      ],
-      "gameID": "401910226",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676402+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for MIL at ATL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: MIL at ATL on 2026-12-31"
-      ],
-      "gameID": "401910227",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676404+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for LAC at CLE. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: LAC at CLE on 2026-12-31"
-      ],
-      "gameID": "401910228",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676405+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for ORL at IND. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: ORL at IND on 2026-12-31"
-      ],
-      "gameID": "401910229",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676407+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for DEN at MIN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: DEN at MIN on 2026-12-31"
-      ],
-      "gameID": "401910230",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676408+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for BKN at SAC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: BKN at SAC on 2026-12-31"
-      ],
-      "gameID": "401910231",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676410+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for LAL at NOP. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: LAL at NOP on 2026-12-31"
-      ],
-      "gameID": "401910232",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676411+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for MIA at OKC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: MIA at OKC on 2026-12-31"
-      ],
-      "gameID": "401910233",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676413+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for NYK at PHX. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: NYK at PHX on 2026-12-31"
-      ],
-      "gameID": "401910234",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676414+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for SAS at WAS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: SAS at WAS on 2027-01-01"
-      ],
-      "gameID": "401910235",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676415+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for ORL at DET. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: ORL at DET on 2027-01-01"
-      ],
-      "gameID": "401910236",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676417+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for LAC at TOR. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: LAC at TOR on 2027-01-01"
-      ],
-      "gameID": "401910237",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676418+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for PHI at MIL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: PHI at MIL on 2027-01-01"
-      ],
-      "gameID": "401910238",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676420+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for DAL at HOU. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: DAL at HOU on 2027-01-01"
-      ],
-      "gameID": "401910239",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676421+00:00",
-      "status": "pending"
-    },
-    {
-      "analysis": "Pre-game NBA report for BOS at UTA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
-      "evidence": [
-        "Scheduled NBA game: BOS at UTA on 2027-01-01"
-      ],
-      "gameID": "401910240",
-      "policyVersion": "nba-report-v1-local-evidence",
-      "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676422+00:00",
-      "status": "pending"
-    },
-    {
       "analysis": "Pre-game NBA report for CLE at CHA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
       "evidence": [
         "Scheduled NBA game: CLE at CHA on 2027-01-02"
@@ -1182,7 +8,7 @@
       "gameID": "401910241",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676424+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232791+00:00",
       "status": "pending"
     },
     {
@@ -1193,7 +19,7 @@
       "gameID": "401910242",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676425+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232800+00:00",
       "status": "pending"
     },
     {
@@ -1204,7 +30,7 @@
       "gameID": "401910243",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676427+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232802+00:00",
       "status": "pending"
     },
     {
@@ -1215,7 +41,7 @@
       "gameID": "401910244",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676428+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232803+00:00",
       "status": "pending"
     },
     {
@@ -1226,7 +52,7 @@
       "gameID": "401910245",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676430+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232805+00:00",
       "status": "pending"
     },
     {
@@ -1237,7 +63,7 @@
       "gameID": "401910246",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676431+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232806+00:00",
       "status": "pending"
     },
     {
@@ -1248,7 +74,7 @@
       "gameID": "401910247",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676432+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232808+00:00",
       "status": "pending"
     },
     {
@@ -1259,7 +85,7 @@
       "gameID": "401910248",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676434+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232810+00:00",
       "status": "pending"
     },
     {
@@ -1270,7 +96,7 @@
       "gameID": "401910249",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676435+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232811+00:00",
       "status": "pending"
     },
     {
@@ -1281,7 +107,315 @@
       "gameID": "401910250",
       "policyVersion": "nba-report-v1-local-evidence",
       "predictions": [],
-      "publishedAt": "2026-12-30T05:01:17.676437+00:00",
+      "publishedAt": "2027-01-02T08:50:14.232812+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for DET at DEN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: DET at DEN on 2027-01-03"
+      ],
+      "gameID": "401910251",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232814+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for CHA at MIL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: CHA at MIL on 2027-01-03"
+      ],
+      "gameID": "401910252",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232815+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for MEM at ORL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: MEM at ORL on 2027-01-03"
+      ],
+      "gameID": "401910253",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232817+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for LAL at TOR. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: LAL at TOR on 2027-01-03"
+      ],
+      "gameID": "401910254",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232818+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for LAC at WAS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: LAC at WAS on 2027-01-03"
+      ],
+      "gameID": "401910255",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232820+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for CLE at HOU. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: CLE at HOU on 2027-01-03"
+      ],
+      "gameID": "401910256",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232822+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for SAS at MIN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: SAS at MIN on 2027-01-03"
+      ],
+      "gameID": "401910257",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232824+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for SAC at OKC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: SAC at OKC on 2027-01-03"
+      ],
+      "gameID": "401910258",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232825+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for CHI at IND. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: CHI at IND on 2027-01-04"
+      ],
+      "gameID": "401910259",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232828+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for ATL at PHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: ATL at PHI on 2027-01-04"
+      ],
+      "gameID": "401910260",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232829+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for DAL at NOP. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: DAL at NOP on 2027-01-04"
+      ],
+      "gameID": "401910261",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232831+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for BOS at PHX. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: BOS at PHX on 2027-01-04"
+      ],
+      "gameID": "401910262",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232833+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for BKN at UTA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: BKN at UTA on 2027-01-04"
+      ],
+      "gameID": "401910263",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232834+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for NYK at POR. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: NYK at POR on 2027-01-04"
+      ],
+      "gameID": "401910264",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232835+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for ATL at CHA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: ATL at CHA on 2027-01-05"
+      ],
+      "gameID": "401910265",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232837+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for TOR at CLE. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: TOR at CLE on 2027-01-05"
+      ],
+      "gameID": "401910266",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232838+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for LAC at ORL. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: LAC at ORL on 2027-01-05"
+      ],
+      "gameID": "401910267",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232840+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for LAL at WAS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: LAL at WAS on 2027-01-05"
+      ],
+      "gameID": "401910268",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232841+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for MEM at MIA. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: MEM at MIA on 2027-01-05"
+      ],
+      "gameID": "401910269",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232875+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for MIL at CHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: MIL at CHI on 2027-01-05"
+      ],
+      "gameID": "401910270",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232876+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for MIN at HOU. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: MIN at HOU on 2027-01-05"
+      ],
+      "gameID": "401910271",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232878+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for PHX at DEN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: PHX at DEN on 2027-01-05"
+      ],
+      "gameID": "401910272",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232879+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for DET at SAC. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: DET at SAC on 2027-01-05"
+      ],
+      "gameID": "401910273",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232881+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for UTA at BKN. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: UTA at BKN on 2027-01-06"
+      ],
+      "gameID": "401910274",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232882+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for OKC at PHI. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: OKC at PHI on 2027-01-06"
+      ],
+      "gameID": "401910275",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232884+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for POR at NOP. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: POR at NOP on 2027-01-06"
+      ],
+      "gameID": "401910276",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232885+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for IND at SAS. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: IND at SAS on 2027-01-06"
+      ],
+      "gameID": "401910277",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232886+00:00",
+      "status": "pending"
+    },
+    {
+      "analysis": "Pre-game NBA report for NYK at GSW. Review current availability, expected minutes, rest, pace and opponent tendencies before acting.",
+      "evidence": [
+        "Scheduled NBA game: NYK at GSW on 2027-01-06"
+      ],
+      "gameID": "401910278",
+      "policyVersion": "nba-report-v1-local-evidence",
+      "predictions": [],
+      "publishedAt": "2027-01-02T08:50:14.232888+00:00",
       "status": "pending"
     }
   ]
