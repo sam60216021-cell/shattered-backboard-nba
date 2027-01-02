@@ -1,6 +1,6 @@
 {
   "graded": 362,
-  "last_updated": "2027-01-02T08:50:15.648879+00:00",
+  "last_updated": "2027-01-02T08:54:27.097760+00:00",
   "limitations": "Selected published picks only, not the entire slate. Unmatched results are unknown. Errors measure forecasts, not betting returns or calibrated success probabilities.",
   "predictions": [
     {
@@ -6088,11 +6088,11 @@
     {
       "baselineComparisons": 21,
       "baselineMeanAbsoluteError": 1.6719047619047618,
-      "bias": -0.5333333333333333,
+      "bias": -0.5333333333333334,
       "graded": 21,
-      "meanAbsoluteError": 1.7428571428571427,
+      "meanAbsoluteError": 1.7428571428571429,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 1.7428571428571427,
+      "pairedModelMeanAbsoluteError": 1.7428571428571429,
       "stat": "3PM",
       "targetsReached": null
     },
@@ -6109,12 +6109,12 @@
     },
     {
       "baselineComparisons": 106,
-      "baselineMeanAbsoluteError": 2.2603773584905653,
-      "bias": -0.5009433962264154,
+      "baselineMeanAbsoluteError": 2.260377358490566,
+      "bias": -0.5009433962264151,
       "graded": 106,
-      "meanAbsoluteError": 2.276415094339622,
+      "meanAbsoluteError": 2.276415094339623,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 2.276415094339622,
+      "pairedModelMeanAbsoluteError": 2.276415094339623,
       "stat": "AST",
       "targetsReached": null
     },
@@ -6153,12 +6153,12 @@
     },
     {
       "baselineComparisons": 134,
-      "baselineMeanAbsoluteError": 6.06582089552239,
-      "bias": -0.0955223880597014,
+      "baselineMeanAbsoluteError": 6.065820895522388,
+      "bias": -0.09552238805970135,
       "graded": 134,
-      "meanAbsoluteError": 5.980597014925374,
+      "meanAbsoluteError": 5.980597014925373,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 5.980597014925374,
+      "pairedModelMeanAbsoluteError": 5.980597014925373,
       "stat": "PTS",
       "targetsReached": null
     },
@@ -6175,12 +6175,12 @@
     },
     {
       "baselineComparisons": 89,
-      "baselineMeanAbsoluteError": 2.6466292134831466,
+      "baselineMeanAbsoluteError": 2.646629213483146,
       "bias": 0.1831460674157304,
       "graded": 89,
-      "meanAbsoluteError": 2.5988764044943826,
+      "meanAbsoluteError": 2.5988764044943817,
       "measurementType": "forecast",
-      "pairedModelMeanAbsoluteError": 2.5988764044943826,
+      "pairedModelMeanAbsoluteError": 2.5988764044943817,
       "stat": "REB",
       "targetsReached": null
     },
